@@ -1,5 +1,5 @@
 import java.util.*;
-public class Deque {
+public class DEQUE {
     public static void main(String[] args){
         Deque<Integer> dq = new LinkedList<>();
     }
