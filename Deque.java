@@ -21,6 +21,10 @@ public class DEQUE{
         public static void add(int data){
             dq.addLast(data);
         }
+
+        public static int remove(){
+            return 
+        }
     }
 
     public static void main(String[] args){
