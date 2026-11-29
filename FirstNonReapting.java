@@ -22,6 +22,6 @@ public class FirstNonReapting {
     }
     
     public static void main(String[] args){
-        printnonrepeating("")
+        printnonrepeating("aabccxb");
     }
 }
