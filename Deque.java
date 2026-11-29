@@ -1,6 +1,6 @@
 import java.util.*;
 public class DEQUE{
     static class Stack{
-        S
+        Que
     }
 }
