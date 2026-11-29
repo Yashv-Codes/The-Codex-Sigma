@@ -18,7 +18,7 @@ public class DEQUE{
 
     static class Queue{
         static Deque<Integer> dq = new LinkedList<>();
-        
+        public static void add()
     }
 
     public static void main(String[] args){
