@@ -8,9 +8,11 @@ public class StackUisngQueues{
             return q1.isEmpty() && q2.isEmpty();
         }
 
-        public static void add(int data){
+        public static void push(int data){
             if(!q1.isEmpty())
-                
+                q1.add(data);
+            else
+                q2.add(data);
         }
     }
     
