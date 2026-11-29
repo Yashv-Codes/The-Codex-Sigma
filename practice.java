@@ -12,6 +12,11 @@ public class practice {
             s1.push(data);
         }
 
-        public static int remove(){}
+        public static int remove(){
+            if(isEmpty()){
+                System.out.println("Queue is empty");
+                return -1;
+            }
+        }
     }
 }
