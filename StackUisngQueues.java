@@ -33,7 +33,8 @@ public class StackUisngQueues{
             // Case 2 : elements in q2
             else{
                 while(!q2.isEmpty()){
-                    
+                    top = q2.remove();
+                    if(q2.isEmpty())
                 }
             }
         }
