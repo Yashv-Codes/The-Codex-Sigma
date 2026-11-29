@@ -7,6 +7,11 @@ public class StackUisngQueues{
         public static boolean isEmpty(){
             return q1.isEmpty() && q2.isEmpty();
         }
+
+        public static void add(int data){
+            if(!q1.isEmpty())
+                
+        }
     }
     
 }
