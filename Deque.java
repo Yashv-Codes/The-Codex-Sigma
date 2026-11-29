@@ -3,12 +3,14 @@ public class DEQUE{
     static class Stack{
         static Deque<Integer> dq = new LinkedList<>();
 
-        public static void add(int data){
+        public static void push(int data){
             dq.addLast(data);
         }
 
         public static int remove(){
             return dq.removeLast();
         }
+
+        public static int pe
     }
 }
