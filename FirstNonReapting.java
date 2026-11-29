@@ -6,7 +6,10 @@ public class FirstNonReapting {
 
         for(int i=0; i<str.length(); i++){
             char ch = str.charAt(i);
-            
+            q.add(ch);
+            freq[ch - 'a']++;
+
+            while()
         }
     }
     
