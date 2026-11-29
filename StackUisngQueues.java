@@ -52,7 +52,6 @@ public class StackUisngQueues{
             if(!q1.isEmpty()){
                 while(!q1.isEmpty()){
                     top = q1.remove();
-                    
                     q2.add(top);
                 }
             }
@@ -60,8 +59,6 @@ public class StackUisngQueues{
             else{
                 while(!q2.isEmpty()){
                     top = q2.remove();
-                    if(q2.isEmpty())
-                        break; // last element
                     q1.add(top);
                 }
             }
