@@ -16,7 +16,7 @@ public class FirstNonRepeating {
             if(q.isEmpty()) // Doesn't exist
                 System.out.print(-1+" ");
             else
-                System.out.print(q.peek()+" ");
+                System.out.print(q.peek()+" "); // Found
         }
         System.out.println();
     }
