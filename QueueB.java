@@ -5,6 +5,7 @@ public class QueueB {
         while(!q.isEmpty()){
             s.push(q.remove());
         }
+        while(!s.isEmpty())
     }
      public static void main(String[] args){
         Queue<Integer> q = new LinkedList<>();
