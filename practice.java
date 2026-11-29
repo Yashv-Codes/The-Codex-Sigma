@@ -44,7 +44,7 @@ public class practice {
         Queue.add(2);
         Queue.add(3);
         while(!Queue.isEmpty()){
-            
+            System.out.println(Queue.remove());
         }
     }
 }
