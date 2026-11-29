@@ -18,7 +18,9 @@ public class practice {
                 return -1;
             }
             if(s2.isEmpty()){
-                while(!s1.isEmpty()){}
+                while(!s1.isEmpty()){
+                    s2.push(s1.pop());
+                }
             }
         }
     }
