@@ -8,7 +8,7 @@ public class DEQUE{
         }
 
         public static int remove(){
-            return 
+            return dq.removeLast();
         }
     }
 }
