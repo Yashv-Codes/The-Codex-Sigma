@@ -1,7 +1,8 @@
 import java.util.*;
 public class QueueB {
     public static void reverse(Queue<Integer> q){
-        while()
+        Stack<Integer> s = new Stack<>();
+        
     }
      public static void main(String[] args){
         Queue<Integer> q = new LinkedList<>();
