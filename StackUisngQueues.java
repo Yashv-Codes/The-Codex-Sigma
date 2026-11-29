@@ -35,6 +35,8 @@ public class StackUisngQueues{
                 while(!q2.isEmpty()){
                     top = q2.remove();
                     if(q2.isEmpty())
+                        break; // last element
+                    
                 }
             }
         }
