@@ -71,7 +71,9 @@ public class StackUisngQueues{
         Stack.push(2);
         Stack.push(3);
 
-        while(!Stack.isEmpty())
+        while(!Stack.isEmpty()){
+            System.out.println(Stack.pop());
+        }
     }
 }
 
