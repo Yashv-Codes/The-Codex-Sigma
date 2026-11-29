@@ -24,5 +24,13 @@ public class practice {
             }
             return s2.pop();
         }
+
+        public static int peek(){
+            if(isEmpty()){
+                System.out.println("Queue is empty");
+                return -1;
+            }
+            
+        }
     }
 }
