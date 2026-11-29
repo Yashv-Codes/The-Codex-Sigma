@@ -22,7 +22,9 @@ public class StackUisngQueues{
             }
             // Case 1 : Elements in q1
             if(!q1.isEmpty()){
-                while(!q1.isEmpty())
+                while(!q1.isEmpty()){
+                    
+                }
             }
         }
     }
