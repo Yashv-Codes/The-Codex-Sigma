@@ -15,4 +15,6 @@ public class DEQUE{
             return dq.getLast();
         }
     }
+
+    public static 
 }
