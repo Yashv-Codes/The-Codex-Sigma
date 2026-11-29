@@ -4,6 +4,10 @@ public class practice {
         static Stack<Integer> s1 = new Stack<>();
         static Stack<Integer> s2 = new Stack<>();
 
+        public static boolean isEmpty(){
+            return s1.isEmpty() && s2.isEmpty();
+        }
+
         public static void add(int data){
             s1.push(data);
         }
