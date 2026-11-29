@@ -22,10 +22,9 @@ public class InterleaveQueue {
         q.add(4);
         q.add(5);
         q.add(6);
-
         interleave(q);
         while(!q.isEmpty()){
-            System.out.println(q.remove());
+            System.out.print(q.remove()+" ");
         }
     }
 }
