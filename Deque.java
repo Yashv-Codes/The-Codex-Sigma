@@ -16,6 +16,10 @@ public class DEQUE{
         }
     }
 
+    static class Queue{
+        
+    }
+
     public static void main(String[] args){
         Stack.push(1);
         Stack.push(2);
