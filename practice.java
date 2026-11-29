@@ -17,7 +17,9 @@ public class practice {
                 System.out.println("Queue is empty");
                 return -1;
             }
-            if(s2.isEmpty)
+            if(s2.isEmpty()){
+                while(!s1.isEmpty()){}
+            }
         }
     }
 }
