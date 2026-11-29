@@ -1,8 +1,9 @@
 import java.util.*;
 public class StackUisngQueues{
     static class Stack{
-        static Queue<Integer> q = new LinkedList<>();
-        static Queue<
+        static Queue<Integer> q1 = new LinkedList<>();
+        static Queue<Integer> q2 = new LinkedList<>();
+        
     }
     
 }
