@@ -9,7 +9,7 @@ public class FirstNonReapting {
             q.add(ch);
             freq[ch - 'a']++;
 
-            while()
+            while(!q.isEmpty() && freq[q.peek()])
         }
     }
     
