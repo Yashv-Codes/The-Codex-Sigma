@@ -41,5 +41,7 @@ public class StackUisngQueues{
             }
             return top;
         }
+
+        public static int peek(){}
     }
 }
