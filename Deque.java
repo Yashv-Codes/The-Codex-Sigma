@@ -27,7 +27,7 @@ public class DEQUE{
         }
 
         public static int peek(){
-            dq.
+            return dq.getFirst();
         }
     }
 
