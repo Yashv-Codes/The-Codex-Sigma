@@ -30,7 +30,7 @@ public class practice {
                 System.out.println("Queue is empty");
                 return -1;
             }
-            
+            if(s2.isEmpty())
         }
     }
 }
