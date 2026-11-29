@@ -1,5 +1,7 @@
 import java.util.*;
 public class FirstNonReapting {
-    public static void print
+    public static void printnonrepeating(String str){
+        
+    }
     
 }
