@@ -17,6 +17,7 @@ public class DEQUE{
     }
 
     static class Queue{
+        static Deque<Integer> dq = new LinkedList<>();
         
     }
 
