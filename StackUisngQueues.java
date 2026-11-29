@@ -16,7 +16,10 @@ public class StackUisngQueues{
         }
 
         public static int remove(){
-            if(isEmpty())
+            if(isEmpty()){
+                System.out.println("Stack is empty");
+                return -1;
+            }
         }
     }
     
