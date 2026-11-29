@@ -22,6 +22,7 @@ public class practice {
                     s2.push(s1.pop());
                 }
             }
+            return s2.pop();
         }
     }
 }
