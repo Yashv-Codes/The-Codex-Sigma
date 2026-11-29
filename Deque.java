@@ -7,7 +7,7 @@ public class DEQUE{
             dq.addLast(data);
         }
 
-        public static int remove(){
+        public static push remove(){
             return dq.removeLast();
         }
 
