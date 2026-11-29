@@ -1,5 +1,5 @@
 import java.util.*;
-public class StackUisngQueues{
+public class StackUsingQueues{
     static class Stack{
         static Queue<Integer> q1 = new LinkedList<>();
         static Queue<Integer> q2 = new LinkedList<>();
