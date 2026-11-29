@@ -30,6 +30,8 @@ public class StackUisngQueues{
                     q2.add(top);
                 }
             }
+            // Case 2 : elements in q2
+            
         }
     }
     
