@@ -13,7 +13,7 @@ public class FirstNonRepeating {
                 q.remove();
             }
 
-            if(q.isEmpty())
+            if(q.isEmpty()) // Doesn't exist
                 System.out.print(-1+" ");
             else
                 System.out.print(q.peek()+" ");
