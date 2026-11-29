@@ -15,7 +15,7 @@ public class StackUisngQueues{
                 q2.add(data);
         }
 
-        public static int remove(){
+        public static int pop(){
             if(isEmpty()){
                 System.out.println("Stack is empty");
                 return -1;
