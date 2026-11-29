@@ -8,6 +8,6 @@ public class practice {
             s1.push(data);
         }
 
-        public 
+        public static int remove(){}
     }
 }
