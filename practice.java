@@ -1,6 +1,6 @@
 import java.util.*;
 public class practice {
-    public class Queue{
+    static class Queue{
         static Stack<Integer> s1 = new Stack<>();
         static Stack<Integer> s2 = new Stack<>();
 
