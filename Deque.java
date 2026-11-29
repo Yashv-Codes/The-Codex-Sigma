@@ -17,7 +17,9 @@ public class DEQUE{
     }
 
     public static void main(String[] args){
-        
+        Stack.push(1);
+        Stack.push(2);
+        Stack.push(3);
 
     }
 }
