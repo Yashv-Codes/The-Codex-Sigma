@@ -8,7 +8,9 @@ public class InterleaveQueue {
             firstHalf.add(q.remove());
         }
 
-        while(!)
+        while(!firstHalf.isEmpty()){
+            
+        }
     }
     
 }
