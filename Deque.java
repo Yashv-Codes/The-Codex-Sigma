@@ -25,6 +25,10 @@ public class DEQUE{
         public static int remove(){
             return dq.removeFirst();
         }
+
+        public static int peek(){
+            dq.
+        }
     }
 
     public static void main(String[] args){
