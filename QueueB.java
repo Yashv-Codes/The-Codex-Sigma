@@ -1,5 +1,6 @@
 import java.util.*;
 public class QueueB {
+    public static void reverse()
      public static void main(String[] args){
         Queue<Integer> q = new LinkedList<>();
         q.add(1);
