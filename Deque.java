@@ -21,5 +21,7 @@ public class DEQUE{
         Stack.push(2);
         Stack.push(3);
         System.out.println(Stack.pop());
+        System.out.println(Stack.pop());
+        System.out.println(Stack.pop());
     }
 }
