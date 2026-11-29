@@ -7,7 +7,7 @@ public class DEQUE{
             dq.addLast(data);
         }
 
-        public static int remove(){
+        public static int pop(){
             return dq.removeLast();
         }
 
@@ -20,6 +20,6 @@ public class DEQUE{
         Stack.push(1);
         Stack.push(2);
         Stack.push(3);
-
+        System.out.println(Stack.pop());
     }
 }
