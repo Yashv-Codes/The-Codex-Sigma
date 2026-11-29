@@ -14,7 +14,7 @@ public class FirstNonRepeating {
             }
 
             if(q.isEmpty())
-                System.out.print(1+" ");
+                System.out.print(-1+" ");
             else
                 System.out.print(q.peek()+" ");
         }
