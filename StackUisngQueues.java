@@ -5,7 +5,7 @@ public class StackUisngQueues{
         static Queue<Integer> q2 = new LinkedList<>();
 
         public static boolean isEmpty(){
-            return 
+            return q1.isEmpty() && q2.isEmpty();
         }
     }
     
