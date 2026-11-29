@@ -70,6 +70,8 @@ public class StackUisngQueues{
         Stack.push(1);
         Stack.push(2);
         Stack.push(3);
+
+        while(!Stack.isEmpty())
     }
 }
 
