@@ -14,6 +14,10 @@ public class StackUisngQueues{
             else
                 q2.add(data);
         }
+
+        public static int remove(){
+            if(isEmpty())
+        }
     }
     
 }
