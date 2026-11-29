@@ -15,7 +15,8 @@ public class QueueB {
         q.add(2);
         q.add(3);
         q.add(4);
-
+        
+        reverse(q);
         while(!q.isEmpty()){
             System.out.println(q.remove());
         }
