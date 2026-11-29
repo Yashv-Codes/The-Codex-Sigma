@@ -38,4 +38,8 @@ public class practice {
             return s2.peek();
         }
     }
+
+    public static void main(String[] args){
+        
+    }
 }
