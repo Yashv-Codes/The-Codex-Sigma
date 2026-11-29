@@ -21,6 +21,7 @@ public class StackUisngQueues{
                 return -1;
             }
             // Case 1 : Elements in q1
+            int top = -1;
             if(!q1.isEmpty()){
                 while(!q1.isEmpty()){
                     
