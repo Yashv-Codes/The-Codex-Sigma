@@ -31,7 +31,11 @@ public class StackUisngQueues{
                 }
             }
             // Case 2 : elements in q2
-            
+            else{
+                while(!q2.isEmpty()){
+                    
+                }
+            }
         }
     }
     
