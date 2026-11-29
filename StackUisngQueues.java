@@ -42,6 +42,31 @@ public class StackUisngQueues{
             return top;
         }
 
-        public static int peek(){}
+        public static int peek(){
+            if(isEmpty()){
+                System.out.println("Stack is empty");
+                return -1;
+            }
+            // Case 1 : Elements in q1
+            int top = -1;
+            if(!q1.isEmpty()){
+                while(!q1.isEmpty()){
+                    top = q1.remove();
+                    
+                    q2.add(top);
+                }
+            }
+            // Case 2 : elements in q2
+            else{
+                while(!q2.isEmpty()){
+                    top = q2.remove();
+                    if(q2.isEmpty())
+                        break; // last element
+                    q1.add(top);
+                }
+            }
+            return top;
+        }
+        }
     }
 }
