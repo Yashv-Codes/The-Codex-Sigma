@@ -65,5 +65,7 @@ public class StackUisngQueues{
             return top; // Peek
         }
     }
+
+    public static void main(String[] args)
 }
 
