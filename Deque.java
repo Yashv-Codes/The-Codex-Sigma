@@ -4,7 +4,8 @@ public class DEQUE {
         Deque<Integer> dq = new LinkedList<>();
         dq.addFirst(1);
         dq.addFirst(2);
-        dq.a
+        dq.addLast(3);
+        System.out.println(dq);
     }
     
 }
