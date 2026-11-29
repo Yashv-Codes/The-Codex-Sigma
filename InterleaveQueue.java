@@ -2,7 +2,9 @@ import java.util.*;
 public class InterleaveQueue {
     public static void interleave(Queue<Integer> q){
         Queue<Integer> firstHalf = new LinkedList<>();
+        int size = q.size();
 
+        for(int i=0; i<size)
     }
     
 }
