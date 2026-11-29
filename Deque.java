@@ -36,7 +36,7 @@ public class DEQUE{
         Queue.add(2);
         Queue.add(3);
         System.out.println(Queue.remove());
-        System.out.println(Queue.pop());
-        System.out.println(Stack.pop());
+        System.out.println(Queue.remove());
+        System.out.println(Queue.remove());
     }
 }
