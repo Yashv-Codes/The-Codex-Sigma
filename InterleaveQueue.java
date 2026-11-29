@@ -1,4 +1,4 @@
 public class InterleaveQueue {
-    public 
+    public static void interleave()
     
 }
