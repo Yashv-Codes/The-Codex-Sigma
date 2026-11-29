@@ -36,7 +36,7 @@ public class StackUisngQueues{
                     top = q2.remove();
                     if(q2.isEmpty())
                         break; // last element
-                    
+                    q1.add(top);
                 }
             }
         }
