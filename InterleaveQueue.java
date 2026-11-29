@@ -24,6 +24,6 @@ public class InterleaveQueue {
         q.add(6);
 
         interleave(q);
-        while(!q)
+        while(!q.isEmpty())
     }
 }
