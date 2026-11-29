@@ -11,6 +11,8 @@ public class DEQUE{
             return dq.removeLast();
         }
 
-        public static int pe
+        public static int peek(){
+            return dq.getLast();
+        }
     }
 }
