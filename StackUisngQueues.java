@@ -20,6 +20,10 @@ public class StackUisngQueues{
                 System.out.println("Stack is empty");
                 return -1;
             }
+            // Case 1 : Elements in q1
+            if(!q1.isEmpty()){
+                while(!q1.isEmpty())
+            }
         }
     }
     
