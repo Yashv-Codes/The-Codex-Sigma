@@ -18,6 +18,7 @@ public class FirstNonReapting {
             else
                 System.out.print(q.peek()+" ");
         }
+        System.out.println();
     }
     
 }
