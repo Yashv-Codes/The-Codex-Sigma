@@ -5,7 +5,7 @@ public class FirstNonReapting {
         Queue<Character> q = new LinkedList<>();
 
         for(int i=0; i<str.length(); i++){
-            
+            char ch = 
         }
     }
     
