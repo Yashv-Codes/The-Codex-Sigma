@@ -25,6 +25,8 @@ public class StackUisngQueues{
             if(!q1.isEmpty()){
                 while(!q1.isEmpty()){
                     top = q1.remove();
+                    if(q1.isEmpty())
+                        break; // last elemnt 
                 }
             }
         }
