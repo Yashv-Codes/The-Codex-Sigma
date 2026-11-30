@@ -38,6 +38,10 @@ public class Assign_Queue {
         for(int i=0; i<ropes.length; i++){
             q1.add(i);
         }
+
+        while(q1.size() + q2.size() > 1){
+            
+        }
     }
     
     public static void main(String[] args){
