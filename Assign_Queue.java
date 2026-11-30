@@ -40,6 +40,7 @@ public class Assign_Queue {
         }
         
         int totalcost = 0;
+        // Merge the two smallest ropes until only 1 rope remains
         while(q1.size() + q2.size() > 1){
             int first = getMin(q1, q2);
             int second = getMin(q1, q2);
