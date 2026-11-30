@@ -29,7 +29,7 @@ public class Assign_Queue {
     public static int MinimumCost(int[] ropes){
         if(ropes.length <= 1)
             return 0;
-
+        
         Arrays.sort(ropes);
 
         Queue<Integer> q1 = new LinkedList<>();
