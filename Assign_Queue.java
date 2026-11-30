@@ -13,7 +13,9 @@ public class Assign_Queue {
         }
     }
 
-    public static int MinimumCost()
+    public static int MinimumCost(int[] ropes){
+        
+    }
     
     public static void main(String[] args){
         generateBinary(5);
