@@ -102,7 +102,7 @@ public class Assign_LL {
         oddtail.next = null;
         return evendummy.next;
     }
-    // Merge K Soted lists
+    // Merge K Sorted lists
     public static Node sortedMerge(Node a, Node b){
         Node dummy = new Node(-1);
         Node temp = dummy;
