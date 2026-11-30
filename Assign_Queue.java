@@ -21,6 +21,8 @@ public class Assign_Queue {
 
         Queue<Integer> q1 = new LinkedList<>();
         Queue<Integer> q2 = new LinkedList<>();
+
+        for(int i=0; i<ropes.length)
     }
     
     public static void main(String[] args){
