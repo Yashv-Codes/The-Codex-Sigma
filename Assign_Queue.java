@@ -5,7 +5,11 @@ public class Assign_Queue {
         q.add("1");
 
         for(int i=1; i<=n; i++){
-            
+            String curr = q.remove();
+            System.out.println(curr);
+
+            q.add(curr + "0");
+            q.add(curr + "1");
         }
     }
     
