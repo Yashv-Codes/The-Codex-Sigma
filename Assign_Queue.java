@@ -12,6 +12,8 @@ public class Assign_Queue {
             q.add(curr + "1");
         }
     }
+
+    public static int MinimumCost()
     
     public static void main(String[] args){
         generateBinary(5);
