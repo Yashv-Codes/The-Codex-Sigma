@@ -1,6 +1,6 @@
 import java.util.*;
 public class Assign_Queue {
-    public static void generateBinary(int n){
+    public static void generateBinary(int n){ // T.C. = O(n)
         Queue<String> q = new LinkedList<>();
         q.add("1");
 
