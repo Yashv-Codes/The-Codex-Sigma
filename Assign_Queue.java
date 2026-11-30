@@ -14,7 +14,8 @@ public class Assign_Queue {
     }
 
     public static int getMin(Queue<Integer> q1, Queue<Integer> q2){
-        if()
+        if(q1.isEmpty())
+            return 
     }
 
     public static int MinimumCost(int[] ropes){
