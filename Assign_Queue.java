@@ -43,7 +43,9 @@ public class Assign_Queue {
         while(q1.size() + q2.size() > 1){
             int first = getMin(q1, q2);
             int second = getMin(q1, q2);
-            
+            int merge = first + second;
+            totalcost += merge;
+            q2.add(merge);
         }
     }
     
