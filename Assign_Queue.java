@@ -36,7 +36,7 @@ public class Assign_Queue {
         Queue<Integer> q2 = new LinkedList<>();
 
         for(int i=0; i<ropes.length; i++){
-            q1.add(i);
+            q1.add(ropes[i]);
         }
         
         int totalcost = 0;
