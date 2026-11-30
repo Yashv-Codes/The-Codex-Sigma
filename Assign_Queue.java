@@ -5,7 +5,6 @@ public class Assign_Queue {
         q.add("1");
 
         for(int i=1; i<=n; i++){
-
             
         }
     }
