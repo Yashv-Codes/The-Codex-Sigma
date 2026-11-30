@@ -18,6 +18,8 @@ public class Assign_Queue {
             return 0;
 
         Arrays.sort(ropes);
+
+        Queue<Integer> q = 
     }
     
     public static void main(String[] args){
