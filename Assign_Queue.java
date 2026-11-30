@@ -30,6 +30,7 @@ public class Assign_Queue {
         if(ropes.length <= 1)
             return 0; 
         
+        // Sort for min values
         Arrays.sort(ropes);
 
         Queue<Integer> q1 = new LinkedList<>();
