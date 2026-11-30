@@ -17,7 +17,7 @@ public class Assign_Queue {
         if(ropes.length <= 1)
             return 0;
 
-        Array.sort(ropes);
+        Arrays.sort(ropes);
     }
     
     public static void main(String[] args){
