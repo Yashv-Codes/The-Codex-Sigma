@@ -20,10 +20,10 @@ public class Assign_Queue {
         if(q2.isEmpty())
             return q1.remove();
 
-        if(q1.peek() <= q2.peek()){
+        if(q1.peek() <= q2.peek())
             return q1.peek();
-            
-        }
+        else  
+        
     }
 
     public static int MinimumCost(int[] ropes){
