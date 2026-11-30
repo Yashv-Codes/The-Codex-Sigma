@@ -23,7 +23,7 @@ public class Assign_Queue {
         if(q1.peek() <= q2.peek())
             return q1.peek();
         else  
-        
+            return q2.peek();
     }
 
     public static int MinimumCost(int[] ropes){
