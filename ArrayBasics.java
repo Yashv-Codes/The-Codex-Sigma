@@ -1,4 +1,4 @@
-public class Array {
+public class ArrayBasics {
     public static void reverse_array(int arr[]){
         int first = 0;
         int last = arr.length-1;

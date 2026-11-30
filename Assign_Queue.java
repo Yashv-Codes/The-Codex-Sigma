@@ -30,7 +30,7 @@ public class Assign_Queue {
         if(ropes.length <= 1)
             return 0;
 
-        Array.sort(ropes);
+        ArrayBasics.sort(ropes);
 
         Queue<Integer> q1 = new LinkedList<>();
         Queue<Integer> q2 = new LinkedList<>();
