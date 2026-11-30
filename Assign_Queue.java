@@ -47,6 +47,7 @@ public class Assign_Queue {
             totalcost += merge;
             q2.add(merge);
         }
+        return totalcost;
     }
     
     public static void main(String[] args){
