@@ -20,6 +20,7 @@ public class Assign_Queue {
         Arrays.sort(ropes);
 
         Queue<Integer> q1 = new LinkedList<>();
+        Queue<Integer> q2 = new LinkedList<>();
     }
     
     public static void main(String[] args){
