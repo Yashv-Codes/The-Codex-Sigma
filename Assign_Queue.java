@@ -16,6 +16,7 @@ public class Assign_Queue {
     public static int MinimumCost(int[] ropes){
         if(ropes.length <= 1)
             return 0;
+        
     }
     
     public static void main(String[] args){
