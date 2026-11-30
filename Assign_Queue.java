@@ -26,7 +26,7 @@ public class Assign_Queue {
             return q2.remove();
     }
 
-    public static int MinimumCost(int[] ropes){
+    public static int MinimumCost(int[] ropes){ // T.C. = O(nlogn)
         if(ropes.length <= 1)
             return 0; 
         
