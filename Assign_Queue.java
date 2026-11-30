@@ -21,6 +21,7 @@ public class Assign_Queue {
             return q1.remove();
 
         if(q1.peek() <= q2.peek()){
+            return q1.peek();
             
         }
     }
