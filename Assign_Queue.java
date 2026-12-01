@@ -109,7 +109,8 @@ public class Assign_Queue {
         if(k <= 0 || k > q.size())
             return;
 
-        
+        Stack<Integer> s = new Stack<>();
+        while
     }
     
     public static void main(String[] args){
