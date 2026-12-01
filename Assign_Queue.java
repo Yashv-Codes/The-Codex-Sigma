@@ -100,7 +100,7 @@ public class Assign_Queue {
         }
         System.out.println("Jobs completed = "+countJobs);
         System.out.println("Max profit = "+totalprofit);
-        for
+        for(int i=0; )
     }
     
     public static void main(String[] args){
