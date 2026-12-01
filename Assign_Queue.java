@@ -66,7 +66,9 @@ public class Assign_Queue {
 
     public static void jobSequencing(Job[] jobs){
         // Sort jobs in descending order of profit (highest profit first)
-        Arrays.sort(jobs, new Comparator<Job>)()
+        Arrays.sort(jobs, new Comparator<Job>)(){
+            
+        }
 
         
     }
