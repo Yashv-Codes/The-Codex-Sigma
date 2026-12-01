@@ -113,3 +113,4 @@ public class Assign_Queue {
                        new Job('B', 1, 50);
     }                  new Job('C', 2, 20);
 }
+}
