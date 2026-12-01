@@ -8,7 +8,7 @@ public class Assign_Queue {
         public Job(char id, int deadline, int profit){
             this.id = id;
             this.deadline = deadline;
-
+            this.profit = profit;
         }
     }
     public static void generateBinary(int n){ // T.C. = O(n)
