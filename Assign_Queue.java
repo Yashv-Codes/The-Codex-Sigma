@@ -136,7 +136,7 @@ public class Assign_Queue {
         q.add(30);
         q.add(40);
         q.add(50);
-        
+        reverseFirstK(q)
     }
 }
     
