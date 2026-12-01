@@ -71,7 +71,8 @@ public class Assign_Queue {
                 return b.profit - a.profit;
             }
         });
-
+        
+        Find the maximum deadline to size our slots calendar
         
     }
     
