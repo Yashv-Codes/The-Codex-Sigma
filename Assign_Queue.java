@@ -126,11 +126,12 @@ public class Assign_Queue {
     public static void main(String[] args){
         // int[] ropes = {4, 6, 2, 3};
         // System.out.println(MinimumCost(ropes));
-        Job[] jobs = { new Job('A', 2, 100),
-                       new Job('B', 1, 50),
-                       new Job('C', 2, 20)};
+        // Job[] jobs = { new Job('A', 2, 100),
+        //                new Job('B', 1, 50),
+        //                new Job('C', 2, 20)};
         // jobSequencing(jobs);
         Queue<Integer> q = new LinkedList<>();
+        q.add()
     }
 }
     
