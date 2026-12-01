@@ -1,5 +1,9 @@
 import java.util.*;
 public class Assign_Queue {
+    static class Job{
+        char id;
+        int deadline
+    }
     public static void generateBinary(int n){ // T.C. = O(n)
         Queue<String> q = new LinkedList<>();
         q.add("1");
