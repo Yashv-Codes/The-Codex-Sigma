@@ -5,7 +5,7 @@ public class Assign_Queue {
         int deadline;
         int profit;
 
-        public Job(id, )
+        public Job(id, deadline, int profit)
     }
     public static void generateBinary(int n){ // T.C. = O(n)
         Queue<String> q = new LinkedList<>();
