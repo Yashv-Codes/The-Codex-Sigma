@@ -85,7 +85,10 @@ public class Assign_Queue {
         }
 
         // Pick highest-profit jobs first
-        for(int i=0; i<)
+        for(int i=0; i<jobs.length; i++){
+            Job curr = jobs[i];
+            for(int j)
+        }
     }
     
     public static void main(String[] args){
