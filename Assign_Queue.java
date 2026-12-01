@@ -110,7 +110,9 @@ public class Assign_Queue {
             return;
 
         Stack<Integer> s = new Stack<>();
-        while
+        for(int i=0; i<=k; i++){
+            s
+        }
     }
     
     public static void main(String[] args){
