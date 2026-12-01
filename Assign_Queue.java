@@ -98,7 +98,8 @@ public class Assign_Queue {
                 }
             }
         }
-        System.out.println("Total")
+        System.out.println("Jobs completed: "+countJobs);
+        
     }
     
     public static void main(String[] args){
