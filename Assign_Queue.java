@@ -103,7 +103,6 @@ public class Assign_Queue {
         for(int i=1; i<slots.length; i++){
             System.out.println(slots[i]);
         }
-        System.out.println();
     }
     
     public static void main(String[] args){
