@@ -110,6 +110,6 @@ public class Assign_Queue {
         // int[] ropes = {4, 6, 2, 3};
         // System.out.println(MinimumCost(ropes));
         Job[] jobs = { new Job('A', 2, 100);
-                       new Job
+                       new Job('B', 1, 50);
     }
 }
