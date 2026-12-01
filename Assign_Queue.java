@@ -92,7 +92,8 @@ public class Assign_Queue {
             for(int j=curr.deadline; j>=1; j--){
                 if(slots[j] == '-'){
                     slots[j] = curr.id;
-                    
+                    countJobs++;
+                    totalprofit += curr;
                 }
             }
         }
