@@ -103,10 +103,11 @@ public class Assign_Queue {
         for(int i=1; i<slots.length; i++){
             System.out.print(slots[i]+" ");
         }
+        System.out.println();
     }
     
     public static void main(String[] args){
-        int[] ropes = {4, 6, 2, 3};
-        System.out.println(MinimumCost(ropes));
+        // int[] ropes = {4, 6, 2, 3};
+        // System.out.println(MinimumCost(ropes));
     }
 }
