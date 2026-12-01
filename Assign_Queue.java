@@ -76,6 +76,7 @@ public class Assign_Queue {
         int maxdeadline = 0;
         for(int i=0; i<jobs.length; i++){
            maxdeadline = Math.max(maxdeadline, jobs[i].deadline);
+        }
     }
     
     public static void main(String[] args){
