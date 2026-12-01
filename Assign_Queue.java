@@ -140,6 +140,7 @@ public class Assign_Queue {
         while(!q.isEmpty()){
             System.out.print(q.remove()+" ");
         }
+        System.out.println();
     }
 }
     
