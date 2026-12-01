@@ -88,7 +88,10 @@ public class Assign_Queue {
         for(int i=0; i<jobs.length; i++){
             Job curr = jobs[i];
             for(int j=curr.deadline; j>=1; j--){
-                if(slots[j] == '-')
+                if(slots[j] == '-'){
+                    slots[j] = curr.id;
+                    
+                }
             }
         }
     }
