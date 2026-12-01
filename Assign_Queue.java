@@ -93,7 +93,8 @@ public class Assign_Queue {
                 if(slots[j] == '-'){
                     slots[j] = curr.id;
                     countJobs++;
-                    totalprofit += curr;
+                    totalprofit += curr.profit;
+                    break;
                 }
             }
         }
