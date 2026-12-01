@@ -108,6 +108,8 @@ public class Assign_Queue {
     public static void reverseFirstK(Queue<Integer> q, int k){
         if(k <= 0 || k > q.size())
             return;
+
+        
     }
     
     public static void main(String[] args){
