@@ -117,6 +117,10 @@ public class Assign_Queue {
         while(!s.isEmpty()){
             q.add(s.pop());
         }
+
+        for(int i=0; i<q.size()-k; i++){
+            q.add(q.remove());
+        }
     }
     
     public static void main(String[] args){
@@ -125,7 +129,7 @@ public class Assign_Queue {
         Job[] jobs = { new Job('A', 2, 100),
                        new Job('B', 1, 50),
                        new Job('C', 2, 20)};
-        jobSequencing(jobs);
+        // jobSequencing(jobs);
     }
 }
     
