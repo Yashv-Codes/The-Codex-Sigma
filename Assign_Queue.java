@@ -98,7 +98,7 @@ public class Assign_Queue {
                 }
             }
         }
-        
+        System.out.println("Total")
     }
     
     public static void main(String[] args){
