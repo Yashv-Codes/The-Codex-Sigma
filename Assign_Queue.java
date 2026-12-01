@@ -83,6 +83,8 @@ public class Assign_Queue {
         for(int i=0; i<slots.length; i++){
             slots[i] = '-';
         }
+        int countJobs = 0;
+        int totalprofit = 0;
 
         // Pick highest-profit jobs first
         for(int i=0; i<jobs.length; i++){
