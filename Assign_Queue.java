@@ -111,5 +111,5 @@ public class Assign_Queue {
         // System.out.println(MinimumCost(ropes));
         Job[] jobs = { new Job('A', 2, 100);
                        new Job('B', 1, 50);
-    }
+    }                  new Job('C, 2, 20)
 }
