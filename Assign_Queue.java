@@ -111,7 +111,7 @@ public class Assign_Queue {
 
         Stack<Integer> s = new Stack<>();
         for(int i=0; i<=k; i++){
-            s
+            s.push(q.remove());
         }
     }
     
