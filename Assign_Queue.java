@@ -105,7 +105,7 @@ public class Assign_Queue {
         }
     }
 
-    public static void reverseKele
+    public static void reverseFirstK
     
     public static void main(String[] args){
         // int[] ropes = {4, 6, 2, 3};
