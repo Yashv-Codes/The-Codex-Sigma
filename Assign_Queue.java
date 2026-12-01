@@ -81,7 +81,7 @@ public class Assign_Queue {
         // Create slots array (index 1 to maxDeadline)
         char[] slots = new char[maxdeadline+1];
         for(int i=0; i<slots.length; i++){
-            slots[i] = "";
+            slots[i] = 
         }
     }
     
