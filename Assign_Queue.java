@@ -78,7 +78,8 @@ public class Assign_Queue {
            maxdeadline = Math.max(maxdeadline, jobs[i].deadline);
         }
 
-        
+        // Create slots array (index 1 to maxDeadline)
+        char[] slots = new char[maxdeadline + 1]
     }
     
     public static void main(String[] args){
