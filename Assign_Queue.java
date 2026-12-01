@@ -76,7 +76,7 @@ public class Assign_Queue {
         int maxdeadline = 0;
         for(int i=0; i<jobs.length; i++){
             if(jobs[i] > maxdeadline)
-                max
+                maxdeadline = jobs[i];
         }
     }
     
