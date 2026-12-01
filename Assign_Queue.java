@@ -113,6 +113,8 @@ public class Assign_Queue {
         for(int i=0; i<k; i++){
             s.push(q.remove());
         }
+
+        while(!s.isEmpty)
     }
     
     public static void main(String[] args){
