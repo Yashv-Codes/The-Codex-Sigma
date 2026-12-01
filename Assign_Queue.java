@@ -136,8 +136,10 @@ public class Assign_Queue {
         q.add(30);
         q.add(40);
         q.add(50);
-        reverseFirstK(q,2);
-        
+        reverseFirstK(q,3);
+        while(!q.isEmpty()){
+            System.out.print(q.remove+" ");
+        }
     }
 }
     
