@@ -112,6 +112,7 @@ public class Assign_Queue {
         Job[] jobs = { new Job('A', 2, 100),
                        new Job('B', 1, 50),
                        new Job('C', 2, 20)};
+        jobSequencing(jobs);
     }
 }
     
