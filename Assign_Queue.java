@@ -64,7 +64,7 @@ public class Assign_Queue {
         return totalcost;
     }
 
-    public static 
+    public static void jobSequencing()
     
     public static void main(String[] args){
         int[] ropes = {4, 6, 2, 3};
