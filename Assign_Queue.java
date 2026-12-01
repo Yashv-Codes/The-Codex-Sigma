@@ -104,6 +104,8 @@ public class Assign_Queue {
             System.out.println(slots[i]);
         }
     }
+
+    public static void reverseKele
     
     public static void main(String[] args){
         // int[] ropes = {4, 6, 2, 3};
