@@ -72,7 +72,7 @@ public class Assign_Queue {
             }
         });
         
-        // Find the maximum deadline to size our slots calendar
+        // Find the maximum deadline to size our slots 
         int maxdeadline = 0;
         for(int i=0; i<jobs.length; i++){
            maxdeadline = Math.max(maxdeadline, jobs[i].deadline);
