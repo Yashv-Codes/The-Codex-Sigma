@@ -131,7 +131,12 @@ public class Assign_Queue {
         //                new Job('C', 2, 20)};
         // jobSequencing(jobs);
         Queue<Integer> q = new LinkedList<>();
-        q.add()
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        q.add(40);
+        q.add(50);
+        
     }
 }
     
