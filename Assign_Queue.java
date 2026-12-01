@@ -83,6 +83,8 @@ public class Assign_Queue {
         for(int i=0; i<slots.length; i++){
             slots[i] = '-';
         }
+
+        
     }
     
     public static void main(String[] args){
