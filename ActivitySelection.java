@@ -5,7 +5,7 @@ public class ActivitySelection {
     public static void maxActivities(int[] start, int[] end) {
         int n = start.length;
 
-        //  Store [originalIndex, startTime, endTime] in a 2D array
+        //  Store in a 2D array if endtime not sorted
         int[][] activities = new int[n][3];
         for (int i = 0; i < n; i++) {
             activities[i][0] = i;        // original index
