@@ -1,6 +1,6 @@
 import java.util.*;
 public class MaxLenChain {
     public static void main(String[] args){
-        
+        int[][] pairs = {{5, 24}}
     }
 }
