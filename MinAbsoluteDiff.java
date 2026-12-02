@@ -6,5 +6,10 @@ public class MinAbsoluteDiff {
 
         Arrays.sort(A);
         Arrays.sort(B);
+
+        int minDiff = 0;
+        for(int i=0; i<A.length; i++){
+            
+        }
     }
 }
