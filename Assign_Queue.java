@@ -160,7 +160,7 @@ public class Assign_Queue {
         // System.out.println();
         int[] arr = {1, 3, -1, -3, 5, 3, 6, 7};
         maxSlidingWindow(arr, 3);
-        System.out.println()
+        System.out.println(Arrays.toString(ans));
     }
 }
     
