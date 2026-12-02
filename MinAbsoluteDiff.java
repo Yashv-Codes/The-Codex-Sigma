@@ -1,6 +1,7 @@
 import java.util.*;
 public class MinAbsoluteDiff {
     public static void main(String[] args){
-        int A = {4, 2, 9, 6
+        int[] A = {4, 2, 9, 6};
+        int[] B
     }
 }
