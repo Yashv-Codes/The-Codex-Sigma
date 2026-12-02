@@ -15,6 +15,7 @@ public class FractionalKnapsack {
 
         // Ascending order
         Arrays.sort(ratio, Comparator.comparingDouble(o -> o[1]));
+        int Capacity = W;
 
         // Backwards loop
         
