@@ -25,7 +25,9 @@ public class FractionalKnapsack {
                 totalval += val[i];
                 Capacity -= wt[i];
             }
-            else{} 
+            else{
+                // Fractional weight
+            } 
 
         }
     }
