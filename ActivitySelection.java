@@ -13,7 +13,7 @@ public class ActivitySelection {
             activities[i][2] = end[i];   // end time
         }
 
-        // 2. Sort rows by end time (column 2) ascending
+        // 2. Sort 
         Arrays.sort(activities, new Comparator<int[]>() {
             public int compare(int[] a, int[] b) {
                 return a[2] - b[2];
