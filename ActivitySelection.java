@@ -37,7 +37,6 @@ public class ActivitySelection {
     }
 
     public static void main(String[] args) {
-        // Unsorted end times example
         int[] start = {5, 1, 3, 0, 8, 5};
         int[] end   = {9, 2, 4, 6, 9, 7};
 
