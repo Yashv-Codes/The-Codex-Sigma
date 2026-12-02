@@ -18,6 +18,8 @@ public class FractionalKnapsack {
         int Capacity = W;
 
         // Backwards loop
-        
+        for(int i=n-1; i>=0; i--){
+            
+        }
     }
 }
