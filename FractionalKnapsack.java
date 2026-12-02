@@ -10,7 +10,7 @@ public class FractionalKnapsack {
         int[][] ratio = new int[n][2];
         for(int i=0; i<n; i++){
             ratio[i][0] = i; // Original idx
-            
+            ratio[i][2] = val[i] / wt[i];
         }
     }
 }
