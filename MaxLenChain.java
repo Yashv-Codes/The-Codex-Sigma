@@ -7,7 +7,7 @@ public class MaxLenChain {
         int chainEnd = pairs[0][1];
 
         for(int i=0; i<pairs.length; i++){
-            
+            if(pairs[i][0] > chainEnd)
         }
     }
 }
