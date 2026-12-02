@@ -135,8 +135,9 @@ public class Assign_Queue {
             for(int j=i; j<i+k; j++){
                 max = Math.max(max, arr[j]);
             }
-            ans[i] = max; // store value in ans arr of all k size windows
+            ans[i] = max; // store value in ans of all k size windows
         }
+        return ans;
     }
     
     public static void main(String[] args){
