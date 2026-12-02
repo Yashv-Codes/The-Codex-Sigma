@@ -124,7 +124,8 @@ public class Assign_Queue {
     }
 
     public static int[] maxSlidingWindow(int[] arr, int k){
-        if(arr.length == 0 || k <= 0 || k )
+        if(arr.length == 0 || k <= 0 || k > arr.length)
+            return new int[0];
     }
     
     public static void main(String[] args){
