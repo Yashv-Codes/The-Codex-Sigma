@@ -1,7 +1,5 @@
 import java.util.*;
-
 public class ActivitySelection {
-
     public static void maxActivities(int[] start, int[] end) {
         int n = start.length;
 
