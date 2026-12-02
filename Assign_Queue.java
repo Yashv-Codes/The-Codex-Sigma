@@ -130,17 +130,17 @@ public class Assign_Queue {
         //                new Job('B', 1, 50),
         //                new Job('C', 2, 20)};
         // jobSequencing(jobs);
-        Queue<Integer> q = new LinkedList<>();
-        q.add(10);
-        q.add(20);
-        q.add(30);
-        q.add(40);
-        q.add(50);
-        reverseFirstK(q,3);
-        while(!q.isEmpty()){
-            System.out.print(q.remove()+" ");
-        }
-        System.out.println();
+        // Queue<Integer> q = new LinkedList<>();
+        // q.add(10);
+        // q.add(20);
+        // q.add(30);
+        // q.add(40);
+        // q.add(50);
+        // reverseFirstK(q,3);
+        // while(!q.isEmpty()){
+        //     System.out.print(q.remove()+" ");
+        // }
+        // System.out.println();
     }
 }
     
