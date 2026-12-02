@@ -9,7 +9,7 @@ public class MinAbsoluteDiff {
 
         int minDiff = 0;
         for(int i=0; i<A.length; i++){
-            
+            minDiff += Math.abs(A[i])
         }
     }
 }
