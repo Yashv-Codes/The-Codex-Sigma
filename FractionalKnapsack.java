@@ -32,6 +32,6 @@ public class FractionalKnapsack {
                 break; // Bag full
             }
         }
-        System.out.println(Total val = +totalval);
+        System.out.println("Total val = "+totalval);
     }
 }
