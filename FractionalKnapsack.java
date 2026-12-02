@@ -22,7 +22,8 @@ public class FractionalKnapsack {
         for(int i=n-1; i>=0; i--){
             int idx = (int)ratio[i][1]; // get org idx of this item
             if(Capacity >= wt[i])
-                tatalval += 
+                totalval += val[i];
+
         }
     }
 }
