@@ -132,7 +132,9 @@ public class Assign_Queue {
         int max = 0;
 
         for(int i=0; i<=n-k; i++){ // At i = n-k , the j will have last valid window of k size
-            for(int j=i; j<i+k; j++)
+            for(int j=i; j<i+k; j++){
+                max = Math.max(max, arr[j]);
+            }
         }
     }
     
