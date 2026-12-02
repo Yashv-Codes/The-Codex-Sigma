@@ -1,6 +1,6 @@
 import java.util.*;
 public class MinAbsoluteDiff {
     public static void main(String[] args){
-        int A = {1, 2, 3
+        int A = {4, 2, 9, 6
     }
 }
