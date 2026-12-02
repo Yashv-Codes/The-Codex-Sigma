@@ -4,7 +4,7 @@ public class MinAbsoluteDiff {
         int[] A = {4, 2, 9, 6};
         int[] B = {7, 3, 1, 5};
 
-        Arrays,sort(A);
-        
+        Arrays.sort(A);
+        Arrays.sort(B);
     }
 }
