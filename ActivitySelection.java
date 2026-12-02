@@ -48,8 +48,5 @@ public class ActivitySelection {
         int[] end   = {9, 2, 4, 6, 9, 7};
 
         maxActivities(start, end);
-        // Output:
-        // Max Activities = 4
-        // A1 A2 A5 A4
     }
 }
