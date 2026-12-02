@@ -137,7 +137,7 @@ public class Assign_Queue {
             }
             ans[i] = max; // store value in ans of all k size windows
         }
-        return Arrays.toString(ans);
+        return ans;
     }
     
     public static void main(String[] args){
