@@ -27,7 +27,9 @@ public class FractionalKnapsack {
             }
             else{
                 // Fractional weight
-                totalval += (ratio[i])
+                totalval += (ratio[i][1] * Capacity);
+                Capacity = 0;
+                break; // Bag full
             } 
 
         }
