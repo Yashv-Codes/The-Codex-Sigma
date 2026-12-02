@@ -5,7 +5,7 @@ public class ActivitySelection {
     public static void maxActivities(int[] start, int[] end) {
         int n = start.length;
 
-        // 1. Store [originalIndex, startTime, endTime] in a 2D array
+        //  Store [originalIndex, startTime, endTime] in a 2D array
         int[][] activities = new int[n][3];
         for (int i = 0; i < n; i++) {
             activities[i][0] = i;        // original index
@@ -13,7 +13,7 @@ public class ActivitySelection {
             activities[i][2] = end[i];   // end time
         }
 
-        // 2. Sort 
+        // 2. Sort by lambda func
         Arrays.sort(activities, new Comparator<int[]>() {
             public int compare(int[] a, int[] b) {
                 return a[2] - b[2];
