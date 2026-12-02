@@ -11,5 +11,7 @@ public class MinAbsoluteDiff {
         for(int i=0; i<A.length; i++){
             minDiff += Math.abs(A[i] - B[i]);
         }
+
+        System.out.println("Min Absolute Diff = "+minDiff);
     }
 }
