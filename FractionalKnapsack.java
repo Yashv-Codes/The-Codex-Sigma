@@ -27,7 +27,7 @@ public class FractionalKnapsack {
             }
             else{
                 // Fractional weight
-                totalval += (ratio)
+                totalval += (ratio[i])
             } 
 
         }
