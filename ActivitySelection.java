@@ -12,7 +12,7 @@ public class ActivitySelection {
         }
 
         // Sort by lambda func
-        Arrays.sort(activities, )
+        Arrays.sort(activities, Comparator.comparingDouble)
 
         // Always pick the first activity (earliest end time)
         ArrayList<Integer> ans = new ArrayList<>();
