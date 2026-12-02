@@ -30,8 +30,8 @@ public class FractionalKnapsack {
                 totalval += (ratio[i][1] * Capacity);
                 Capacity = 0;
                 break; // Bag full
-            } 
-
+            }
         }
+        System.out.println(Total val = +totalval);
     }
 }
