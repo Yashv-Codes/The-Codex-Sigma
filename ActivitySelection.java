@@ -20,13 +20,13 @@ public class ActivitySelection {
             }
         });
 
-        // 3. Always pick the first activity (earliest end time)
+        // Always pick the first activity (earliest end time)
         ArrayList<Integer> ans = new ArrayList<>();
         int maxAct = 1;
         ans.add(activities[0][0]);
         int lastEnd = activities[0][2];
 
-        // 4. Pick next activity whose start time >= lastEnd
+        // Pick next activity whose start time >= lastEnd
         for (int i = 1; i < n; i++) {
             if (activities[i][1] >= lastEnd) {
                 maxAct++;
