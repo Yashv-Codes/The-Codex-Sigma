@@ -22,7 +22,7 @@ public class FractionalKnapsack {
         for(int i=n-1; i>=0; i--){
             int idx = (int)ratio[i][0]; // get org idx of this item
             if(Capacity >= wt[idx]){
-                totalval += val[idx];
+                totalval += val[idx]; // take full item
                 Capacity -= wt[idx];
             }
             else{
