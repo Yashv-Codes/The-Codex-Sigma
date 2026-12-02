@@ -12,5 +12,6 @@ public class MaxLenChain {
                 chainEnd = pairs[i][1];
             }
         }
+        System.out.println("Longest Chain = "+ans);
     }
 }
