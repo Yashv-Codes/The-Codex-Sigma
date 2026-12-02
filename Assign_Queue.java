@@ -159,7 +159,7 @@ public class Assign_Queue {
         // }
         // System.out.println();
         int[] arr = {1, 3, -1, -3, 5, 3, 6, 7};
-        maxSlidingWindow(arr, 3);
+        int[] ans = maxSlidingWindow(arr, 3);
         
     }
 }
