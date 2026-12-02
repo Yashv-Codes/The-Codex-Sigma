@@ -14,6 +14,6 @@ public class FractionalKnapsack {
         }
 
         // Ascending order
-        Arrays.sort(ratio, Comparator.comparing)
+        Arrays.sort(ratio, Comparator.comparingDouble(o) -> o(1));
     }
 }
