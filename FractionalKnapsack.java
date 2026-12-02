@@ -5,6 +5,6 @@ public class FractionalKnapsack {
         int[] wt = {10, 20, 30};
         int W = 50;
 
-        
+        // Store in @
     }
 }
