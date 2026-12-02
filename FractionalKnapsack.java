@@ -12,5 +12,8 @@ public class FractionalKnapsack {
             ratio[i][0] = i; // Original idx
             ratio[i][2] = val[i] / wt[i];
         }
+
+        // Ascending order
+        Arrays.sort(ratio, Comparator.comparing)
     }
 }
