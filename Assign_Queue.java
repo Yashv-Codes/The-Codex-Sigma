@@ -131,7 +131,7 @@ public class Assign_Queue {
         int[] ans = new int[n-k+1];
         int max = 0;
 
-        for(int i=0; i<=n-k; i++){ // At i = n-k 
+        for(int i=0; i<=n-k; i++){ // At i = n-k , the j will have last valid window of k size
             for(int j=i; j<i+k; j++)
         }
     }
