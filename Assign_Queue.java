@@ -158,6 +158,7 @@ public class Assign_Queue {
         //     System.out.print(q.remove()+" ");
         // }
         // System.out.println();
+        int[] arr[] = {1,   3,  -1,  -3,   5,   3,   6,   7}
     }
 }
     
