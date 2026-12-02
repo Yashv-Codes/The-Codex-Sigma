@@ -5,7 +5,9 @@ public class FractionalKnapsack {
         int[] wt = {10, 20, 30};
         int W = 50;
         int n = val.length;
+
         // Store in 2D Array
         int[][] ratio = new int[n][2];
+        
     }
 }
