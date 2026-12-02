@@ -129,6 +129,10 @@ public class Assign_Queue {
 
         int n = arr.length;
         int[] ans = new int[n-k+1];
+
+        for(int i=0; i<=n-k; i++){
+            for(int j)
+        }
     }
     
     public static void main(String[] args){
