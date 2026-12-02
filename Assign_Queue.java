@@ -132,7 +132,7 @@ public class Assign_Queue {
         int max = 0;
 
         for(int i=0; i<=n-k; i++){
-            for(int j=i)
+            for(int j=i; j<i+k; j++)
         }
     }
     
