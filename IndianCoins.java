@@ -9,7 +9,9 @@ public class IndianCoins {
 
         ArrayList<Integer> ans = new ArrayList<>();
         for(int i=0; i<coins.length; i++){
-            if(coins[i])
+            if(coins[i] < amt){
+                while(coins[i] <= amt)
+            }
         }
 
     }
