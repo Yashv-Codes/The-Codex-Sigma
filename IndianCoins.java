@@ -14,7 +14,7 @@ public class IndianCoins {
                 while(coins[i] <= amt){
                     countOfcoins++;
                     ans.add(i);
-                    coins[i]
+                    amt -= coins[i];
                 }
             }
         }
