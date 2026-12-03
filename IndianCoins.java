@@ -8,7 +8,9 @@ public class IndianCoins {
         Arrays.sort(coins, Comparator.reverseOrder());
 
         ArrayList<Integer> ans = new ArrayList<>();
-        
+        for(int i=0; i<coins.length; i++){
+            if(coins[i])
+        }
 
     }
 }
