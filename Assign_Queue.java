@@ -84,7 +84,7 @@ public class Assign_Queue {
 
         // Pick highest-profit jobs first
         for(int i=0; i<jobs.length; i++){
-            Job curr = jobs[i]; // curr works as obj of class Job
+            Job curr = jobs[i]; // curr is obj of class Job
             for(int j=curr.deadline; j>=1; j--){
                 if(slots[j] == '-'){
                     slots[j] = curr.id;
