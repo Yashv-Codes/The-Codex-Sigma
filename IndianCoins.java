@@ -18,6 +18,6 @@ public class IndianCoins {
                 }
             }
         }
-        System.out.println("")
+        System.out.println("Total min coins used")
     }
 }
