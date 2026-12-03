@@ -66,7 +66,7 @@ public class Assign_Queue {
 
     public static void jobSequencing(Job[] jobs){
         // Sort jobs in descending order of profit (highest profit first)
-        Arrays.sort(jobs, )
+        Arrays.sort(jobs, (a, b))
         
         // Find the maximum deadline to size our slots 
         int maxdeadline = 0;
