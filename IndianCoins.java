@@ -20,7 +20,7 @@ public class IndianCoins {
         }
         System.out.println("Total min coin/note used = "+countOfcoins);
         for(int i=0; i<ans.size(); i++){
-            System.out.print(ans.get(i)+" + " ");
+            System.out.print(ans.get(i)+
         }
     }
 }
