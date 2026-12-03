@@ -6,6 +6,8 @@ public class IndianCoins {
         
         // Desc order
         Arrays.sort(coins, Comparator.reverseOrder());
+
+        ArrayList<Integer> ans = new ArrayList<>();
         
 
     }
