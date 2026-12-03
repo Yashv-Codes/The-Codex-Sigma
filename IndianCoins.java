@@ -13,8 +13,8 @@ public class IndianCoins {
             if(coins[i] <= amt){
                 while(coins[i] <= amt){
                     countOfcoins++;
-                    ans.add(i)
- 
+                    ans.add(i);
+                    coins[i]
                 }
             }
         }
