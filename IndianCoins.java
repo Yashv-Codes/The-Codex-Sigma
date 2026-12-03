@@ -3,7 +3,8 @@ public class IndianCoins {
     public static void main(String[] args){
         Integer coins[] = {1, 2, 5, 10, 20, 50, 100, 500, 2000};
         int amt = 456;
-        
+        countOfcoins = 0;
+
         // Desc order
         Arrays.sort(coins, Comparator.reverseOrder());
 
@@ -12,6 +13,7 @@ public class IndianCoins {
             if(coins[i] <= amt){
                 while(coins[i] <= amt){
                     
+ 
                 }
             }
         }
