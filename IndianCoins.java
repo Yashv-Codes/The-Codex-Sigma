@@ -18,6 +18,6 @@ public class IndianCoins {
                 }
             }
         }
-        System.out.println("Total min coins used")
+        System.out.println("Total min coin/note used = "+countOfcoins)
     }
 }
