@@ -30,5 +30,7 @@ public class ChocolaProblem {
             hp++;
             h++;
         }
+
+        while(v < costVer.length)
     }
 }
