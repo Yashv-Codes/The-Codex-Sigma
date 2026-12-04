@@ -9,6 +9,8 @@ public class ChocolaProblem {
         int hp = 1, vp = 1; // pieces
         int cost = 0;
 
-        while(h < cost)
+        while(h < costHor.length && v < costVer.length){
+            
+        }
     }
 }
