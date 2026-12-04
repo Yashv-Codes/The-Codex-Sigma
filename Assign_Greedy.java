@@ -32,7 +32,7 @@ public class Assign_Greedy {
         return 0; // not exists in range
 
         // Optimized version
-        int largestOdd = (R )
+        int largestOdd = (R % 2 != 0)? R : (R - 1;
     }
 
     public static void main(String[] args){
