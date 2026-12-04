@@ -23,9 +23,9 @@ public class Strings_basics {
         return false;
     }
     public static void main(String[] args){
-        char arr[] = {'a', 'b', 'c', 'd'};
+        //char arr[] = {'a', 'b', 'c', 'd'};
         // String str = "Yash Verma";
-        String str1 = new String("xyz");
+        //String str1 = new String("xyz");
         // Scanner sc = new Scanner(System.in);
         // System.out.print("Enter a string: ");
         // String name = sc.nextLine();
@@ -39,8 +39,8 @@ public class Strings_basics {
         // System.out.println(str2); 
         // System.out.println(str2.charAt(0));
 
-        String name = "Kisna Tailor";
-        String str = "noon";
+        //String name = "Kisna Tailor";
+        //String str = "noon";
         String s1 = "tony";
         String s2 = new String("tony");
         System.out.println(comparision(s1,s2));
