@@ -35,6 +35,8 @@ public class Assign_Greedy {
         int largestOdd = (R % 2 != 0)? R : R - 1;
         int ans = largestOdd - 2 * (k - 1);
         if(ans < L)
+            return 0; // not in range
+        return ans;
     }
 
     public static void main(String[] args){
