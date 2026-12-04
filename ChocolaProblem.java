@@ -13,7 +13,8 @@ public class ChocolaProblem {
             // Horizontal cut cost
             if(costVer[v] <= costHor[h]){
                 cost += (costHor[h] * vp);
-                
+                hp++;
+                h++;
             }
         }
     }
