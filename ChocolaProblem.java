@@ -36,5 +36,6 @@ public class ChocolaProblem {
             vp++;
             v++;
         }
+        return cost;
     }
 }
