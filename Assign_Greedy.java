@@ -40,8 +40,6 @@ public class Assign_Greedy {
     }
 
     public static void main(String[] args){
-        // String str = "LRRRRLLRLLRL";
-        // System.out.println("Max balance partition = "+balancePartition(str));
-        System.out.println("Kth Largest odd no = "+KthLargestOdd(-10, -4, 2));
+        
     }
 }
