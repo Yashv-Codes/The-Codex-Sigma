@@ -40,8 +40,8 @@ public class ChocolaProblem {
     }
 
     public static void main(String[] args){
-        int[] costVer = {2, 1, 3, 1, 4};
-        int[] costHor = {4, 1, 2};
+        Integer[] costVer = {2, 1, 3, 1, 4};
+        Integer[] costHor = {4, 1, 2};
         System.out.println("Min cuts cost = "+minCutCost(costVer, costHor));
     }
 }
