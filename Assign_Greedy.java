@@ -5,7 +5,7 @@ public class Assign_Greedy {
         int ans = 0;
 
         for(int i=0; i<str.length(); i++){
-
+            
         }
     }
 }
