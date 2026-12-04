@@ -7,6 +7,8 @@ public class ChocolaProblem {
 
         int h = 0, v = 0; // pointers
         int hp = 1, vp = 1; // pieces
-        
+        int cost = 0;
+
+        while(h < cost)
     }
 }
