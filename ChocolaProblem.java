@@ -18,7 +18,9 @@ public class ChocolaProblem {
             }
             // Vertical cut cost
             else{
-                
+                cost += (costVer[v] * hp);
+                vp++;
+                v++;
             }
         }
     }
