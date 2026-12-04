@@ -12,7 +12,7 @@ public class Static_keyword {
 class Student{
     int roll;
     String name;
-    static String schoolname;
+    String schoolname;
 
     void setname(String name){
         this.name = name;
