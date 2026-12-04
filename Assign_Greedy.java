@@ -22,7 +22,7 @@ public class Assign_Greedy {
             return 0; 
 
         int count = 0;
-        for(int i=R; i>=L; i--){ // reverse loop b/c first 
+        for(int i=R; i>=L; i--){
             if(i % 2 != 0)
                 count++;
             
@@ -32,6 +32,7 @@ public class Assign_Greedy {
         return 0; // not exists in range
 
         // Optimized version
+        
     }
 
     public static void main(String[] args){
