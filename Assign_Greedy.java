@@ -19,6 +19,6 @@ public class Assign_Greedy {
     }
 
     public static void main(String[] args){
-        String str = "LR"
+        String str = "LRRRRLLRLLR";
     }
 }
