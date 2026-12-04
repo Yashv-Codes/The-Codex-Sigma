@@ -21,7 +21,7 @@ public class Assign_Greedy {
         if(k <= 0)
             return 0;
         int count = 0;
-        for(int)
+        for(int i=R; i<=L)
     }
 
     public static void main(String[] args){
