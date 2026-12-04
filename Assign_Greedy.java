@@ -17,7 +17,11 @@ public class Assign_Greedy {
         return ans;
     }
 
-    public static int KthLargestOdd(i)
+    public static int KthLargestOdd(int k){
+        if(k <= 0)
+            return 0;
+        int count = 0;
+    }
 
     public static void main(String[] args){
         String str = "LRRRRLLRLLRL";
