@@ -38,4 +38,8 @@ public class ChocolaProblem {
         }
         return cost;
     }
+
+    public static void main(String[] args){
+        
+    }
 }
