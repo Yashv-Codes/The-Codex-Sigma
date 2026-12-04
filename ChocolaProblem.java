@@ -4,5 +4,8 @@ public class ChocolaProblem {
         // Sort in Desc order
         Arrays.sort(costVer, Collections.reverseOrder());
         Arrays.sort(costHor, Collections.reverseOrder());
+
+        int h = 0, v = 0; // pointers
+        
     }
 }
