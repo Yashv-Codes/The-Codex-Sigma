@@ -27,6 +27,7 @@ public class Assign_Greedy {
             if(count == k)
                 return i;
         }
+        return 0; // if not exists in range
     }
 
     public static void main(String[] args){
