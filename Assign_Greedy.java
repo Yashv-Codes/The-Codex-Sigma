@@ -34,6 +34,7 @@ public class Assign_Greedy {
         // Optimized version
         int largestOdd = (R % 2 != 0)? R : R - 1;
         int ans = largestOdd - 2 * (k - 1);
+        if(ans < L)
     }
 
     public static void main(String[] args){
