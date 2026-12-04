@@ -1,4 +1,4 @@
 import java.util.*;
 public class ChocolaProblem {
-    public 
+    public static int minCutCost
 }
