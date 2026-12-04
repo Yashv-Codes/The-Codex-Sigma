@@ -31,6 +31,10 @@ public class ChocolaProblem {
             h++;
         }
 
-        while(v < costVer.length)
+        while(v < costVer.length){
+            cost += (costVer[v] * hp);
+            vp++;
+            v++;
+        }
     }
 }
