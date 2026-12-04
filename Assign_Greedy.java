@@ -18,7 +18,8 @@ public class Assign_Greedy {
     }
 
     public static int KthLargestOdd(int L, int R, int k){
-        return 0; // if not exists in range
+        if(k <= 0)
+            return 0; // if not exists in range
 
         // Optimized version
     }
