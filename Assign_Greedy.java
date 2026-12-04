@@ -25,9 +25,11 @@ public class Assign_Greedy {
         for(int i=R; i>=L; i--){
             if(i % 2 != 0)
                 count++;
-            if(count)
+            
+            if(count == k)
+                return i;
         }
-
+        return 0; // 
         // Optimized version
     }
 
