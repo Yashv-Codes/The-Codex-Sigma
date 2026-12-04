@@ -19,7 +19,10 @@ public class Assign_Greedy {
 
     public static int KthLargestOdd(int L, int R, int k){
         if(k <= 0)
-            return 0; // if not exists in range
+            return 0; 
+
+        int count = 0;
+        for(int i=R; i>=L; i--)
 
         // Optimized version
     }
