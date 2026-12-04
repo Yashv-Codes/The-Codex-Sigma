@@ -1,4 +1,4 @@
 //import java.util.*;
 public class Assign_Greedy {
-    public static int 
+    public static int balancePartition
 }
