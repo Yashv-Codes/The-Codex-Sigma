@@ -31,7 +31,7 @@ public class Assign_Greedy {
         }
         //return 0; // not exists in range
 
-        // Optimized version
+        // OPTIMIZED
         int largestOdd = (R % 2 != 0)? R : R - 1;
         int ans = largestOdd - 2 * (k - 1); 
         if(ans < L)
