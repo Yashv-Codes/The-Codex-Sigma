@@ -29,10 +29,10 @@ public class Assign_Greedy {
             if(count == k)
                 return i;
         }
-        return 0; // not exists in range
+        //return 0; // not exists in range
 
         // Optimized version
-        int largestOdd = (R % 2 != 0)? R : (R - 1);
+        int largestOdd = (R % 2 != 0)? R : R - 1;
     }
 
     public static void main(String[] args){
