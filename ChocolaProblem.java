@@ -10,7 +10,8 @@ public class ChocolaProblem {
         int cost = 0;
 
         while(h < costHor.length && v < costVer.length){
-            // 
+            // Horizontal cut cost
+            if(costVer[])
         }
     }
 }
