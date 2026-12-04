@@ -17,4 +17,6 @@ public class Assign_Greedy {
         }
         return ans;
     }
+
+    public static void main(String[])
 }
