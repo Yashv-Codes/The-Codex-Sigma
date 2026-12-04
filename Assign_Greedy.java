@@ -15,5 +15,6 @@ public class Assign_Greedy {
             if(balance == 0)
                 ans++;
         }
+        return ans;
     }
 }
