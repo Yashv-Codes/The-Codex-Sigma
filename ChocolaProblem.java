@@ -26,7 +26,9 @@ public class ChocolaProblem {
 
         // Leftover Cuts
         while(h < costHor.length){
-            cost += (costHor[h])
+            cost += (costHor[h] * vp);
+            hp++;
+            h++;
         }
     }
 }
