@@ -1,6 +1,6 @@
 import java.util.*;
 public class ChocolaProblem {
-    public static int minCutCost(int[] costVer, int[] costHor){
+    public static int minCutCost(Integer[] costVer, Integer[] costHor){
         // Sort in Desc order
         Arrays.sort(costVer, Collections.reverseOrder());
         Arrays.sort(costHor, Collections.reverseOrder());
