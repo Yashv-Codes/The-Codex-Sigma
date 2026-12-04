@@ -1,4 +1,11 @@
 //import java.util.*;
 public class Assign_Greedy {
-    public static int balancePartition
+    public static int balancePartition(String str){
+        int balance = 0;
+        int ans = 0;
+
+        for(int i=0; i<str.length(); i++){
+
+        }
+    }
 }
