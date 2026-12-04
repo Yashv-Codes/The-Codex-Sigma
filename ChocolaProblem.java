@@ -11,7 +11,9 @@ public class ChocolaProblem {
 
         while(h < costHor.length && v < costVer.length){
             // Horizontal cut cost
-            if(costVer[v] <= costHor[h])
+            if(costVer[v] <= costHor[h]){
+                cost += 
+            }
         }
     }
 }
