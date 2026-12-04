@@ -22,7 +22,10 @@ public class Assign_Greedy {
             return 0;
         int count = 0;
         for(int i=R; i>=L; i--){
-            if(i % 2)
+            if(i % 2 != 0)
+                count++;
+            if(count == k)
+                return i;
         }
     }
 
