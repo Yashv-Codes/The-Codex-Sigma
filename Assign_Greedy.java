@@ -29,7 +29,8 @@ public class Assign_Greedy {
             if(count == k)
                 return i;
         }
-        return 0; // 
+        return 0; // not exists in range
+        
         // Optimized version
     }
 
