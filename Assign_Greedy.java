@@ -31,7 +31,8 @@ public class Assign_Greedy {
     }
 
     public static void main(String[] args){
-        String str = "LRRRRLLRLLRL";
-        System.out.println("Max balance partition = "+balancePartition(str));
+        // String str = "LRRRRLLRLLRL";
+        // System.out.println("Max balance partition = "+balancePartition(str));
+        
     }
 }
