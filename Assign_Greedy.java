@@ -18,5 +18,7 @@ public class Assign_Greedy {
         return ans;
     }
 
-    public static void main(String[])
+    public static void main(String[] args){
+        String str = "LR"
+    }
 }
