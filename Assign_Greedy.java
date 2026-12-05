@@ -74,6 +74,7 @@ public class Assign_Greedy {
             else
                 buyprice = prices[i];
         }
+        return maxprofit;
     }
 
     public static void main(String[] args){
