@@ -78,6 +78,6 @@ public class Assign_Greedy {
     }
 
     public static void main(String[] args){
-        System.out.println(lexicoSmallestStr(5,32));
+        System.out.println("Max profit = "+)
     }
 }
