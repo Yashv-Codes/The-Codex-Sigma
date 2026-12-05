@@ -47,6 +47,7 @@ public class Assign_Greedy {
         
         // Walk from the RIGHTMOST box to the LEFTMOST box
         for(int i=n-1; i>=0 && extrapoints > 0; i--){
+            // Each box already has 1 ('a'), so it can hold at most 25 MORE points (to reach 26 = 'z')
             int dumpHere = Math.min(25, extrapoints);
             boxes[i] += dumpHere;
 
