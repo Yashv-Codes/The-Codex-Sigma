@@ -42,13 +42,14 @@ public class Assign_Greedy {
     public static String lexicoSmallestStr(int n, int k){
         char[] boxes = new char[n];
         Arrays.fill(boxes, 'a');
+        // We already spent 'n' points (1 per box)
         int extrapoints = k - n;
         
         // Walk from the RIGHTMOST box to the LEFTMOST box
         for(int i=n-1; i>=0 && extrapoints > 0; i--){
             int dumpHere = Math.min(25, extrapoints);
             boxes[i] += dumpHere;
-            
+
             // leftover points
             extrapoints -= dumpHere;
         }
