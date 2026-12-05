@@ -44,7 +44,9 @@ public class Assign_Greedy {
         Arrays.fill(boxes, 'a');
         int extrapoints = k - n;
 
-        for(int i=n-1; i>=0)
+        for(int i=n-1; i>=0 && extrapoints > 0; i--){
+            
+        }
     }
 
     public static void main(String[] args){
