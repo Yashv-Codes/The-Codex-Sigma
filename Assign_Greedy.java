@@ -45,8 +45,8 @@ public class Assign_Greedy {
         int extrapoints = k - n;
 
         for(int i=n-1; i>=0 && extrapoints > 0; i--){
-            int dumphere = Math.min(25, extrapoints);
-            boxes[i] += dumphere;
+            int dumpHere = Math.min(25, extrapoints);
+            boxes[i] += dumpHere;
         }
     }
 
