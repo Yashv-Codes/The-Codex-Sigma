@@ -67,7 +67,9 @@ public class Assign_Greedy {
         int maxprofit = 0;
 
         for(int i=1; i<prices.length; i++){
-            if(buyprice < prices[i])
+            if(buyprice < prices[i]){
+                int profit = 
+            }
         }
     }
 
