@@ -10,13 +10,13 @@ public class ChocolaProblem {
         int cost = 0;
 
         while(h < costHor.length && v < costVer.length){
-            // Horizontal cut cost
+            // Horizontal cut 
             if(costVer[v] <= costHor[h]){
                 cost += (costHor[h] * vp);
                 hp++;
                 h++;
             }
-            // Vertical cut cost
+            // Vertical cut 
             else{
                 cost += (costVer[v] * hp);
                 vp++;
