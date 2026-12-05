@@ -61,6 +61,8 @@ public class Assign_Greedy {
 
     public static int buyAndsell(int[] prices){
         if(prices.length <= 1)
+            return 0;
+        
     }
 
     public static void main(String[] args){
