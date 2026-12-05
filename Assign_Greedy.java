@@ -40,7 +40,7 @@ public class Assign_Greedy {
     }
 
     public static void lexicoSmallestStr(int n, int k){
-        char[]
+        char[] bo
     }
 
     public static void main(String[] args){
