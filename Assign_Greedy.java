@@ -59,7 +59,7 @@ public class Assign_Greedy {
         return new String(boxes);
     }
 
-    public static int 
+    public static int B
 
     public static void main(String[] args){
         System.out.println(lexicoSmallestStr(5,32));
