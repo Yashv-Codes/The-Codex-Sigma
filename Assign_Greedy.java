@@ -59,7 +59,9 @@ public class Assign_Greedy {
         return new String(boxes);
     }
 
-    public static int buyAndsell
+    public static int buyAndsell(int[] prices){
+        if(prices.length <= 1)
+    }
 
     public static void main(String[] args){
         System.out.println(lexicoSmallestStr(5,32));
