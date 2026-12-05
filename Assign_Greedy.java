@@ -43,6 +43,8 @@ public class Assign_Greedy {
         char[] boxes = new char[n];
         Arrays.fill(boxes, 'a');
         int extrapoints = k - n;
+
+        for(int i=n-1; i>=0)
     }
 
     public static void main(String[] args){
