@@ -72,6 +72,7 @@ public class Assign_Greedy {
                 maxprofit = Math.max(profit , maxprofit);
             }
             else
+                buyprice = prices[i];
         }
     }
 
