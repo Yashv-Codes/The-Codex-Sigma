@@ -39,7 +39,9 @@ public class Assign_Greedy {
         return ans;
     }
 
-    public static void lexicoSmallestStr
+    public static void lexicoSmallestStr(int n, int k){
+        char[]
+    }
 
     public static void main(String[] args){
         
