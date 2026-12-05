@@ -42,6 +42,7 @@ public class Assign_Greedy {
     public static void lexicoSmallestStr(int n, int k){
         char[] boxes = new char[n];
         Arrays.fill(boxes, 'a');
+        int extrapoints = k - n;
     }
 
     public static void main(String[] args){
