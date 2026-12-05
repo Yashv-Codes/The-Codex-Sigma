@@ -78,6 +78,6 @@ public class Assign_Greedy {
     }
 
     public static void main(String[] args){
-        System.out.println("Max profit = "+)
+        System.out.println("Max profit = "+buyAndsell(prices));
     }
 }
