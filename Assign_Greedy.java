@@ -53,6 +53,6 @@ public class Assign_Greedy {
     }
 
     public static void main(String[] args){
-        
+        System.out.println(lexico)
     }
 }
