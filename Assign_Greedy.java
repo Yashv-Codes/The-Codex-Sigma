@@ -49,6 +49,7 @@ public class Assign_Greedy {
             boxes[i] += dumpHere;
             extrapoints -= dumpHere;
         }
+        return new String(boxes);
     }
 
     public static void main(String[] args){
