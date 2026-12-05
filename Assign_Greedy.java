@@ -62,11 +62,13 @@ public class Assign_Greedy {
     public static int buyAndsell(int[] prices){
         if(prices.length <= 1)
             return 0;
-        
+
         int buyprice = prices[0];
         int maxprofit = 0;
 
-        for
+        for(int i=1; i<prices.length; i++){
+            
+        }
     }
 
     public static void main(String[] args){
