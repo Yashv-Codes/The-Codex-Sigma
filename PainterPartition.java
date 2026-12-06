@@ -1,3 +1,4 @@
+// TRIGGER: Minimize the max time/sum across K contiguous parts
 // PATTERN: Binary Search [max ... sum] + Greedy Board-Painting
 
 public class PainterPartition {
