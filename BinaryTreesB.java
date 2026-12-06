@@ -43,7 +43,11 @@ public class BinaryTreesB {
             inorder(root.right);
         }
 
-        public void postorder(nodes)
+        public void postorder(Node root){
+            if(root == null)
+                return;
+            
+        }
     }
     
     public static void main(String[] args){
