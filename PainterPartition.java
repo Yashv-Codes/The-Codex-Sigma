@@ -9,7 +9,7 @@ public class PainterPartition {
 
             else{ // current painter exceeds time limit
                 painter++; 
-                time = arr[i];
+                time = arr[i]; // new time 
             }
         }
         return painter <= k;
