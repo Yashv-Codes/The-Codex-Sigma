@@ -10,6 +10,7 @@ public class PainterPartition {
                 time = arr[i];
             }
         }
+        return painter <= k;
     }
     public static int minTimetoPaint(int[] arr, int n, int k){
         int sum = 0, max = Integer.MIN_VALUE;
