@@ -1,4 +1,6 @@
 import java.util.*;
 public class PainterPartition {
-    public static 
+    public static int minTimetoPaint(int[] arr, int n, int k){
+        
+    }
 }
