@@ -31,6 +31,7 @@ public class BinaryTreesB {
             return;
 
         System.out.print(root.data+" -> ");
+        preorder
     }
     
     public static void main(String[] args){
