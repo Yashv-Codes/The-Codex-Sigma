@@ -4,6 +4,9 @@ public class PainterPartition {
         int painter = 1, time = 0;
         for(int i=0; i<n; i++){
             if(time + arr[i] <= maxAllowedtime)
+                time += arr[i];
+            else
+                
         }
     }
     public static int minTimetoPaint(int[] arr, int n, int k){
