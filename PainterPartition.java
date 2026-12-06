@@ -3,7 +3,7 @@ public class PainterPartition {
     public static boolean isPossible(int[] arr, int n, int k, int maxAllowedtime){
         int painter = 1, time = 0;
         for(int i=0; i<n; i++){
-            
+            if(time + arr[i] <=)
         }
     }
     public static int minTimetoPaint(int[] arr, int n, int k){
