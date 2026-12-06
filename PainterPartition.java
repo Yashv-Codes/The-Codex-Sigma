@@ -25,7 +25,7 @@ public class PainterPartition {
         while(st <= end){
             int mid = st + (end - st) / 2;
             if(isPossible(arr, n, k, mid)){
-                ans = mid;
+                ans = mid; // maxAllowedtime
                 end = mid - 1;
             }
             else
