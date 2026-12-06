@@ -9,5 +9,10 @@ public class BinaryTreesB {
             this.left = null;
             this.right = null;
         }
+
+        static class BinaryTree{
+            static idx = -1;
+            
+        }
     }
 }
