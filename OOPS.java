@@ -40,7 +40,7 @@ public class OOPS {
         }
     }
 
-    class BankAcc{
+    // class BankAcc{
         private String password;
         private String IFSC;
         void setPass(String newPwd){
