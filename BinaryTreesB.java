@@ -16,6 +16,8 @@ public class BinaryTreesB {
                 idx++;
                 if(nodes[idx] == -1)
                     return null;
+
+                Node newnode = new Node(nodes[idx]);
             }
         }
     }
