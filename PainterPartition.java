@@ -1,3 +1,4 @@
+// PATTERN: Binary Search [max ... sum] + Greedy Box-Packing
 public class PainterPartition {
     public static boolean isPossible(int[] arr, int n, int k, int maxAllowedtime){
         int painter = 1, time = 0;
