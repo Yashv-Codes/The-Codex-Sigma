@@ -10,10 +10,10 @@ public class BinaryTreesB {
             this.right = null;
         }
     }
-
-        static class BinaryTree{
-            static int idx = -1;
-            public Node buildTree(int[] nodes){
+    
+    static class BinaryTree{
+        static int idx = -1;
+        public Node buildTree(int[] nodes){
                 idx++;
                 if(nodes[idx] == -1)
                     return null;
