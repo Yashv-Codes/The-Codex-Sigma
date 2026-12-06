@@ -33,15 +33,20 @@ public class BinaryTreesB {
             preorder(root.left);
             preorder(root.right);
         }
+
+        public void inorder(Node root){
+            if(root == null)
+                return;
+
+
+        }
     }
 
     public void inorder(Node root){
         if(root == null)
             return;
 
-        inorder(root.left);
-        System.out.print(root.data+" -> ");
-        inorder(root.right);
+        
     }
     
     public static void main(String[] args){
