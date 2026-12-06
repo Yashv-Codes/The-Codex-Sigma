@@ -25,7 +25,7 @@ public class BinaryTreesB {
             return newnode;
         }
 
-        public void preorder(Node root){
+        public void preorder(Node root){ // O(n)
             if(root == null)
                 return;
             
