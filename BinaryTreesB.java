@@ -25,6 +25,6 @@ public class BinaryTreesB {
             }
         }
 
-        public static 
+        
     }
 }
