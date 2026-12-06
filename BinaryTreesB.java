@@ -14,12 +14,12 @@ public class BinaryTreesB {
     static class BinaryTree{
         static int idx = -1;
         public Node buildTree(int[] nodes){
-                idx++;
-                if(nodes[idx] == -1)
-                    return null;
+            idx++;
+            if(nodes[idx] == -1)
+                return null;
 
-                Node newnode = new Node(nodes[idx]);
-                newnode.left = buildTree(nodes);
+            Node newnode = new Node(nodes[idx]);
+            newnode.left = buildTree(nodes);
                 newnode.right = buildTree(nodes);
 
                 return newnode;
