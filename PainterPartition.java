@@ -9,7 +9,6 @@ public class PainterPartition {
                 painter++;
                 time = arr[i];
             }
-                
         }
     }
     public static int minTimetoPaint(int[] arr, int n, int k){
