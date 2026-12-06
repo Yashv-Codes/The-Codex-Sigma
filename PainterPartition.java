@@ -6,6 +6,7 @@ public class PainterPartition {
             sum += arr[i];
             max = Math.max(arr[i], max);
         }
-        
+
+        int st = 
     }
 }
