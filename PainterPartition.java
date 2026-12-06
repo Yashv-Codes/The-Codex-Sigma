@@ -9,7 +9,7 @@ public class PainterPartition {
 
         int st = max, end = sum, ans = -1;
         while(st <= end){
-            int mid = 
+            int mid = st + (end - st) / 2;
             if(isPossible(arr, n, k, mid))
         }
     }
