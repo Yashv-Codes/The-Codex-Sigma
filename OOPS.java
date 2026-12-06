@@ -40,16 +40,16 @@ public class OOPS {
         }
     }
 
-    // class BankAcc{
-        private String password;
-        private String IFSC;
-        void setPass(String newPwd){
-            password = newPwd;
-        }
-        void setIFSC(String newIFSC){
-            IFSC = newIFSC;
-        }
-    }
+    //  class BankAcc{
+    //     private String password;
+    //     private String IFSC;
+    //     void setPass(String newPwd){
+    //         password = newPwd;
+    //     }
+    //     void setIFSC(String newIFSC){
+    //         IFSC = newIFSC;
+    //     }
+    // }
 
 
 
