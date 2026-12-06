@@ -5,7 +5,10 @@ public class PainterPartition {
         for(int i=0; i<n; i++){
             if(time + arr[i] <= maxAllowedtime)
                 time += arr[i];
-            else
+            else{
+                painter++;
+                time = arr[i];
+            }
                 
         }
     }
