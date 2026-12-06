@@ -7,7 +7,7 @@ public class PainterPartition {
             if(time + arr[i] <= maxAllowedtime) // current painter can paint in maxAllowedtime
                 time += arr[i]; // yes -> give him the board
 
-            else{
+            else{ // current painter 
                 painter++; 
                 time = arr[i];
             }
