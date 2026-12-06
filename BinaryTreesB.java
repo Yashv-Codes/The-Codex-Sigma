@@ -14,7 +14,8 @@ public class BinaryTreesB {
             static int idx = -1;
             public static Node buildTree(int[] nodes){
                 idx++;
-                
+                if(nodes[idx] == -1)
+                    return null;
             }
         }
     }
