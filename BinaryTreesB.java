@@ -49,7 +49,7 @@ public class BinaryTreesB {
 
             postorder(root.left);
             postorder(root.right);
-            System.out.print(root.data+" -> ");
+            System.out.print(root.data+" -> "); // print while returning
         }
     }
     
