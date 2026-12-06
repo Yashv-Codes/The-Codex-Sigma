@@ -31,7 +31,7 @@ public class PainterPartition {
             else
                 st = mid + 1; // right
         }
-        return ans;
+        return ans; // Min time to paint
     }
 
     public static void main(String[] args){
