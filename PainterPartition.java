@@ -31,4 +31,9 @@ public class PainterPartition {
         }
         return ans;
     }
+
+    public static void main(String[] args){
+        int[] arr = {40, 30, 10, 20};
+        
+    }
 }
