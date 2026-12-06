@@ -42,6 +42,8 @@ public class BinaryTreesB {
             System.out.print(root.data+" -> ");
             inorder(root.right);
         }
+
+        public void postorder(nodes)
     }
     
     public static void main(String[] args){
