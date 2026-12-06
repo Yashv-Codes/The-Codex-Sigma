@@ -3,5 +3,9 @@ public class BinaryTreesB {
         int data;
         Node left;
         Node right;
+
+        Node(int data){
+            
+        }
     }
 }
