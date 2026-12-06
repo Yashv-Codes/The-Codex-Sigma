@@ -18,7 +18,8 @@ public class BinaryTreesB {
                     return null;
 
                 Node newnode = new Node(nodes[idx]);
-                newnode.left = 
+                newnode.left = buildTree(nodes);
+                newnode.right = buildTree(nodes);
             }
         }
     }
