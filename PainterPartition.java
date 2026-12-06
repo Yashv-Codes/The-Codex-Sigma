@@ -5,9 +5,10 @@ public class PainterPartition {
         int painter = 1, time = 0;
         for(int i=0; i<n; i++){
             if(time + arr[i] <= maxAllowedtime) // current painter can paint in maxAllowedtime
-                time += arr[i]; // yes 
+                time += arr[i]; // yes -> give him the board
+
             else{
-                painter++;
+                painter++; 
                 time = arr[i];
             }
         }
