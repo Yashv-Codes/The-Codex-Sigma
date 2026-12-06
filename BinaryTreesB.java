@@ -11,8 +11,8 @@ public class BinaryTreesB {
         }
 
         static class BinaryTree{
-            static idx = -1;
-            
+            static int idx = -1;
+            public static Node 
         }
     }
 }
