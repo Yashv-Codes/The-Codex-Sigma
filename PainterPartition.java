@@ -15,9 +15,7 @@ public class PainterPartition {
                 end = mid - 1;
             }
             else
-                
-
-                  
+                st = mid + 1;
         }
     }
 }
