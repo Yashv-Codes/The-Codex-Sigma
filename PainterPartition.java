@@ -4,7 +4,8 @@ public class PainterPartition {
         int sum = 0, max = Integer.MIN_VALUE;
         for(int i=0; i<n; i++){
             sum += arr[i];
-            max = Math.max(arr[i], )
+            max = Math.max(arr[i], max);
         }
+        
     }
 }
