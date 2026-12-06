@@ -1,6 +1,7 @@
 public class BinaryTreesB {
     static class Node{
         int data;
-        Node
+        Node left;
+        Node right;
     }
 }
