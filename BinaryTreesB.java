@@ -5,7 +5,9 @@ public class BinaryTreesB {
         Node right;
 
         Node(int data){
-            
+            this.data = data;
+            this.left = null;
+            this.right = null;
         }
     }
 }
