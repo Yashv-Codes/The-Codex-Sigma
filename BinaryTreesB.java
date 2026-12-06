@@ -13,6 +13,7 @@ public class BinaryTreesB {
         static class BinaryTree{
             static int idx = -1;
             public static Node buildTree(int[] nodes){
+                idx++;
                 
             }
         }
