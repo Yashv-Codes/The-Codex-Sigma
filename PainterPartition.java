@@ -8,8 +8,9 @@ public class PainterPartition {
         }
 
         int st = max, end = sum, ans = -1;
+        
         while(st <= end){
-            
+            if(isPossible(arr, n, k, mid))
         }
     }
 }
