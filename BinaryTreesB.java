@@ -67,7 +67,11 @@ public class BinaryTreesB {
                     System.out.println();
                     if(q.isEmpty())
                         break;
+                    else
+                        q.add(null);
                 }
+
+                else
             }
         }
     }
