@@ -1,4 +1,4 @@
-public class BinarytreeHeight {
+public class BinarytreeAdavance {
     static class Node{
         int data;
         Node left, right;
