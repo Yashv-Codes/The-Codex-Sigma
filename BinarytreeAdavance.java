@@ -37,6 +37,10 @@ public class BinarytreeAdavance {
         return ls + rs + root.data;
     }
 
+    public static int diameter(Node root){
+        if()
+    }
+
     public static void main(String[] args){
         Node root = new Node(1);
         root.left = new Node(2);
