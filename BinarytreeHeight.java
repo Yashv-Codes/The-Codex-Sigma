@@ -10,5 +10,10 @@ public class BinarytreeHeight {
         }
     }
     
-    public static int height(Node root)
+    public static int height(Node root){
+        if(root == null)
+            return 0;
+
+        int lh = height()
+    }
 }
