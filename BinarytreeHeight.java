@@ -22,6 +22,6 @@ public class BinarytreeHeight {
     public static void main(String[] args){
         Node root = new Node(1);
         root.left = new Node(2);
-        root
+        root.left.left = new Node(3);
     }
 }
