@@ -27,6 +27,6 @@ public class BinarytreeHeight {
         root.right = new Node(3);
         root.right.right = new Node(6);
 
-        System.out.println()
+        System.out.println("Height of tree = "+height(root));
     }
 }
