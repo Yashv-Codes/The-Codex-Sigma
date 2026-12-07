@@ -53,7 +53,7 @@ public class BinaryTreesB {
             System.out.print(root.data+" -> "); // print while returning
         }
 
-        public void levelOrder(Node root){
+        public void levelOrder(Node root){ // O(n)
             if(root == null)
                 return;
             
