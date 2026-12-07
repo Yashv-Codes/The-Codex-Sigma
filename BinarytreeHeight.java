@@ -20,7 +20,10 @@ public class BinarytreeHeight {
     }
 
     public static int count(Node root){
-        if
+        if(root == null)
+            return 0;
+
+        
     }
 
     public static void main(String[] args){
