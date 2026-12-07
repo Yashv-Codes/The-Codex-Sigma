@@ -14,6 +14,8 @@ public class BinarytreeHeight {
         if(root == null)
             return 0;
 
-        int lh = height()
+        int lh = height(root.left);
+        int rh = height(root.right);
+        height
     }
 }
