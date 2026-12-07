@@ -71,7 +71,7 @@ public class BinaryTreesB {
                         q.add(null);
                 }
                 else{
-                    System.out.println(curr.data+" ");
+                    System.out.print(curr.data+" ");
                     if(curr.left != null)
                         q.add(curr.left);
                     if(curr.right != null)
