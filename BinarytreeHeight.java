@@ -32,7 +32,9 @@ public class BinarytreeHeight {
         if(root == null)
             return 0;
 
-        int ls = sum()
+        int ls = sum(root.left);
+        int rs = sum(root.right);
+        return ls + rs + root.data;
     }
 
     public static void main(String[] args){
