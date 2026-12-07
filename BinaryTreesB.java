@@ -61,7 +61,9 @@ public class BinaryTreesB {
             q.add(root);
             q.add(null);
 
-            while(!q.isEmpty()){}
+            while(!q.isEmpty()){
+                Node curr = q.remove();
+            }
         }
     }
     
