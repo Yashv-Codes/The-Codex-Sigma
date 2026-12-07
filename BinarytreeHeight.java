@@ -25,7 +25,7 @@ public class BinarytreeHeight {
 
         int lc = count(root.left);
         int rc = count(root.right);
-        
+        return lc + rc + 1;
     }
 
     public static void main(String[] args){
