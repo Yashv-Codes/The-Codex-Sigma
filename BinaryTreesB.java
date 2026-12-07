@@ -70,8 +70,7 @@ public class BinaryTreesB {
                     else
                         q.add(null);
                 }
-
-                else
+                else{}
             }
         }
     }
