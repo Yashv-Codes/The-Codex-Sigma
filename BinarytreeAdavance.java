@@ -48,7 +48,7 @@ public class BinarytreeAdavance {
 
         int selfDiam = leftHt + rightHt + 1;
 
-        return Math.max(selfDiam, Math.max(left))
+        return Math.max(selfDiam, Math.max(leftDiam, rightDiam));
     }
 
     public static void main(String[] args){
