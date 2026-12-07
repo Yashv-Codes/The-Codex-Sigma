@@ -14,7 +14,7 @@ public class BinaryTreesB {
     static class BinaryTree{
         static int idx = -1;
         public Node buildTree(int[] nodes){
-            idx++;
+            idx++; // acess first element
             if(nodes[idx] == -1) // beacuse -1 is null node
                 return null;
 
