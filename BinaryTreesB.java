@@ -60,6 +60,8 @@ public class BinaryTreesB {
             Queue<Node> q = new LinkedList<>();
             q.add(root);
             q.add(null);
+
+            while(!q.isEmpty()){}
         }
     }
     
