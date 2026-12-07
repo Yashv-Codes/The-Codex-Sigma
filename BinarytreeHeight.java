@@ -23,6 +23,8 @@ public class BinarytreeHeight {
         if(root == null)
             return 0;
 
+        int lc = count(root.left);
+        int rc = count(root.right);
         
     }
 
