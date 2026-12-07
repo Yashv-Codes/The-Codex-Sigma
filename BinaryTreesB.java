@@ -58,6 +58,8 @@ public class BinaryTreesB {
                 return;
             
             Queue<Node> q = new LinkedList<>();
+            q.add(root);
+            q.add(null);
         }
     }
     
