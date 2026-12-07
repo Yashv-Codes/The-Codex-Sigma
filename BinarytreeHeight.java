@@ -37,5 +37,6 @@ public class BinarytreeHeight {
         root.right.right = new Node(6);
 
         System.out.println("Height of tree = "+height(root));
+        System.out.println("Total nodes in tree = "+count(root));
     }
 }
