@@ -37,7 +37,7 @@ public class BinarytreeAdvance {
         return ls + rs + root.data;
     }
 
-    public static int diameter(Node root){
+    public static int diameter(Node root){ // O(n^2)
         if(root == null)
             return 0;
         
