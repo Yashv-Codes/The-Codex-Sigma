@@ -73,6 +73,9 @@ public class BinaryTreesB {
                 else{
                     System.out.println(curr.data+" ");
                     if(curr.left != null)
+                        q.add(curr.left);
+                    if(curr.right != null)
+                        q.add(curr.right);
                 }
             }
         }
