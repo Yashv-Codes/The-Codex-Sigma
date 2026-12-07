@@ -1,4 +1,4 @@
 public class BinarytreeHeight {
-    public static int height
+    static class Node
     
 }
