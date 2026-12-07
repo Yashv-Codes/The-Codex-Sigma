@@ -70,7 +70,9 @@ public class BinaryTreesB {
                     else
                         q.add(null);
                 }
-                else{}
+                else{
+                    System.out.println(curr.data+" ");
+                }
             }
         }
     }
