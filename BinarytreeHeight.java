@@ -18,4 +18,10 @@ public class BinarytreeHeight {
         int rh = height(root.right);
         return Math.max(lh, rh) + 1;
     }
+
+    public static void main(String[] args){
+        Node root = new Node(1);
+        root.left = new Node(2);
+        root
+    }
 }
