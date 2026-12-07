@@ -26,5 +26,7 @@ public class BinarytreeHeight {
         root.left.left.right = new Node(5);
         root.right = new Node(3);
         root.right.right = new Node(6);
+
+        System.out.println()
     }
 }
