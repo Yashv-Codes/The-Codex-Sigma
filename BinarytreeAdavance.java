@@ -44,7 +44,8 @@ public class BinarytreeAdavance {
         int leftDiam = diameter(root.left);
         int leftHt = height(root.left);
         int rightDiam = diameter(root.right);
-        int rightHt
+        int rightHt = height(root.right);
+        
     }
 
     public static void main(String[] args){
