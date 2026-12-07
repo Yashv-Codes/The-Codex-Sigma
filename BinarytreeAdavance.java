@@ -38,7 +38,9 @@ public class BinarytreeAdavance {
     }
 
     public static int diameter(Node root){
-        if()
+        if(root == null)
+            return 0;
+        
     }
 
     public static void main(String[] args){
