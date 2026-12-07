@@ -16,6 +16,6 @@ public class BinarytreeHeight {
 
         int lh = height(root.left);
         int rh = height(root.right);
-        height
+        return Math.max(lh, rh) + 1;
     }
 }
