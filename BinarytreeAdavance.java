@@ -41,6 +41,7 @@ public class BinarytreeAdavance {
         if(root == null)
             return 0;
         
+        int leftDiam = 
     }
 
     public static void main(String[] args){
