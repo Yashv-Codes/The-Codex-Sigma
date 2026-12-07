@@ -54,6 +54,8 @@ public class BinaryTreesB {
         }
 
         public void levelOrder(Node root){
+            if(root == null)
+                return;
 
         }
     }
