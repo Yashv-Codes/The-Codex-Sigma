@@ -84,9 +84,10 @@ public class BinarytreeAdvance {
     if(node == null || subRoot == null || node.data != subRoot.data)
         return false;
     
-
     if(!isIdentical(node.left, subRoot.left))
         return false;
+
+    if()
 }
 
     public static boolean isSubtree(Node root, Node subRoot) {
