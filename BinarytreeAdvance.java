@@ -100,9 +100,9 @@ public class BinarytreeAdvance {
 
     // Found a potential match!
     if (root.data == subRoot.data) {
-        if (isIdentical(root, subRoot)) {
+        if(isIdentical(root, subRoot)) 
             return true;
-        }
+        
     }
 
     // Didn't match at this node -> Keep searching in the Left subtree OR Right subtree.
