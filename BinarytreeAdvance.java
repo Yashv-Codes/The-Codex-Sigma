@@ -80,14 +80,17 @@ public class BinarytreeAdvance {
         return true;
     
     
-    // One became null before the other (different shapes), OR values don't match -> Fail!
-    if(node == null || subRoot == null || node.data != subRoot.data)
+    // One became null before the other (different shapes), OR values don't match -> Fail
+    // if(node == null || subRoot == null || node.data != subRoot.data)
         return false;
     
     if(!isIdentical(node.left, subRoot.left))
         return false;
 
     if(!isIdentical(node.right, subRoot.right))
+        return false;
+
+    return true;
 }
 
     public static boolean isSubtree(Node root, Node subRoot) {
