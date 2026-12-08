@@ -76,14 +76,14 @@ public class BinarytreeAdvance {
 
     public static boolean isIdentical(Node node, Node subRoot){
     // Both hit null at the exact same spot -> Good! They match here.
-    if (node == null && subRoot == null) {
+    if(node == null && subRoot == null)
         return true;
-    }
+    
     
     // One became null before the other (different shapes), OR values don't match -> Fail!
-    if (node == null || subRoot == null || node.data != subRoot.data)
+    if(node == null || subRoot == null || node.data != subRoot.data)
         return false;
-    }
+    
 
     if(!isIdentical(node.left, subRoot.left))
         return false;
