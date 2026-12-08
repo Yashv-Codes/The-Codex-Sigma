@@ -97,8 +97,6 @@ public class BinarytreeAdvance {
     if(root == null)
         return false;
     
-
-    // Found a potential match!
     if (root.data == subRoot.data) {
         if(isIdentical(root, subRoot)) 
             return true;
