@@ -95,7 +95,7 @@ public class BinarytreeAdvance {
         return false;
     }
 
-    // Found a potential match! Call the verifier (isIdentical) to check the whole structure.
+    // Found a potential match!
     if (root.data == subRoot.data) {
         if (isIdentical(root, subRoot)) {
             return true;
