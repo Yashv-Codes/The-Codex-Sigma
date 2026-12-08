@@ -79,7 +79,7 @@ public class BinarytreeAdvance {
     if(node == null && subRoot == null)
         return true;
     
-    // One became null before the other (different shapes), OR values don't match -> Fail
+    // One became null or diff shape or diff values
     if(node == null || subRoot == null || node.data != subRoot.data)
         return false;
     
