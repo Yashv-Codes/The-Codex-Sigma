@@ -85,8 +85,7 @@ public class BinarytreeAdvance {
         return false;
     }
 
-    // Current nodes match! Now BOTH left subtrees AND right subtrees must match.
-    return isIdentical(node.left, subRoot.left) && isIdentical(node.right, subRoot.right);
+    if(!isIdentical)
 }
 
     public static boolean isSubtree(Node root, Node subRoot) {
