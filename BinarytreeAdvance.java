@@ -51,6 +51,61 @@ public class BinarytreeAdvance {
         return Math.max(selfDiam, Math.max(leftDiam, rightDiam));
     }
 
+    static class Info{
+        int diam, ht;
+
+        public Info(int diameter, int height){
+            this.diam = diameter;
+            this.ht = height;
+        }
+    }
+
+    // Better Approach - O(n)
+    public static Info diameter1(Node root){
+        if(root == null)
+            return new Info(0,0);
+
+        Info leftInfo = diameter1(root.left);
+        Info rightInfo = diameter1(root.right);
+
+        int diam = Math.max(Math.max(leftInfo.diam, rightInfo.diam), leftInfo.ht + rightInfo.ht + 1);
+        int ht = Math.max(leftInfo.ht, rightInfo.ht) + 1;
+
+        return new Info(diam, ht);
+    }
+
+    public static boolean isIdentical(Node node, Node subRoot){
+    // Both hit null at the exact same spot -> Good! They match here.
+    if (node == null && subRoot == null) {
+        return true;
+    }
+    
+    // One became null before the other (different shapes), OR values don't match -> Fail!
+    if (node == null || subRoot == null || node.data != subRoot.data) {
+        return false;
+    }
+
+    // Current nodes match! Now BOTH left subtrees AND right subtrees must match.
+    return isIdentical(node.left, subRoot.left) && isIdentical(node.right, subRoot.right);
+}
+
+    public static boolean isSubtree(Node root, Node subRoot) {
+    // Reached the end of the big tree without finding subRoot -> Not found!
+    if (root == null) {
+        return false;
+    }
+
+    // Found a potential match! Call the verifier (isIdentical) to check the whole structure.
+    if (root.data == subRoot.data) {
+        if (isIdentical(root, subRoot)) {
+            return true;
+        }
+    }
+
+    // Didn't match at this node -> Keep searching in the Left subtree OR Right subtree.
+    return isSubtree(root.left, subRoot) || isSubtree(root.right, subRoot);
+}
+
     public static void main(String[] args){
         Node root = new Node(1);
         root.left = new Node(2);
@@ -59,8 +114,10 @@ public class BinarytreeAdvance {
         root.right = new Node(3);
         root.right.right = new Node(6);
 
-        System.out.println("Height of tree = "+height(root));
-        System.out.println("Total nodes in tree = "+count(root));
-        System.out.println("Diameter of tree = "+diameter(root));
+        Node subRoot = new Node(2);
+        subRoot.left = new Node(4);
+        subRoot.right = new Node(5);
+
+        System.out.println(isSubtree(root, subRoot));
     }
 }
