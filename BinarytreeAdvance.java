@@ -90,7 +90,7 @@ public class BinarytreeAdvance {
 }
 
     public static boolean isSubtree(Node root, Node subRoot) {
-    // Reached the end of the big tree without finding subRoot -> Not found!
+    // Reached the end of the big tree without finding subRoot
     if (root == null) {
         return false;
     }
