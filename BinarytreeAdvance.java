@@ -1,17 +1,17 @@
 public class BinarytreeAdvance {
-    static class Node{
+    static class Node {
         int data;
         Node left, right;
 
-        public Node(int data){
+        public Node(int data) {
             this.data = data;
             this.left = null;
             this.right = null;
         }
     }
-    
-    public static int height(Node root){
-        if(root == null)
+
+    public static int height(Node root) {
+        if (root == null)
             return 0;
 
         int lh = height(root.left);
@@ -19,8 +19,8 @@ public class BinarytreeAdvance {
         return Math.max(lh, rh) + 1;
     }
 
-    public static int count(Node root){
-        if(root == null)
+    public static int count(Node root) {
+        if (root == null)
             return 0;
 
         int lc = count(root.left);
@@ -28,8 +28,8 @@ public class BinarytreeAdvance {
         return lc + rc + 1;
     }
 
-    public static int sum(Node root){
-        if(root == null)
+    public static int sum(Node root) {
+        if (root == null)
             return 0;
 
         int ls = sum(root.left);
@@ -37,10 +37,10 @@ public class BinarytreeAdvance {
         return ls + rs + root.data;
     }
 
-    public static int diameter(Node root){ // O(n^2)
-        if(root == null)
+    public static int diameter(Node root) { // O(n^2)
+        if (root == null)
             return 0;
-        
+
         int leftDiam = diameter(root.left);
         int leftHt = height(root.left);
         int rightDiam = diameter(root.right);
@@ -51,19 +51,19 @@ public class BinarytreeAdvance {
         return Math.max(selfDiam, Math.max(leftDiam, rightDiam));
     }
 
-    static class Info{
+    static class Info {
         int diam, ht;
 
-        public Info(int diameter, int height){
+        public Info(int diameter, int height) {
             this.diam = diameter;
             this.ht = height;
         }
     }
 
     // Better Approach - O(n)
-    public static Info diameter1(Node root){
-        if(root == null)
-            return new Info(0,0);
+    public static Info diameter1(Node root) {
+        if (root == null)
+            return new Info(0, 0);
 
         Info leftInfo = diameter1(root.left);
         Info rightInfo = diameter1(root.right);
@@ -74,39 +74,40 @@ public class BinarytreeAdvance {
         return new Info(diam, ht);
     }
 
-    public static boolean isIdentical(Node node, Node subRoot){
-    // Both hit null at the exact same spot -> Good! They match here.
-    if(node == null && subRoot == null)
-        return true;
-    
-    // One became null or diff shape or diff values
-    if(node == null || subRoot == null || node.data != subRoot.data)
-        return false;
-    
-    if(!isIdentical(node.left, subRoot.left))
-        return false;
-
-    if(!isIdentical(node.right, subRoot.right))
-        return false;
-
-    return true;
-}
-
-    public static boolean isSubtree(Node root, Node subRoot) {
-    // Reached the end of the big tree without finding subRoot
-    if(root == null)
-        return false;
-    
-    if (root.data == subRoot.data) {
-        if(isIdentical(root, subRoot)) 
+    public static boolean isIdentical(Node node, Node subRoot) {
+        // Both hit null at the exact same spot -> Good! They match here.
+        if (node == null && subRoot == null)
             return true;
+
+        // One became null or diff shape or diff values
+        if (node == null || subRoot == null || node.data != subRoot.data)
+            return false;
+
+        if (!isIdentical(node.left, subRoot.left))
+            return false;
+
+        if (!isIdentical(node.right, subRoot.right))
+            return false;
+
+        return true;
     }
 
-    // Didn't match at this node -> Keep searching in the Left subtree OR Right subtree.
-    return isSubtree(root.left, subRoot) || isSubtree(root.right, subRoot);
-}
+    public static boolean isSubtree(Node root, Node subRoot) {
+        // Reached the end of the big tree without finding subRoot
+        if (root == null)
+            return false;
 
-    public static void main(String[] args){
+        if (root.data == subRoot.data) {
+            if (isIdentical(root, subRoot))
+                return true;
+        }
+
+        // Didn't match at this node -> Keep searching in the Left subtree OR Right
+        // subtree.
+        return isSubtree(root.left, subRoot) || isSubtree(root.right, subRoot);
+    }
+
+    public static void main(String[] args) {
         Node root = new Node(1);
         root.left = new Node(2);
         root.left.left = new Node(4);
