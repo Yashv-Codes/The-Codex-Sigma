@@ -38,7 +38,7 @@ public class TreetopView {
                     q.add(null);
             }
             else{
-                if(!map)
+                if(!map.containsKey(curr.hd))
             }
         }
     }
