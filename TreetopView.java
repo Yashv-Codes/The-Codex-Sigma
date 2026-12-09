@@ -12,7 +12,7 @@ public class TreetopView {
 
     static class Info {
         Node node;
-        int hd;
+        int hd; // horizontal distance
 
         public Info(Node node, int hd) {
             this.node = node;
