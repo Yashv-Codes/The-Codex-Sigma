@@ -25,5 +25,7 @@ public class TreetopView {
         // Level order
         Queue<Info> q = new LinkedList<>();
         HashMap<Integer, Node> map = new HashMap<>();
+
+        int min, max = 0;
     }
 }
