@@ -58,7 +58,7 @@ public class TreetopView {
         for(int i=min; i<=max; i++){
                 System.out.print(map.get(i).data+" ");
             }
-            System.out.println();
+        System.out.println();
     }
 
     public static void main(String[] args){
