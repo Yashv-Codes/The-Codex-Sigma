@@ -19,4 +19,8 @@ public class TreetopView {
             this.hd = hd;
         }
     }
+
+    public static void topview(Node root){
+        
+    }
 }
