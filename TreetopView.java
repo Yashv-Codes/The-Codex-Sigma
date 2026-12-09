@@ -38,6 +38,7 @@ public class TreetopView {
                     q.add(null);
             }
             else{
+                
                 if(!map.containsKey(curr.hd))
                     map.put(curr.hd, curr.node);
 
