@@ -47,7 +47,8 @@ public class TreetopView {
                 }
 
                 if(curr.node.right != null){
-                    q.add(new Info(curr.node.right, curr.hd + 1))
+                    q.add(new Info(curr.node.right, curr.hd + 1));
+                    max = Math.max(curr.hd + 1, max);
                 }
             }
         }
