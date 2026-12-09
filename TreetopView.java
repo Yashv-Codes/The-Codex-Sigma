@@ -10,8 +10,7 @@ public class TreetopView {
         }
    }
 
-   static class Info{
-
+   
    
     
 }
