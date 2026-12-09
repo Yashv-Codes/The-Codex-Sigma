@@ -3,7 +3,9 @@ public class TreetopView {
         int data;
         Node left, right;
 
-        public Node(int data, )
-    }
+        public Node(int data)
+{
+    
+}    }
     
 }
