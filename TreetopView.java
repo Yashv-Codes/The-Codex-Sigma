@@ -58,7 +58,10 @@ public class TreetopView {
             }
             System.out.println();
         }
+    }
 
+    public static void main(String[] args){
+        Node root = new Node(1);
         
     }
 }
