@@ -26,7 +26,7 @@ public class TreetopView {
         Queue<Info> q = new LinkedList<>();
         HashMap<Integer, Node> map = new HashMap<>();
 
-        int min, max = 0;
+        int min = 0, max = 0;
         q.add(new Info(root, 0));
 
         while(!q.isEmpty()){
