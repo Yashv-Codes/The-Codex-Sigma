@@ -42,7 +42,8 @@ public class TreetopView {
                     map.put(curr.hd, curr.node);
 
                 if(curr.node.left != null){
-                    q.add(new Info(curr.node.left))
+                    q.add(new Info(curr.node.left, curr.hd - 1));
+                    min = Math.min(curr.hd - 1, min);
                 }
             }
         }
