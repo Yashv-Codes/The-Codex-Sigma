@@ -41,7 +41,7 @@ public class TreetopView {
                 if(!map.containsKey(curr.hd))
                     map.put(curr.hd, curr.node);
 
-                if()
+                if(curr.node.left != null){}
             }
         }
     }
