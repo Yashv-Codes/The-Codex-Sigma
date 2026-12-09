@@ -1,6 +1,9 @@
 public class TreetopView {
     static class Node{
-        Node 
+        int data;
+        Node left, right;
+
+        public Node(int data, )
     }
     
 }
