@@ -9,8 +9,5 @@ public class TreetopView {
             this.right = null;
         }
    }
-
    
-   
-    
 }
