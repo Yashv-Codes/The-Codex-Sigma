@@ -132,6 +132,6 @@ public class BinarytreeAdvance {
         subRoot.left = new Node(4);
         subRoot.right = new Node(5);
 
-        Klevel(root,1, 2);
+        Klevel(root,1, 3);
     }
 }
