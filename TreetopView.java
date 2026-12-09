@@ -34,6 +34,11 @@ public class TreetopView {
             if(curr == null){
                 if(q.isEmpty())
                     break;
+                else
+                    q.add(null);
+            }
+            else{
+                
             }
         }
     }
