@@ -14,6 +14,6 @@ public class TreetopView {
        Node node;
        int hd;
 
-       public Info
+       public Info(Node info, )
    }
 }
