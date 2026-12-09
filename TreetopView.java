@@ -32,7 +32,8 @@ public class TreetopView {
         while(!q.isEmpty()){
             Info curr = q.remove(); // curr is reference variable of class Info
             if(curr == null){
-                
+                if(q.isEmpty())
+                    break;
             }
         }
     }
