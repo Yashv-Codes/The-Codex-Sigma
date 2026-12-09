@@ -53,7 +53,9 @@ public class TreetopView {
                 }
             }
 
-            for(int i=min)
+            for(int i=min; i<=max; i++){
+                System.out.print()
+            }
         }
     }
 }
