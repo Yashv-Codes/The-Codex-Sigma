@@ -111,7 +111,10 @@ public class BinarytreeAdvance {
         if(root == null)
             return;
 
-        if(lvl == k){}
+        if(lvl == k){
+            System.out.print(root.data+" ");
+            return;
+        }
     }
 
     public static void main(String[] args) {
