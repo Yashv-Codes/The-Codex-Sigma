@@ -15,8 +15,7 @@ public class TreetopView {
         int hd;
 
         public Info(Node node, int hd) {
-            
-
+            this.node = node;
         }
     }
 }
