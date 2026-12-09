@@ -107,7 +107,12 @@ public class BinarytreeAdvance {
         return isSubtree(root.left, subRoot) || isSubtree(root.right, subRoot);
     }
 
-    public static void Klevel(Node root, int lvl, int k)
+    public static void Klevel(Node root, int lvl, int k){
+        if(root == null)
+            return;
+
+        if(lvl == k){}
+    }
 
     public static void main(String[] args) {
         Node root = new Node(1);
