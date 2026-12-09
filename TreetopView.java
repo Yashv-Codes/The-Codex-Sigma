@@ -1,21 +1,22 @@
 public class TreetopView {
-    static class Node{
+    static class Node {
         int data;
         Node left, right;
 
-        public Node(int data){
+        public Node(int data) {
             this.data = data;
             this.left = null;
             this.right = null;
         }
-   }
+    }
 
-   static class Info{
-       Node node;
-       int hd;
+    static class Info {
+        Node node;
+        int hd;
 
-       public Info(Node node, int hd){
-        
-       }
-   }
+        public Info(Node node, int hd) {
+            
+
+        }
+    }
 }
