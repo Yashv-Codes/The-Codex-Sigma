@@ -66,6 +66,7 @@ public class TreetopView {
         root.right = new Node(3);
         root.left.right = new Node(4);
         root.left.right.right = new Node(5);
+        root.left.right.right.right = new Node(6);
         
     }
 }
