@@ -116,8 +116,8 @@ public class BinarytreeAdvance {
             return;
         }
 
-        Klevel(root, lvl+1, k);
-        Klevel(root, lvl+1, k);
+        Klevel(root.left, lvl+1, k);
+        Klevel(root.right, lvl+1, k);
     }
 
     public static void main(String[] args) {
