@@ -45,6 +45,10 @@ public class TreetopView {
                     q.add(new Info(curr.node.left, curr.hd - 1));
                     min = Math.min(curr.hd - 1, min);
                 }
+
+                if(curr.node.right != null){
+                    q.add(new Info(curr.node.right, curr.hd + 1))
+                }
             }
         }
     }
