@@ -38,7 +38,7 @@ public class TreetopView {
                     q.add(null);
             }
             else{
-                
+
                 if(!map.containsKey(curr.hd))
                     map.put(curr.hd, curr.node);
 
@@ -52,6 +52,8 @@ public class TreetopView {
                     max = Math.max(curr.hd + 1, max);
                 }
             }
+
+            for(int i=min)
         }
     }
 }
