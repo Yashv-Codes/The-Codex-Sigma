@@ -28,6 +28,7 @@ public class TreetopView {
 
         int min = 0, max = 0;
         q.add(new Info(root, 0));
+        q.add(null);
 
         while(!q.isEmpty()){
             Info curr = q.remove(); // curr is reference variable of class Info
