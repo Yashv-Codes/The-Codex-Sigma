@@ -53,12 +53,12 @@ public class TreetopView {
                     max = Math.max(curr.hd + 1, max);
                 }
             }
+        }
 
-            for(int i=min; i<=max; i++){
+        for(int i=min; i<=max; i++){
                 System.out.print(map.get(i).data+" ");
             }
             System.out.println();
-        }
     }
 
     public static void main(String[] args){
