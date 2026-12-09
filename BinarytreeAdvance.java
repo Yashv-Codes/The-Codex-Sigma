@@ -132,6 +132,6 @@ public class BinarytreeAdvance {
         subRoot.left = new Node(4);
         subRoot.right = new Node(5);
 
-        System.out.println(isSubtree(root, subRoot));
+        Klevel(root, lvl, 2);
     }
 }
