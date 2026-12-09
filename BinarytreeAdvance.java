@@ -51,28 +51,28 @@ public class BinarytreeAdvance {
         return Math.max(selfDiam, Math.max(leftDiam, rightDiam));
     }
 
-    // static class Info{
-    //     int diam, ht;
+    static class Info{
+        int diam, ht;
 
-    //     public Info(int diameter, int height){
-    //         this.diam = diameter;
-    //         this.ht = height;
-    //     }
-    // }
+        public Info(int diameter, int height){
+            this.diam = diameter;
+            this.ht = height;
+        }
+    }
 
     // Better Approach - O(n)
-    // public static Info diameter1(Node root){
-    //     if(root == null)
-    //         return new Info(0,0);
+    public static Info diameter1(Node root){
+        if(root == null)
+            return new Info(0,0);
 
-    //     Info leftInfo = diameter1(root.left);
-    //     Info rightInfo = diameter1(root.right);
+        Info leftInfo = diameter1(root.left);
+        Info rightInfo = diameter1(root.right);
 
-    //     int diam = Math.max(Math.max(leftInfo.diam, rightInfo.diam), leftInfo.ht + rightInfo.ht + 1);
-    //     int ht = Math.max(leftInfo.ht, rightInfo.ht) + 1;
+        int diam = Math.max(Math.max(leftInfo.diam, rightInfo.diam), leftInfo.ht + rightInfo.ht + 1);
+        int ht = Math.max(leftInfo.ht, rightInfo.ht) + 1;
 
-    //     return new Info(diam, ht);
-    // }
+        return new Info(diam, ht);
+    }
 
     public static boolean isIdentical(Node node, Node subRoot){
     // Both hit null at the exact same spot -> Good! They match here.
