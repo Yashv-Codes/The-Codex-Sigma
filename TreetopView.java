@@ -4,8 +4,6 @@ public class TreetopView {
         Node left, right;
 
         public Node(int data)
-{
-    
-}    }
+   }
     
 }
