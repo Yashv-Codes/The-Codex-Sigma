@@ -27,5 +27,6 @@ public class TreetopView {
         HashMap<Integer, Node> map = new HashMap<>();
 
         int min, max = 0;
+        q.add(new Info(root, 0));
     }
 }
