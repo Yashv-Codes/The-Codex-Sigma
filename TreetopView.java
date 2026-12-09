@@ -11,6 +11,7 @@ public class TreetopView {
    }
 
    static class Info{
+        Node node;
         
    }
 }
