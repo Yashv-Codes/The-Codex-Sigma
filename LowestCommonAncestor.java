@@ -52,7 +52,7 @@ public class LowestCommonAncestor {
         if(root == null || root.data == n1 || root.data == n2)
             return root;
 
-        Node leftLca = lca1()
+        Node leftLca = lca1(root.left, n1, n2);
     }
 
     public static void main(String[] args){
