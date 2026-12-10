@@ -65,7 +65,7 @@ public class LowestCommonAncestor {
     }
 
     // Min Distance b/w nodes
-    public static int lcaDist(Node root, int n1, int n2){
+    public static int lcaDist(Node root, int n){
         if(root == null)
             return -1;
 
