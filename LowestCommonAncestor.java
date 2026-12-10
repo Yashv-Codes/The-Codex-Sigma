@@ -65,7 +65,7 @@ public class LowestCommonAncestor {
     }
 
     // Min Distance b/w nodes
-    
+    public static int minDist
 
     public static void main(String[] args){
         Node root = new Node(1);
