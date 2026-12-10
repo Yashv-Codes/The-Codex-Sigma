@@ -123,7 +123,8 @@ public class LowestCommonAncestor {
         int newRight = root.right == null ? 0 : root.right.data;
         int newLeft = root.left == null ? 0 : root.left.data;
 
-        root.data = newLeft + 
+        root.data = newLeft + leftChild + newRight + rightChild;
+        return
     }
 
     public static void main(String[] args){
