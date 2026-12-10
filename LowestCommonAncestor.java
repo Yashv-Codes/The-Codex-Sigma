@@ -26,6 +26,7 @@ public class LowestCommonAncestor {
         if(foundLeft || foundRight)
             return true;
 
-        path.remove()
+        path.remove(path.size() - 1);
+        return false;
     }
 }
