@@ -91,6 +91,16 @@ public class LowestCommonAncestor {
         return dist1 + dist2;
     }
 
+    public static int KthAncestor(Node root, int n, int k){
+        if(root == null)
+            return -1;
+
+        if(root.data == n)
+            return 0;
+
+        int leftDist = KthAncestor(root.left)
+    }
+
     public static void main(String[] args){
         Node root = new Node(1);
         root.left = new Node(2);
