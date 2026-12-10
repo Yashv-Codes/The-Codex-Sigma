@@ -54,6 +54,8 @@ public class LowestCommonAncestor {
 
         Node leftLca = lca1(root.left, n1, n2);
         Node rightLca = lca1(root.right, n1, n2);
+
+        if(rightLca == )
     }
 
     public static void main(String[] args){
