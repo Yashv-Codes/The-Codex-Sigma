@@ -43,6 +43,6 @@ public class LowestCommonAncestor {
             if(path1.get(i) != path2.get(i))
                 break;
         }
-        Node lca = path.size()-1;
+        Node lca = path1.get(i-1);
     }
 }
