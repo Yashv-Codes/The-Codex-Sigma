@@ -46,4 +46,8 @@ public class LowestCommonAncestor {
         Node lca = path1.get(i-1);
         return lca;
     }
+
+    public static void main(String[] args){
+        
+    }
 }
