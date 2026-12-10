@@ -100,5 +100,6 @@ public class LowestCommonAncestor {
         root.right.right = new Node(6);
 
         System.out.println("Lowest Common Ancestor = "+lca1(root,4,6).data);
+        System.out.println("Min distance between nodes = "+minDist())
     }
 }
