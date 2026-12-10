@@ -37,6 +37,8 @@ public class LowestCommonAncestor {
         getPath(root, n1, path1);
         getPath(root, n2, path2);
 
-        
+        // Lowest Common Ancestor
+        int i;
+        for(i=0; )
     }
 }
