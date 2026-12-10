@@ -71,6 +71,8 @@ public class LowestCommonAncestor {
 
         if(root.data == n)
             return 0;
+
+        int leftDist = lcaDist()
     }
 
     public static void main(String[] args){
