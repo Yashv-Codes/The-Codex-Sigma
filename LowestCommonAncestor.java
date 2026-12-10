@@ -111,7 +111,9 @@ public class LowestCommonAncestor {
         return max + 1;
     }
 
-    public static int transform
+    public static int transform(Node root){
+        if(root == null)
+    }
 
     public static void main(String[] args){
         Node root = new Node(1);
