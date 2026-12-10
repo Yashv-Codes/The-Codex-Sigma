@@ -11,5 +11,5 @@ public class LowestCommonAncestor {
         }
     }
 
-    public static boolean getPath(Node root, int n, )
+    public static boolean getPath(Node root, int n, ArrayList<Node> path){}
 }
