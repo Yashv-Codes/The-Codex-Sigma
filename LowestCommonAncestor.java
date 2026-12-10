@@ -29,4 +29,6 @@ public class LowestCommonAncestor {
         path.remove(path.size() - 1);
         return false;
     }
+
+    public static Node lca()
 }
