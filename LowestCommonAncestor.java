@@ -77,7 +77,10 @@ public class LowestCommonAncestor {
 
         if(leftDist == -1 && rightDist == -1)
             return -1;
-        else if()
+        else if(leftDist == -1)
+            return rightDist + 1;
+        else
+            return leftDist + 1;
     }
 
     public static void main(String[] args){
