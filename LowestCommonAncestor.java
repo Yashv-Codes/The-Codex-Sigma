@@ -10,4 +10,6 @@ public class LowestCommonAncestor {
             this.right = null;
         }
     }
+
+    public static boolean getPath()
 }
