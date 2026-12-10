@@ -59,7 +59,9 @@ public class LowestCommonAncestor {
             return leftLca;
 
         if(leftLca == null)
-            return rightLca
+            return rightLca;
+
+        return root; // 
     }
 
     public static void main(String[] args){
