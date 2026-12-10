@@ -98,7 +98,8 @@ public class LowestCommonAncestor {
         if(root.data == n)
             return 0;
 
-        int leftDist = KthAncestor(root.left)
+        int leftDist = KthAncestor(root.left, n, k);
+        int rightDist = 
     }
 
     public static void main(String[] args){
