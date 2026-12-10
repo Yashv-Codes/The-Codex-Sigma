@@ -1,4 +1,7 @@
 import java.util.*;
 public class LowestCommonAncestor {
-    static class Node
+    static class Node{
+        int data;
+        
+    }
 }
