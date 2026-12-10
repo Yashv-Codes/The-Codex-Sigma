@@ -31,6 +31,6 @@ public class LowestCommonAncestor {
     }
 
     public static Node lca(Node root, int n1, int n2){
-        ArrayList<
+        ArrayList<Node> path1 = 
     }
 }
