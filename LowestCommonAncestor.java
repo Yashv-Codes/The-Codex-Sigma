@@ -106,6 +106,7 @@ public class LowestCommonAncestor {
 
         int max = Math.max(leftDist, rightDist);
         if(max + 1 == k)
+            System.out.println(root.data);
     }
 
     public static void main(String[] args){
