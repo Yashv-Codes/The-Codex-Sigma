@@ -20,6 +20,6 @@ public class LowestCommonAncestor {
         if(root.data == n)
             return true;
 
-        boolean foundLeft = 
+        boolean foundLeft = getPath(root.left, n, path)
     }
 }
