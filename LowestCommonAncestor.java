@@ -83,7 +83,7 @@ public class LowestCommonAncestor {
             return leftDist + 1;
     }
 
-    public static int minDist(Node root, int n1. int n2){
+    public static int minDist(Node root, int n1, int n2){
         Node lca = lca1(root, n1, n2);
         int dist1 = lcaDist(lca, n1);
         int dist2 = lcsDist(lca, n2);
@@ -100,6 +100,6 @@ public class LowestCommonAncestor {
         root.right.right = new Node(6);
 
         System.out.println("Lowest Common Ancestor = "+lca1(root,4,6).data);
-        System.out.println("Min distance between nodes = "+minDist())
+        System.out.println("Min distance between nodes = "+minDist(root,4,6));
     }
 }
