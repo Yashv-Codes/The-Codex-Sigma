@@ -102,7 +102,7 @@ public class BinarytreeAdvance {
                 return true;
         }
 
-        // Didn't match at this node -> Keep searching in the Left subtree OR Right subtree
+        // Didn't match at this node -> Keep searching in the Left subtree OR Right subtree of main tree
         return isSubtree(root.left, subRoot) || isSubtree(root.right, subRoot);
     }
 
