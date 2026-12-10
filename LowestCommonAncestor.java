@@ -117,6 +117,10 @@ public class LowestCommonAncestor {
 
         int leftChild = transform(root.left);
         int rightChild = transform(root.right);
+
+        int data = root.data;
+
+        int newRight = 
     }
 
     public static void main(String[] args){
