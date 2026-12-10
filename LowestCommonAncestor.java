@@ -124,7 +124,7 @@ public class LowestCommonAncestor {
         int newLeft = root.left == null ? 0 : root.left.data;
 
         root.data = newLeft + leftChild + newRight + rightChild;
-        return
+        return data;
     }
 
     public static void main(String[] args){
