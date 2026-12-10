@@ -16,6 +16,7 @@ public class LowestCommonAncestor {
             return false;
 
         path.add(root);
-        if(root == n)
+        if(root.data == n)
+            return true;
     }
 }
