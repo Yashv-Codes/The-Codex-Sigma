@@ -34,6 +34,6 @@ public class LowestCommonAncestor {
         ArrayList<Node> path1 = new ArrayList<>();
         ArrayList<Node> path2 = new ArrayList<>();
 
-        getPath(root, )
+        getPath(root, n1, )
     }
 }
