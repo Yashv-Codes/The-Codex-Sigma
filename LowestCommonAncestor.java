@@ -103,6 +103,8 @@ public class LowestCommonAncestor {
 
         if(leftDist == -1 && rightDist == -1)
             return -1;
+
+        int max = Math.max(leftDist, rightDist);
         
     }
 
