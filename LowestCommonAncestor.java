@@ -120,7 +120,7 @@ public class LowestCommonAncestor {
 
         int data = root.data;
 
-        int newRight = root.right
+        int newRight = root.right == null ? 0 : 
     }
 
     public static void main(String[] args){
