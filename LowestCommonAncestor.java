@@ -72,6 +72,6 @@ public class LowestCommonAncestor {
         root.left.right = new Node(5);
         root.right.right = new Node(6);
 
-        System.out.println("Lowest Common Ancestor = "+lca(root,4,5).data);
+        System.out.println("Lowest Common Ancestor = "+lca1(root,4,6).data);
     }
 }
