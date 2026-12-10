@@ -84,7 +84,8 @@ public class LowestCommonAncestor {
     }
 
     public static int minDist(Node root, int n1. int n2){
-        Node lca = lca1()
+        Node lca = lca1(root, n1, n2);
+        int dist1 = 
     }
 
     public static void main(String[] args){
