@@ -44,7 +44,7 @@ public class LowestCommonAncestor {
                 break;
         }
         Node lca = path1.get(i-1);
-        return lca.data;
+        return lca;
     }
 
     public static void main(String[] args){
@@ -55,6 +55,6 @@ public class LowestCommonAncestor {
         root.left.right = new Node(5);
         root.right.right = new Node(6);
 
-        System.out.println("Lowest Common Ancestor = "+lca(root,4,5));
+        System.out.println("Lowest Common Ancestor = "+lca(root,4,5).data);
     }
 }
