@@ -39,6 +39,9 @@ public class LowestCommonAncestor {
 
         // Lowest Common Ancestor
         int i;
-        for(i=0; )
+        for(i=0; i<path1.size() && i<path2.size(); i++){
+            if(path1.get(i) != path2.get(i))
+                break;
+        }
     }
 }
