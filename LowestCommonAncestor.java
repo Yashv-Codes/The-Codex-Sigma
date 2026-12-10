@@ -50,6 +50,9 @@ public class LowestCommonAncestor {
     // OPTIMAL APPROACH
     public static Node lca1(Node root, int n1, int n2){
         if(root == null || root.data == n1 || root.data == n2)
+            return root;
+
+        
     }
 
     public static void main(String[] args){
