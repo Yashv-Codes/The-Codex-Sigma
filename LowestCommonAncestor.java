@@ -30,5 +30,7 @@ public class LowestCommonAncestor {
         return false;
     }
 
-    public static Node lca()
+    public static Node lca(Node root, int n1, int n2){
+        ArrayList<
+    }
 }
