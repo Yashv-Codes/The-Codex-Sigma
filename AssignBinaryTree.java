@@ -62,8 +62,8 @@ public class AssignBinaryTree {
         }
         return root;
     }
-    
-    // USE POSTORDER TRAVERSAL
+
+    // * USE POSTORDER TRAVERSAL *
     public static Node deleteLeaves(Node root, int x){
         if(root == null)
             return null;
