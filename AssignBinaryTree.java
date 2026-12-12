@@ -128,7 +128,6 @@ public class AssignBinaryTree {
         maxSum = Math.max(currArch, maxSum);
         
         //Pass ONLY the best single branch upward to parent (a path cannot fork into a Y-shape)
-           
         return root.data + Math.max(left, right);
     }
 
