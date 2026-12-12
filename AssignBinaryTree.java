@@ -11,11 +11,5 @@ public class AssignBinaryTree {
     }
 
     public static boolean isUnivalued(Node root){
-        if(root == null)
-            return false;
-        boolean left = isUnivalued(root.left);
-        boolean right = isUnivalued(root.right);
-
-        
     }
 }
