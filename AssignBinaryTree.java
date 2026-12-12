@@ -29,7 +29,7 @@ public class AssignBinaryTree {
         if(root == null)
             return;
 
-        Queue
+        Queue<Node> q = new LinkedList<>();
     }
 
     public static void main(String[] args){
