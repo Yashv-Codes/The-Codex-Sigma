@@ -71,6 +71,9 @@ public class AssignBinaryTree {
         deleteNodes(root.right);
 
         if(root.left.data == x)
+            root.left = null;
+
+        if(root)
     }
     
     public static void main(String[] args){
