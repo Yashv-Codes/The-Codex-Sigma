@@ -10,5 +10,7 @@ public class AssignBinaryTree {
         }
     }
 
-    public static boolean isUnivalued
+    public static boolean isUnivalued(Node root){
+        if(root == null)
+    }
 }
