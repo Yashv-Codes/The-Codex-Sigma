@@ -113,6 +113,8 @@ public class AssignBinaryTree {
     static int maxSum;
     public static int maxPathSum(Node root){
         maxSum = Integer.MIN_VALUE; // handles negative nodes
+        maxGain(root);
+        return maxSum;
     }
     public static void main(String[] args){
         Node root = new Node(1);
