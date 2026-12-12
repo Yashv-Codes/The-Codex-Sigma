@@ -10,5 +10,5 @@ public class AssignBinaryTree {
         }
     }
 
-    public static boolean 
+    public static boolean isUnivalued
 }
