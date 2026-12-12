@@ -38,7 +38,7 @@ public class AssignBinaryTree {
 
         return root;
     }
-    
+
     // Another Approach
     public static Node invertTree1(Node root){
         if(root == null)
@@ -47,7 +47,7 @@ public class AssignBinaryTree {
         Queue<Node> q = new LinkedList<>();
         q.add(root);
 
-        while(!q.isEmpty())
+        while(!q.isEmpty()){}
     }
         
     
