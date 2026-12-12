@@ -39,7 +39,7 @@ public class AssignBinaryTree {
                 System.out.println();
                 if(q.isEmpty())
                     break;
-                q
+                q.add(null);
             }
         }
     }
