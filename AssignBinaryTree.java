@@ -44,6 +44,9 @@ public class AssignBinaryTree {
             return null;
 
         Queue<Node> q = new LinkedList<>();
+        q.add(root);
+
+        while(!q.isEmpty())
     }
         
     
