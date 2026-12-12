@@ -134,13 +134,11 @@ public class AssignBinaryTree {
     }
 
     public static void main(String[] args){
-        Node root = new Node(1);
-        root.left = new Node(4);
-        root.right = new Node(3);
-        root.left.left = new Node(3);
-        root.right.left = new Node(4);
-        root.right.right = new Node(3);
-        root.right.left.left = new Node(3);
+        Node root = new Node(-10);
+        root.left = new Node(9);
+        root.right = new Node(20);
+        root.right.left = new Node(15);
+        root.right.right = new Node(7);
 
         System.out.println("Max Path Sum = "+maxPathSum(root));
     }
