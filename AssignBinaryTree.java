@@ -73,7 +73,7 @@ public class AssignBinaryTree {
 
         // Check if the curr node itself is a leaf with value x
         if(root.data == x && root.left == null && root.right == null)
-            return null; // Delete node 
+            return null; 
 
         return root;
     }
