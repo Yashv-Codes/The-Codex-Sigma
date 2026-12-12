@@ -118,5 +118,7 @@ public class AssignBinaryTree {
         root.right.left = new Node(4);
         root.right.right = new Node(3);
         root.right.left.left = new Node(3);
+
+        duplicateSubtree(root, new HashMap<>());
     }
 }
