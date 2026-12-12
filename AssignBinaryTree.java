@@ -76,8 +76,6 @@ public class AssignBinaryTree {
 
         return root;
     }
-        
-    
 
     public static void preOrder(Node root){
         if(root == null)
