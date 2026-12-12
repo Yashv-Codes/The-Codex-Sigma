@@ -19,7 +19,8 @@ public class AssignBinaryTree {
 
         if(root.right != null && root.right.data != root.data)
             return false;
-
+        
+        // Recursively verify both left and right subtrees
         return isUnivalued(root.left) && isUnivalued(root.right);
     }
 }
