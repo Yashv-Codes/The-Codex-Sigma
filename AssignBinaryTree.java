@@ -89,6 +89,13 @@ public class AssignBinaryTree {
 
         if(!map.containsKey(curr))
             map.put(curr, 1);
+
+        else{
+            int count = map.get(curr) + 1;
+            map.put(curr, count);
+
+            if(count == 2)
+        }
     }
 
     public static void preOrder(Node root){
