@@ -71,7 +71,8 @@ public class AssignBinaryTree {
         root.right = deleteLeaves(root.right, x);
 
         // 2. Now check if the CURRENT node itself is a leaf with value x
-        
+        if(root.data == x && root.left == null && root.right == null)
+            return null; // 
 
         
     }
