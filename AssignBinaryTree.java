@@ -85,7 +85,7 @@ public class AssignBinaryTree {
         Node left = duplicateSubtree(root.left);
         Node right = duplicateSubtree(root.right);
 
-        if(left.data)
+        if(left == right)
     }
 
     public static void preOrder(Node root){
