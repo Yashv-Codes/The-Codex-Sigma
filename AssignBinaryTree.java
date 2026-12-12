@@ -120,6 +120,8 @@ public class AssignBinaryTree {
     public static int maxGain(Node root){
         if(root == null)
             return 0;
+
+        int left = Math.max()
     }
     public static void main(String[] args){
         Node root = new Node(1);
