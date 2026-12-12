@@ -30,6 +30,10 @@ public class AssignBinaryTree {
             return;
 
         Queue<Node> q = new LinkedList<>();
+        q.add(root);
+        q.add(null);
+
+        while()
     }
 
     public static void main(String[] args){
