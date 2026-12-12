@@ -82,7 +82,7 @@ public class AssignBinaryTree {
         if(root == null)
             return "#";
 
-        String left = duplicateSubtree(root.left, map); //
+        String left = duplicateSubtree(root.left, map); // Convert to string makes work easier and clean
         String right = duplicateSubtree(root.right, map);
         
         String curr = root.data + "," + left + "," + right;
