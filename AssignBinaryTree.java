@@ -70,7 +70,7 @@ public class AssignBinaryTree {
         root.left = deleteLeaves(root.left, x);
         root.right = deleteLeaves(root.right, x);
 
-        // Now check if the CURRENT node itself is a leaf with value x
+        //C heck if the curr node itself is a leaf with value x
         if(root.data == x && root.left == null && root.right == null)
             return null; // Delete node 
 
