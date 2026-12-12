@@ -74,6 +74,7 @@ public class AssignBinaryTree {
             root.left = null;
 
         if(root.right.data == x)
+            root.right = null;
     }
     
     public static void main(String[] args){
