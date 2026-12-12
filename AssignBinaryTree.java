@@ -20,6 +20,6 @@ public class AssignBinaryTree {
         if(root.right != null && root.right.data != root.data)
             return false;
 
-        return isUnivalued(root.left) && (root.
+        return isUnivalued(root.left) && isUnivalued(root.right);
     }
 }
