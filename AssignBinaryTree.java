@@ -124,7 +124,8 @@ public class AssignBinaryTree {
         // Ignore negative nodes with 0
         int left = Math.max(0, maxGain(root.left)); 
         int right = Math.max(0, maxGain(root.right));
-
+        
+        // 
         int currArch = left + root.data + right;
         maxSum = Math.max(currArch, maxSum);
         
