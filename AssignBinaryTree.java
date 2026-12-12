@@ -16,6 +16,6 @@ public class AssignBinaryTree {
         boolean left = isUnivalued(root.left);
         boolean right = isUnivalued(root.right);
 
-        return left.data == right.data;
+        
     }
 }
