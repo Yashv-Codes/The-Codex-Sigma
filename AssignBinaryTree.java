@@ -33,7 +33,7 @@ public class AssignBinaryTree {
         q.add(root);
         q.add(null);
 
-        while()
+        while(!q.isEmpty())
     }
 
     public static void main(String[] args){
