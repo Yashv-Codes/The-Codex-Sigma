@@ -25,7 +25,8 @@ public class AssignBinaryTree {
     }
 
     public static void invertTree(Node root){
-        
+        if(root == null)
+            return;
     }
 
     public static void main(String[] args){
