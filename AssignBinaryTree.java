@@ -27,9 +27,9 @@ public class AssignBinaryTree {
 
     public static Node invertTree(Node root){
         if(root == null)
-            return;
+            return null;
 
-        N
+        Node left
     }
     
 
