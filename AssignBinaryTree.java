@@ -13,6 +13,6 @@ public class AssignBinaryTree {
     public static boolean isUnivalued(Node root){
         if(root == null)
             return false;
-       l eft = isUnivalued(root.left);
+        left = isUnivalued(root.left);
     }
 }
