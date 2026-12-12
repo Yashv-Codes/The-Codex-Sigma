@@ -124,7 +124,7 @@ public class AssignBinaryTree {
         int left = Math.max(0, maxGain(root.left));
         int right = Math.max(0, maxGain(root.right));
 
-        int curr
+        int 
     }
     public static void main(String[] args){
         Node root = new Node(1);
