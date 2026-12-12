@@ -25,32 +25,19 @@ public class AssignBinaryTree {
         return isUnivalued(root.left) && isUnivalued(root.right);
     }
 
-    public static void invertTree(Node root){
-        if(root == null)
-            return;
-
-        Queue<Node> q = new LinkedList<>();
-        q.add(root);
-        q.add(null);
-
-        while(!q.isEmpty()){
-            Node curr = q.remove();
-            if(curr == null){
-                System.out.println();
-                if(q.isEmpty())
-                    break;
-                else
-                    q.add(null);
-            }
-            else{
-                System.out.print(curr.data+" ");
-                if(curr.right != null)
-                    q.add(curr.right);
-                if(curr.left != null)
-                    q.add(curr.left);
-            }
-        }
+    public static Node invertTree(Node root) {
+    if (root == null) {
+        return null;
     }
+
+    Node leftMirror = invertTree(root.left);
+    Node rightMirror = invertTree(root.right);
+
+    root.left = rightMirror;
+    root.right = leftMirror;
+
+    return root;
+}
 
     public static void main(String[] args){
         Node root = new Node(1);
