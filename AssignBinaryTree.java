@@ -87,7 +87,7 @@ public class AssignBinaryTree {
         
         String curr = root.data + "," + left + "," + right;
 
-        if(!map.containskey(curr))
+        if(!map.containsKey(curr))
             map.put(curr, 1);
     }
 
