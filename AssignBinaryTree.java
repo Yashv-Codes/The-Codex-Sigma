@@ -43,7 +43,7 @@ public class AssignBinaryTree {
                     q.add(null);
             }
             else{
-                System.out.print(root.data+" ");
+                System.out.print(curr.data+" ");
                 if(curr.right != null)
                     q.add(curr.right);
                 if(curr.left != null)
