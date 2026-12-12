@@ -29,7 +29,10 @@ public class AssignBinaryTree {
         if(root == null)
             return null;
 
-        Node leftMirror = 
+        Node leftMirror = invertTree(root.left);
+        Node rightMirror = invertTree(root.right);
+
+        root.left = 
     }
     
 
