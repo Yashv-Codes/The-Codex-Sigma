@@ -125,7 +125,7 @@ public class AssignBinaryTree {
         int left = Math.max(0, maxGain(root.left)); 
         int right = Math.max(0, maxGain(root.right));
         
-        // V-Bend check in case best path
+        // V-Bend check in case best path bends at this node and stops here
         int currArch = left + root.data + right;
         maxSum = Math.max(currArch, maxSum);
         
