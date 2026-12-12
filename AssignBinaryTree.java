@@ -1,4 +1,8 @@
 //import java.util.*;
+
+import java.util.LinkedList;
+import java.util.Queue;
+
 public class AssignBinaryTree {
     static class Node{
         int data;
@@ -37,6 +41,10 @@ public class AssignBinaryTree {
 
         return root;
     }
+
+    public static Node invertTree(Node root)
+    
+}
     
     public static void main(String[] args){
         Node root = new Node(1);
