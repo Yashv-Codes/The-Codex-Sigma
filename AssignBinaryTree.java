@@ -41,10 +41,11 @@ public class AssignBinaryTree {
 
         return root;
     }
-    //
-    public static Node invertTree1(Node root)
+    // Another Approach
+    public static Node invertTree1(Node root){
+        if
     
-}
+
     
     public static void main(String[] args){
         Node root = new Node(1);
