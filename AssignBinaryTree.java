@@ -82,7 +82,9 @@ public class AssignBinaryTree {
         if(root == null)
             return "#";
 
-        HashMap<String, Integer> map =
+        HashMap<String, Integer> map = new HashMap<>();
+
+        
     }
 
     public static void preOrder(Node root){
