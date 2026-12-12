@@ -78,12 +78,12 @@ public class AssignBinaryTree {
         return root;
     }
 
-    public static String duplicateSubtree(Node root){
+    public static String duplicateSubtree(Node root, HashMap<String, Integer> map){
         if(root == null)
             return "#";
 
-        HashMap<String, Integer> map = new HashMap<>();
-        String left = duplicateSubtree(root.left);
+         = new HashMap<>();
+        String left = duplicateSubtree(root.left, map);
         String right = duplicateSubtree(root.right);
         
         String curr = root.data + "," + left + "," + right;
