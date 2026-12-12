@@ -33,7 +33,10 @@ public class AssignBinaryTree {
         q.add(root);
         q.add(null);
 
-        while(!q.isEmpty())
+        while(!q.isEmpty()){
+            Node curr = q.remove();
+            if(curr == null)
+        }
     }
 
     public static void main(String[] args){
