@@ -64,6 +64,8 @@ public class AssignBinaryTree {
     }
 
     public static Node deleteLeaves(Node root, int x){
+        if(root == null)
+            return null;
         
     }
 
