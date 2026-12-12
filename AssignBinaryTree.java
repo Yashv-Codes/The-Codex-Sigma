@@ -50,7 +50,7 @@ public class AssignBinaryTree {
         while(!q.isEmpty()){
             Node curr = q.remove();
 
-            // Swapping nodes in memory
+            // Swapping nodes in tree
             Node temp = curr.left;
             curr.left = curr.right;
             curr.right = temp;
