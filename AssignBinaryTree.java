@@ -63,20 +63,8 @@ public class AssignBinaryTree {
         return root;
     }
 
-    public static Node deleteNodes(Node root, int x){
-        if(root == null)
-            return null;
-
-        deleteNodes(root.left, x);
-        deleteNodes(root.right, x);
-
-        if(root.left.data == x)
-            root.left = null;
-
-        if(root.right.data == x)
-            root.right = null;
-
-        return root;
+    public static Node deleteLeaves(Node root, int x){
+        
     }
 
     public static void preOrder(Node root){
