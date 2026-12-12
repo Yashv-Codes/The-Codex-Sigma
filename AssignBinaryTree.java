@@ -81,7 +81,9 @@ public class AssignBinaryTree {
 
     public static void preOrder(Node root){
         if(root == null)
-            return 
+            return;
+
+        System.out.print
     }
     
     public static void main(String[] args){
