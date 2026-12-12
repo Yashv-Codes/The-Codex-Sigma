@@ -15,5 +15,9 @@ public class AssignBinaryTree {
             return true;
 
         if(root.left != null && root.left.data != root.data)
+            return false;
+
+        if(root.right != null && root.right.data != root.right)
+            return false;
     }
 }
