@@ -86,6 +86,7 @@ public class AssignBinaryTree {
         String left = duplicateSubtree(root.left);
         String right = duplicateSubtree(root.right);
         
+        String curr = root.data + " "
     }
 
     public static void preOrder(Node root){
