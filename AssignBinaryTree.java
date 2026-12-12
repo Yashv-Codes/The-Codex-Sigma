@@ -70,7 +70,7 @@ public class AssignBinaryTree {
         deleteNodes(root.left);
         deleteNodes(root.right);
 
-        if(root.left)
+        if(root.left.data == x)
     }
     
     public static void main(String[] args){
