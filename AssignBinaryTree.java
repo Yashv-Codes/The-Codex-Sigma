@@ -104,8 +104,7 @@ public class AssignBinaryTree {
         root.right.right = new Node(3);
         root.right.left.left = new Node(3);
         
-        root = deleteLeaves(root, 3);
-        preOrder(root);
+        
         
     }
 }
