@@ -95,9 +95,10 @@ public class AssignBinaryTree {
             map.put(curr, count);
 
             if(count == 2){
-                System.out.print()
+                System.out.print(root.data+" ");
             }
         }
+        return curr;
     }
 
     public static void preOrder(Node root){
