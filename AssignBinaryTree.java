@@ -61,6 +61,7 @@ public class AssignBinaryTree {
             if(curr.right != null)
                 q.add(curr.right);
         }
+        return root;
     }
         
     
