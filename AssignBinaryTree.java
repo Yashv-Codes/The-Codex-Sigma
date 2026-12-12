@@ -89,6 +89,7 @@ public class AssignBinaryTree {
         String curr = root.data + "," + left + "," + right;
 
         if(!map.containskey(curr))
+            map.put(curr, 1);
     }
 
     public static void preOrder(Node root){
