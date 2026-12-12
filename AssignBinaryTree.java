@@ -109,7 +109,9 @@ public class AssignBinaryTree {
         preOrder(root.left);
         preOrder(root.right);
     }
+
     static int maxSum;
+    public static int maxPathSum(Node root)
     public static void main(String[] args){
         Node root = new Node(1);
         root.left = new Node(4);
