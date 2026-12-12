@@ -95,7 +95,6 @@ public class AssignBinaryTree {
         root.left.left = new Node(3);
         root.left.right = new Node(2);
         
-
-        System.out.println(invertTree(root).data);
+        
     }
 }
