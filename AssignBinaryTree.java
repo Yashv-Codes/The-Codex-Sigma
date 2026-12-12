@@ -41,6 +41,9 @@ public class AssignBinaryTree {
                     break;
                 q.add(null);
             }
+            else{
+                System.out.print
+            }
         }
     }
 
