@@ -63,11 +63,14 @@ public class AssignBinaryTree {
         return root;
     }
 
-    public static Node deleteNodes(Node root){
+    public static Node deleteNodes(Node root, int x){
         if(root == null)
             return null;
 
-        
+        deleteNodes(root.left);
+        deleteNodes(root.right);
+
+        if(root.left)
     }
     
     public static void main(String[] args){
