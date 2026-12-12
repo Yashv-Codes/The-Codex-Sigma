@@ -62,7 +62,7 @@ public class AssignBinaryTree {
         }
         return root;
     }
-
+    // P
     public static Node deleteLeaves(Node root, int x){
         if(root == null)
             return null;
