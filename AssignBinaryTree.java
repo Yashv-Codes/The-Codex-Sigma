@@ -42,7 +42,7 @@ public class AssignBinaryTree {
         return root;
     }
 
-    public static Node invertTree(Node root)
+    public static Node invertTree1(Node root)
     
 }
     
