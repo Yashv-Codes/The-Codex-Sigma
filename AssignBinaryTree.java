@@ -78,7 +78,10 @@ public class AssignBinaryTree {
         return root;
     }
 
-    public static Node duplicateSubtree(Node root)
+    public static Node duplicateSubtree(Node root){
+        if(root == null)
+            return null;
+    }
 
     public static void preOrder(Node root){
         if(root == null)
