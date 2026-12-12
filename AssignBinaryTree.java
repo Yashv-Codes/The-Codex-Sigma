@@ -38,6 +38,8 @@ public class AssignBinaryTree {
             if(curr == null){
                 System.out.println();
                 if(q.isEmpty())
+                    break;
+                q
             }
         }
     }
