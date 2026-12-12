@@ -78,6 +78,8 @@ public class AssignBinaryTree {
 
         return root;
     }
+
+    public static void preOrder(Node root)
     
     public static void main(String[] args){
         Node root = new Node(1);
