@@ -62,6 +62,8 @@ public class AssignBinaryTree {
         }
         return root;
     }
+
+    public static delete
     
     public static void main(String[] args){
         Node root = new Node(1);
