@@ -94,7 +94,9 @@ public class AssignBinaryTree {
             int count = map.get(curr) + 1;
             map.put(curr, count);
 
-            if(count == 2)
+            if(count == 2){
+                System.out.print()
+            }
         }
     }
 
