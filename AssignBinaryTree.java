@@ -55,7 +55,11 @@ public class AssignBinaryTree {
             curr.left = curr.right;
             curr.right = temp;
 
-            if()
+            if(curr.left != null)
+                q.add(curr.left);
+
+            if(curr.right != null)
+                q.add(curr.right);
         }
     }
         
