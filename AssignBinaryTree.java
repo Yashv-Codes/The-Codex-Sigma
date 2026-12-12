@@ -25,19 +25,9 @@ public class AssignBinaryTree {
         return isUnivalued(root.left) && isUnivalued(root.right);
     }
 
-    public static Node invertTree(Node root) {
-    if (root == null) {
-        return null;
-    }
+    public static Node invertTree(Node root){
+    
 
-    Node leftMirror = invertTree(root.left);
-    Node rightMirror = invertTree(root.right);
-
-    root.left = rightMirror;
-    root.right = leftMirror;
-
-    return root;
-}
 
     public static void main(String[] args){
         Node root = new Node(1);
