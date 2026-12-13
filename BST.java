@@ -94,6 +94,9 @@ public class BST {
             return;
 
         path.add(root.data);
+        if(root.left == null && root.right == null)
+            printpath(path);
+
         
     }
 
