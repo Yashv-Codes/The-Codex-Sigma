@@ -15,7 +15,9 @@ public class BST {
         }
 
         if(root.data > val)
-            root.left = 
+            root.left = insert(root.left, val);
+
+        else
     }
     
 }
