@@ -24,7 +24,8 @@ public class BST {
     }
 
     public static void inOrder(Node root){
-        
+        if(root == null)
+            return;
     }
     
 }
