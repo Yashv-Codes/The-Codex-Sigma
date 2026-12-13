@@ -45,7 +45,7 @@ public class BST {
             root.left = delete(root.left, val);
 
         else{
-            // Case 1
+            // Case 1 - leaf node
         }
     }
 
