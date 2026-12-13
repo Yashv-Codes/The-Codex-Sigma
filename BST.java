@@ -88,6 +88,8 @@ public class BST {
             printInRange(root.left, k1, k2);
     }
 
+    public static void printpath(ArrayList<Integer> path)
+
     public static void inOrder(Node root){
         if(root == null)
             return;
