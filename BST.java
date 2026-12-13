@@ -42,7 +42,7 @@ public class BST {
             root.right = delete(root.right, val); // <-- Parent WAITS to overwrite root.left
 
         else if(root.data > val)
-            root.left = delete(root.left, val); // 
+            root.left = delete(root.left, val); // <-- Parent WAITS to overwrite root.right
 
         else{
             // Case 1 - leaf node
@@ -51,7 +51,7 @@ public class BST {
 
             // Case 2 - single child
             if(root.left == null)
-                return root.right;
+                return root.right; // <-- Hand right child directly to grandparent
 
             else if(root.right == null)
                 return root.left;
