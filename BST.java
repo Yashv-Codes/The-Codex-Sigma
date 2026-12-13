@@ -7,5 +7,7 @@ public class BST {
             this.data = data;
         }
     }
+
+    public static Node 
     
 }
