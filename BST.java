@@ -126,6 +126,5 @@ public class BST {
             root = insert(root, values[i]);
         }
         
-        
     }
 }
