@@ -18,6 +18,7 @@ public class BST {
             root.left = insert(root.left, val);
 
         else
+            root.right = insert(root.right, val);
     }
     
 }
