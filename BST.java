@@ -41,7 +41,7 @@ public class BST {
         if(root.data < val)
             root.right = delete(root.right, val);
 
-        
+        else if(root.data > val)
     }
 
     public static void inOrder(Node root){
