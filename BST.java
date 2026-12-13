@@ -43,6 +43,10 @@ public class BST {
 
         else if(root.data > val)
             root.left = delete(root.left, val);
+
+        else{
+            // Case 1
+        }
     }
 
     public static void inOrder(Node root){
