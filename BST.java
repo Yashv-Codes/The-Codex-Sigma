@@ -70,7 +70,7 @@ public class BST {
         }
         return root;
     }
-    
+
     public static void inOrder(Node root){
         if(root == null)
             return;
@@ -86,6 +86,7 @@ public class BST {
         for(int i=0; i<values.length; i++){
             root = insert(root, values[i]);
         }
-        System.out.println(search(root, 6));
+        inOrder(root);
+        
     }
 }
