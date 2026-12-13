@@ -36,8 +36,8 @@ public class BST {
         int values[] = {5, 1, 3, 4, 2, 7};
         Node root = null;
         for(int i=0; i<values.length; i++){
-            roo
+            root = insert(root, values[i]);
         }
-        
+        inOrder(root);
     }
 }
