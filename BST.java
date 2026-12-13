@@ -65,7 +65,7 @@ public class BST {
     }
     
     public static Node findinOrderSuccessor(Node root){
-        while(roo.left != null)
+        while(root.left != null)
     }
     public static void inOrder(Node root){
         if(root == null)
