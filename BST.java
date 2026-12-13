@@ -57,7 +57,8 @@ public class BST {
                 return root.left;
 
             // Case 3 - both childern
-            Node IS = find
+            Node IS = findinOrderSuccessor(root.right);
+            
         }
     }
 
