@@ -81,7 +81,7 @@ public class BST {
     }
 
     public static void main(String[] args){
-        int values[] = {};
+        int values[] = {8, 5, 3, 1, 4};
         Node root = null;
         for(int i=0; i<values.length; i++){
             root = insert(root, values[i]);
