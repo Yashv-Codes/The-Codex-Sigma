@@ -14,7 +14,7 @@ public class BST {
             return root;
         }
 
-        if(root.data < val)
+        if(root.data > val)
     }
     
 }
