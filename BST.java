@@ -31,7 +31,7 @@ public class BST {
             return true;
 
         if(root.data > key)
-            return
+            return search
 
     }
 
