@@ -97,7 +97,7 @@ public class BST {
         if(root.left == null && root.right == null)
             printpath(path);
 
-        
+        R2Leaf()
     }
 
     public static void printpath(ArrayList<Integer> path){
