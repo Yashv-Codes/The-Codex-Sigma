@@ -13,6 +13,8 @@ public class BST {
             root = new Node(val);
             return root;
         }
+
+        if
     }
     
 }
