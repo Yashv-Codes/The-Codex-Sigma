@@ -49,7 +49,7 @@ public class BST {
             if(root.left == null && root.right == null)
                 return null;
 
-            else if(root.left =)
+            // 
         }
     }
 
