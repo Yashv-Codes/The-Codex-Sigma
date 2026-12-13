@@ -76,7 +76,9 @@ public class BST {
             return;
 
         if(root.data >= k1 && root.data <= k2){
-            printInRange
+            printInRange(root.left, k1, k2);
+            System.out.print(root.data+" ");
+            '
         }
     }
 
