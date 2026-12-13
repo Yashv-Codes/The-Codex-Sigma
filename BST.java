@@ -82,7 +82,7 @@ public class BST {
         }
 
         else if(root.data > k2)
-            printInRange
+            printInRange(root.right, k1, k2);
     }
 
     public static void inOrder(Node root){
