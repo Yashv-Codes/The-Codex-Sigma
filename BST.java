@@ -23,7 +23,7 @@ public class BST {
         return root;
     }
 
-    public static boolean search(Node root, int key){
+    public static boolean search(Node root, int key){ // O(h)
         if(root == null)
             return false; // Key not exists
 
