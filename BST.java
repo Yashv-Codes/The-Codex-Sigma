@@ -19,6 +19,8 @@ public class BST {
 
         else
             root.right = insert(root.right, val);
+
+        return root;
     }
     
 }
