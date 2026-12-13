@@ -3,7 +3,7 @@ public class BST {
         int data;
         Node left, right;
 
-        Node(int d){
+        Node(int data){
             this.data = data;
         }
     }
