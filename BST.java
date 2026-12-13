@@ -75,7 +75,9 @@ public class BST {
         if(root == null)
             return;
 
-        if(root.data)
+        if(root.data >= k1 && root.data <= k2){
+            printInRange
+        }
     }
 
     public static void inOrder(Node root){
