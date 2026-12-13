@@ -71,6 +71,8 @@ public class BST {
         return root;
     }
 
+    public static void printInRange(Node root, int k1, int k2)
+
     public static void inOrder(Node root){
         if(root == null)
             return;
