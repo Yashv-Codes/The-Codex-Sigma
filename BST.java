@@ -39,10 +39,10 @@ public class BST {
 
     public static Node delete(Node root, int val){
         if(root.data < val)
-            root.right = delete(root.right, val); // <-- Parent WAITS to overwrite root.left
+            root.right = delete(root.right, val); // <-- Parent WAITS to overwrite root.right
 
         else if(root.data > val)
-            root.left = delete(root.left, val); // <-- Parent WAITS to overwrite root.right
+            root.left = delete(root.left, val); // <-- Parent WAITS to overwrite root.left
 
         else{
             // Case 1 - leaf node
