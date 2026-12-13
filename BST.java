@@ -25,7 +25,7 @@ public class BST {
 
     public static boolean search(Node root, int key){
         if(root == null)
-            return false;
+            return false; // Key not exists
 
         if(root.data == key)
             return true;
@@ -52,6 +52,6 @@ public class BST {
         for(int i=0; i<values.length; i++){
             root = insert(root, values[i]);
         }
-        System.out.println(search())
+        System.out.println(search(root, ))
     }
 }
