@@ -75,7 +75,7 @@ public class BST {
         if(root == null)
             return;
 
-        
+        if(root.data)
     }
 
     public static void inOrder(Node root){
