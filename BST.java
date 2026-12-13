@@ -55,6 +55,8 @@ public class BST {
 
             else if(root.right == null)
                 return root.left;
+
+            
         }
     }
 
