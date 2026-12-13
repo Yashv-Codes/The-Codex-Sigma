@@ -59,7 +59,7 @@ public class BST {
             // Case 3 - both childern
             Node IS = findinOrderSuccessor(root.right);
             root.data = IS.data;
-            root.right = delete(root.right, val);
+            root.right = delete(root.right, IS.data);
         }
         return root;
     }
