@@ -52,6 +52,9 @@ public class BST {
             // Case 2 - single child
             if(root.left == null)
                 return root.right;
+
+            else if(root.right == null)
+                return root.left;
         }
     }
 
