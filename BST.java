@@ -87,8 +87,8 @@ public class BST {
             root = insert(root, values[i]);
         }
         inOrder(root);
-        root = delete(root, 5);
+        
         System.out.println();
-        inOrder(root);
+        
     }
 }
