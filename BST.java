@@ -99,6 +99,8 @@ public class BST {
 
         Root2Leaf(root.left, path);
         Root2Leaf(root.right, path);
+
+        path.remove(path.size() - 1);
     }
 
     public static void printpath(ArrayList<Integer> path){
