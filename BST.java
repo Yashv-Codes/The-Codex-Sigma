@@ -56,7 +56,8 @@ public class BST {
             else if(root.right == null)
                 return root.left;
 
-            
+            // Case 3 - both childern
+            Node IS = find
         }
     }
 
