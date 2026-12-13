@@ -39,6 +39,9 @@ public class BST {
 
     public static Node delete(Node root, int val){
         if(root.data < val)
+            root.right = delete(root.right, val);
+
+        
     }
 
     public static void inOrder(Node root){
