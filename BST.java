@@ -105,6 +105,6 @@ public class BST {
         }
         inOrder(root);
         System.out.println();
-        
+        printInRange(root, 5, 12);
     }
 }
