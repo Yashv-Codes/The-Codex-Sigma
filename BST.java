@@ -23,7 +23,11 @@ public class BST {
         return root;
     }
 
-    public static boolean search(Node root, int key)
+    public static boolean search(Node root, int key){
+        if(root == null)
+            return false;
+        
+    }
 
     public static void inOrder(Node root){
         if(root == null)
