@@ -81,7 +81,7 @@ public class BST {
             printInRange(root.right, k1, k2);
         }
 
-        else if(root.data > k2)
+        else if(root.data < k1)
             printInRange(root.right, k1, k2);
     }
 
