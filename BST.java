@@ -89,7 +89,7 @@ public class BST {
             printInRange(root.left, k1, k2);
     }
 
-    public static void Roof2Leaf(Node root, ArrayList<Integer> path){
+    public static void Root2Leaf(Node root, ArrayList<Integer> path){
         if(root == null)
             return;
 
