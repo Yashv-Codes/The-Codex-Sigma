@@ -54,7 +54,7 @@ public class BST {
                 return root.right; // <-- Hand right child directly to grandparent
 
             else if(root.right == null)
-                return root.left;
+                return root.left; // <-- Hand left child directly to grandparent
 
             // Case 3 - both childern
             Node IS = findinOrderSuccessor(root.right);
