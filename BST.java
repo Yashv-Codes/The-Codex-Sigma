@@ -80,6 +80,9 @@ public class BST {
             System.out.print(root.data+" ");
             printInRange(root.right, k1, k2);
         }
+
+        else if(root.data > k2)
+            printInRange
     }
 
     public static void inOrder(Node root){
