@@ -28,8 +28,11 @@ public class BST {
             return false;
 
         if(root.data == key)
-            return root;
-        
+            return true;
+
+        if(root.data > key)
+            return
+
     }
 
     public static void inOrder(Node root){
