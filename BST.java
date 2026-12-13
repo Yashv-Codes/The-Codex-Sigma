@@ -90,7 +90,9 @@ public class BST {
     }
 
     public static void printpath(ArrayList<Integer> path){
-        for(int i=0; i<path.size(); i++)
+        for(int i=0; i<path.size(); i++){
+            System.out.print(path.get(i)+" -> ");
+        }
     }
 
     public static void inOrder(Node root){
