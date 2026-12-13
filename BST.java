@@ -64,7 +64,9 @@ public class BST {
         return root;
     }
     
-    public static Node findinOrderSuccessor()
+    public static Node findinOrderSuccessor(Node root){
+        while(roo.left != null)
+    }
     public static void inOrder(Node root){
         if(root == null)
             return;
