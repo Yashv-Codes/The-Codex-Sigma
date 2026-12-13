@@ -22,5 +22,7 @@ public class BST {
 
         return root;
     }
+
+    public static void inOrder
     
 }
