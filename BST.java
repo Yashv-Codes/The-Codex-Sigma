@@ -48,6 +48,8 @@ public class BST {
             // Case 1 - leaf node
             if(root.left == null && root.right == null)
                 return null;
+
+            else if(root.left =)
         }
     }
 
