@@ -23,6 +23,8 @@ public class BST {
         return root;
     }
 
+    pu
+
     public static void inOrder(Node root){
         if(root == null)
             return;
