@@ -8,6 +8,8 @@ public class BST {
         }
     }
 
-    public static Node 
+    public static Node insert(Node root, int val){
+        if(root == null)
+    }
     
 }
