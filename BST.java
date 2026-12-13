@@ -26,7 +26,9 @@ public class BST {
     public static boolean search(Node root, int key){
         if(root == null)
             return false;
-        
+
+        if(root.data == key)
+            return search(root.)
     }
 
     public static void inOrder(Node root){
