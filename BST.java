@@ -59,8 +59,9 @@ public class BST {
             // Case 3 - both childern
             Node IS = findinOrderSuccessor(root.right);
             root.data = IS.data;
-            delete(root.right, val);
+            root.right = delete(root.right, val);
         }
+        return root;
     }
 
     public static void inOrder(Node root){
