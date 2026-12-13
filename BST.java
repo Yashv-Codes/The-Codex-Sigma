@@ -93,7 +93,8 @@ public class BST {
         if(root == null)
             return;
 
-        path.add(root);
+        path.add(root.data);
+        
     }
 
     public static void printpath(ArrayList<Integer> path){
