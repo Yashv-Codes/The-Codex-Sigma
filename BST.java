@@ -121,7 +121,9 @@ public class BST {
             return null;
 
         Node leftmirror = MirrorBST(root.left);
-        
+        Node rightmirror = MirrorBST(root.right);
+
+        root.left = 
     }
 
     public static void printpath(ArrayList<Integer> path){
