@@ -68,7 +68,8 @@ public class BST_Advance {
     // LARGEST BST
     public static Info largestBST(Node root){
         if(root == null)
-            return new Info(true, 0, Integer.MAX_VALUE, )
+            return new Info(true, 0, Integer.MAX_VALUE, Integer.MIN_VALUE);
+        
         Info leftInfo = largestBST(root.left);
         Info rightInfo = largestBST(root.right);
         int size = leftInfo.size + rightInfo.size + 1;
