@@ -36,7 +36,7 @@ public class MergeBST {
         return root;
     }
 
-    // Main Merge Function: O(N + M) Time & O(N + M) Space
+    // Main Merge Function: O(N + M) TC -> O(n)
     public static Node mergeBSTs(Node root1, Node root2) {
         // Step 1: Get sorted inorder sequences of both BSTs
         ArrayList<Integer> arr1 = new ArrayList<>();
