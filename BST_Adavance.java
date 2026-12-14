@@ -15,6 +15,6 @@ public class BST_Adavance {
         // inOrder seq
         ArrayList<Integer> inorder = new ArrayList<>();
 
-        // sorted inorder = 
+        // sorted inorder -> balance BST
     }
 }
