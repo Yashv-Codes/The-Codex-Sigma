@@ -12,7 +12,7 @@ public class BST_Adavance {
     }
 
     public static Node balanceBST(Node root){
-        // inOrder seq
+        // inorder seq
         ArrayList<Integer> inorder = new ArrayList<>();
 
         // sorted inorder -> balance BST
