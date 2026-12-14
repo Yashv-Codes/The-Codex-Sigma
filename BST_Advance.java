@@ -95,7 +95,8 @@ public class BST_Advance {
         root.left.left.left = new Node(20);
         
         root.right = new Node(60);
-        root.right.right = new Node(11);
+        root.right.left = new Node(45);
+        root.right.right = new Node(70);
         root.right.right.right = new Node(12);
 
         
