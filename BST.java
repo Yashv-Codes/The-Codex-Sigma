@@ -116,9 +116,9 @@ public class BST {
         return isValidBST(root.left, min, root) && isValidBST(root.right, root, max);
     }
 
-    public static void MirrorBST(Node root){
+    public static Node MirrorBST(Node root){
         if(root == null)
-            return;
+            return null;
 
         Node leftmirror = MirrorBST(root.left);
         
