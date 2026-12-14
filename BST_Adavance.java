@@ -20,7 +20,7 @@ public class BST_Adavance {
         getInorder(root.right, inorder);
     }
 
-    public static 
+    public static Node createBST()
 
     public static Node balanceBST(Node root){
         // inorder seq
