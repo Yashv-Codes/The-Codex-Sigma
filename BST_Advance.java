@@ -78,7 +78,9 @@ public class BST_Advance {
             return new Info(false, size, min, max);
         }
 
-        if(leftInfo.isBST && rightInfo.isBST)
+        if(leftInfo.isBST && rightInfo.isBST){
+            maxBST = Math.max(maxBST, )
+        }
     }
 
     public static void main(String[] args){
