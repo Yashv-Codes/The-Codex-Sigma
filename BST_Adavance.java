@@ -10,4 +10,6 @@ public class BST_Adavance {
             this.right = null;
         }
     }
+
+    public static Node createBST()
 }
