@@ -172,8 +172,8 @@ public class BST {
     public static void main(String[] args){
         int arr[] = {3, 5, 6, 8, 10, 11, 14};
         Node root = null;
-        for(int i=0; i<values.length; i++){
-            root = insert(root, values[i]);
+        for(int i=0; i<arr.length; i++){
+            root = insert(root, arr[i]);
         }
        Node root = createBST(arr,0,arr.length-1);
     }
