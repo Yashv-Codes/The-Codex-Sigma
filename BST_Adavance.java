@@ -43,6 +43,8 @@ public class BST_Adavance {
     public static void preorder(Node root){
         if(root == null)
             return;
+
+        preorder(root.left);
         
     }
 
