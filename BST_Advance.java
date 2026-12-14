@@ -23,6 +23,8 @@ public class BST_Advance {
         }
     }
 
+    static int maxBST = 0;
+
     public static void getInorder(Node root, ArrayList<Integer> inorder){
         if(root == null)
             return;
