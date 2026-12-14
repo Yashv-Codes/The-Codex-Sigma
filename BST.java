@@ -109,6 +109,9 @@ public class BST {
 
         else if(min != null && root.data <= min.data)
             return false;
+
+        else if(max != null && root.data >= max.data)
+            return false;
     }
 
     public static void printpath(ArrayList<Integer> path){
