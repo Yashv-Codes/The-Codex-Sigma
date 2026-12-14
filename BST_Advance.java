@@ -1,5 +1,5 @@
 import java.util.*;
-public class BST_Adavance {
+public class BST_Advance {
     static class Node{
         int data;
         Node left, right;
