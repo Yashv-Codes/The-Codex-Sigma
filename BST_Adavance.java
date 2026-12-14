@@ -58,5 +58,8 @@ public class BST_Adavance {
         root.right = new Node(10);
         root.right.right = new Node(11);
         root.right.right.right = new Node(12);
+
+        root = balanceBST(root);
+        preorder
     }
 }
