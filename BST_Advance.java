@@ -78,7 +78,7 @@ public class BST_Advance {
             return new Info(false, size, min, max);
         }
 
-        if(left)
+        if(leftInfo.isBST && rightInfo.isBST)
     }
 
     public static void main(String[] args){
