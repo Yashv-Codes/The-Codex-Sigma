@@ -113,7 +113,7 @@ public class BST {
         else if(max != null && root.data >= max.data)
             return false;
 
-        return isValidBST(root.left, min, root) && isValidBST
+        return isValidBST(root.left, min, root) && isValidBST(root.right, root, max);
     }
 
     public static void printpath(ArrayList<Integer> path){
