@@ -14,6 +14,9 @@ public class BST_Adavance {
     public static void getInorder(Node root, ArrayList<Integer> inorder){
         if(root == null)
             return;
+
+        getInorder(root.left, inorder);
+        inorder.add(oot.data)
     }
 
     public static Node balanceBST(Node root){
