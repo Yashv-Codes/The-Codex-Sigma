@@ -72,6 +72,9 @@ public class BST_Advance {
         int size = leftInfo.size + rightInfo.size + 1;
         int min = Math.min(root.data, Math.min(leftInfo.min, rightInfo.min));
         int max = Math.max(root.data, Math.max(leftInfo.max, rightInfo.max));
+
+        // isValid BST
+        if(root.data )
     }
 
     public static void main(String[] args){
