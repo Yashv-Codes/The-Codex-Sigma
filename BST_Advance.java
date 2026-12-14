@@ -11,6 +11,10 @@ public class BST_Advance {
         }
     }
 
+    static class Info{
+        
+    }
+
     public static void getInorder(Node root, ArrayList<Integer> inorder){
         if(root == null)
             return;
