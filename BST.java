@@ -138,6 +138,6 @@ public class BST {
         for(int i=0; i<values.length; i++){
             root = insert(root, values[i]);
         }
-        System.out.println(isValid)
+        System.out.println(isValidBST(root, null, null));
     }
 }
