@@ -101,6 +101,6 @@ public class BST_Advance {
         root.right.right.right = new Node(80);
 
         Info info = largestBST(root);
-        System.out.println("Largest BST = "+info);
+        System.out.println("Largest BST = "+maxBST);
     }
 }
