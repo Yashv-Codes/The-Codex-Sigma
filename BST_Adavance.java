@@ -44,6 +44,6 @@ public class BST_Adavance {
         Node root = new Node(8);
         root.left = new Node(6);
         root.left.left = new Node(5);
-        root.left.left.left 
+        root.left.left.left = new Node(3); 
     }
 }
