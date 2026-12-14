@@ -79,7 +79,8 @@ public class BST_Advance {
         }
 
         if(leftInfo.isBST && rightInfo.isBST){
-            maxBST = Math.max(maxBST, )
+            maxBST = Math.max(maxBST, size);
+            return new Info(true, )
         }
     }
 
