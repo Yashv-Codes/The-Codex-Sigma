@@ -82,6 +82,7 @@ public class BST_Advance {
             maxBST = Math.max(maxBST, size);
             return new Info(true, size, min, max);
         }
+        return new Info(false, size, min, max);
     }
 
     public static void main(String[] args){
