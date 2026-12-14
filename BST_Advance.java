@@ -77,6 +77,8 @@ public class BST_Advance {
         if(root.data <= leftInfo.max || root.data >= rightInfo.min){
             return new Info(false, size, min, max);
         }
+
+        if(left)
     }
 
     public static void main(String[] args){
