@@ -55,9 +55,7 @@ public class BST_Advance {
         root = createBST(inorder, 0, inorder.size()-1);
         return root;
     }
-
-    // 
-
+    
     public static void preorder(Node root){
         if(root == null)
             return;
