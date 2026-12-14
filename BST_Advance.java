@@ -34,6 +34,7 @@ public class BST_Advance {
     public static Node balanceBST(Node root){
         // inorder seq
         ArrayList<Integer> inorder = new ArrayList<>();
+        getInorder(root, inorder);
 
         // sorted inorder -> balance BST
         root = createBST(inorder, 0, inorder.size()-1);
