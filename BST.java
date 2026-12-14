@@ -137,6 +137,8 @@ public class BST {
 
         int mid = si + (ei - si) / 2;
         Node root = new Node(arr[mid]);
+        
+        root.left = CreateBST
     }
 
     public static void printpath(ArrayList<Integer> path){
