@@ -28,7 +28,7 @@ public class MergeBST {
             return null;
         }
 
-        int mid = st + (end - st + 1) / 2;
+        int mid = st + (end - st) / 2;
         Node root = new Node(arr.get(mid));
         root.left = createBST(arr, st, mid - 1);
         root.right = createBST(arr, mid + 1, end);
