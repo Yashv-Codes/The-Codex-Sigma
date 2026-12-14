@@ -136,6 +136,7 @@ public class BST {
             return null;
 
         int mid = si + (ei - si) / 2;
+        Node root = new Node
     }
 
     public static void printpath(ArrayList<Integer> path){
