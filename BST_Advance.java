@@ -16,7 +16,10 @@ public class BST_Advance {
         int size, min, max;
 
         public Info(boolean isBST, int size, int min, int max){
-            this.isBST = 
+            this.isBST = isBST;
+            this.size = size;
+            this.min = min;
+            this.max = max;
         }
     }
 
