@@ -75,7 +75,7 @@ public class BST_Advance {
 
         // isValid BST
         if(root.data <= leftInfo.max || root.data >= rightInfo.min){
-            return new Info(false, size,min,max);
+            return new Info(false, size, min, max);
         }
     }
 
