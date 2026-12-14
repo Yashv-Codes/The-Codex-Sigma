@@ -119,6 +119,8 @@ public class BST {
     public static void MirrorBST(Node root){
         if(root == null)
             return;
+
+        Node leftmirror = 
     }
 
     public static void printpath(ArrayList<Integer> path){
