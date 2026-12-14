@@ -170,7 +170,7 @@ public class BST {
     }
 
     public static void main(String[] args){
-        int values[] = {3, 5, 6, 8, 10, 11, 14};
+        int arr[] = {3, 5, 6, 8, 10, 11, 14};
         Node root = null;
         for(int i=0; i<values.length; i++){
             root = insert(root, values[i]);
