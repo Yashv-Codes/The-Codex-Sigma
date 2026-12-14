@@ -37,5 +37,6 @@ public class BST_Adavance {
 
         // sorted inorder -> balance BST
         root = createBST(inorder, 0, inorder.size()-1);
+        return root;
     }
 }
