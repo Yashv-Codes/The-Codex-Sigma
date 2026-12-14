@@ -60,6 +60,6 @@ public class BST_Adavance {
         root.right.right.right = new Node(12);
 
         root = balanceBST(root);
-        preorder
+        preorder(root);
     }
 }
