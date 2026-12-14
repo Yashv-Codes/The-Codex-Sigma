@@ -106,6 +106,8 @@ public class BST {
     public static boolean isValidBST(Node root, Node min, Node max){
         if(root == null)
             return true;
+
+        else if(min != null && root.data)
     }
 
     public static void printpath(ArrayList<Integer> path){
