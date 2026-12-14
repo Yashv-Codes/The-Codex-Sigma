@@ -12,7 +12,8 @@ public class BST_Advance {
     }
 
     static class Info{
-        
+        boolean isBST;
+        int size, min, max;
     }
 
     public static void getInorder(Node root, ArrayList<Integer> inorder){
