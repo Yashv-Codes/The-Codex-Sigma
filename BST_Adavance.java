@@ -11,5 +11,5 @@ public class BST_Adavance {
         }
     }
 
-    public static Node createBST()
+    public static Node balanceBST()
 }
