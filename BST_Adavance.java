@@ -36,6 +36,6 @@ public class BST_Adavance {
         ArrayList<Integer> inorder = new ArrayList<>();
 
         // sorted inorder -> balance BST
-        Node root = createBST(inorder)
+        root = createBST(inorder, 0, inorder.size()-1);
     }
 }
