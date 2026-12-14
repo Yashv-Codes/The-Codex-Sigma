@@ -70,7 +70,7 @@ public class BST_Advance {
         Info leftInfo = largestBST(root.left);
         Info rightInfo = largestBST(root.right);
         int size = leftInfo.size + rightInfo.size + 1;
-        int min = 
+        int min = Math.min(root.data)
     }
 
     public static void main(String[] args){
