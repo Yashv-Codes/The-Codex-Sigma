@@ -176,5 +176,6 @@ public class BST {
             root = insert(root, arr[i]);
         }
        Node parent = createBST(arr,0,arr.length-1);
+       preOrder(parent);
     }
 }
