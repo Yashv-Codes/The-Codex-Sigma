@@ -24,6 +24,7 @@ public class BST_Advance {
     }
 
     static int maxBST = 0;
+
     // TO BALANCE BST
     public static void getInorder(Node root, ArrayList<Integer> inorder){
         if(root == null)
@@ -54,6 +55,8 @@ public class BST_Advance {
         root = createBST(inorder, 0, inorder.size()-1);
         return root;
     }
+
+    // 
 
     public static void preorder(Node root){
         if(root == null)
