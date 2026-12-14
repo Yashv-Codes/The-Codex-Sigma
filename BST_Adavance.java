@@ -40,6 +40,12 @@ public class BST_Adavance {
         return root;
     }
 
+    public static void preorder(Node root){
+        if(root == null)
+            return;
+        
+    }
+
     public static void main(String[] args){
         Node root = new Node(8);
         root.left = new Node(6);
