@@ -135,7 +135,7 @@ public class BST {
         if(si > ei)
             return null;
 
-        int mid = 
+        int mid = si + (ei - si) / 2;
     }
 
     public static void printpath(ArrayList<Integer> path){
