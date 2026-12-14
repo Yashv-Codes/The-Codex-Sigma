@@ -6,8 +6,8 @@ public class BST_Adavance {
 
         public Node(int data){
             this.data = data;
-            this.next = null;
-            
+            this.left = null;
+            this.right = null;
         }
     }
 }
