@@ -123,7 +123,10 @@ public class BST {
         Node leftmirror = MirrorBST(root.left);
         Node rightmirror = MirrorBST(root.right);
 
-        root.left = 
+        root.left = rightmirror;
+        root.right = leftmirror;
+
+        return root;
     }
 
     public static void printpath(ArrayList<Integer> path){
@@ -157,6 +160,7 @@ public class BST {
         for(int i=0; i<values.length; i++){
             root = insert(root, values[i]);
         }
+        
         preOrder(root);
     }
 }
