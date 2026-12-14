@@ -69,7 +69,8 @@ public class BST_Advance {
     public static Info largestBST(Node root){
         Info leftInfo = largestBST(root.left);
         Info rightInfo = largestBST(root.right);
-        int size. =
+        int size = leftInfo.size + rightInfo.size + 1;
+        int min = 
     }
 
     public static void main(String[] args){
