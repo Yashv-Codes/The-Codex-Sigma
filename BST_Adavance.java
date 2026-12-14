@@ -25,7 +25,8 @@ public class BST_Adavance {
             return null;
 
         int mid = si + (ei - si)/2;
-        Node root = new Node
+        Node root = new Node(inorder.get(mid));
+        root.left = 
     }
 
     public static Node balanceBST(Node root){
