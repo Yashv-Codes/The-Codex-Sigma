@@ -39,4 +39,6 @@ public class BST_Adavance {
         root = createBST(inorder, 0, inorder.size()-1);
         return root;
     }
+
+    public static void main(String[] args)
 }
