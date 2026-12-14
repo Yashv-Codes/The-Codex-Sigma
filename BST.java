@@ -131,7 +131,7 @@ public class BST {
         return root;
     }
 
-    public static Node createBST(int root, int si, int ei){
+    public static Node createBST(int arr[], int si, int ei){
         if(si > ei)
             return null;
 
