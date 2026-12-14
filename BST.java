@@ -120,7 +120,8 @@ public class BST {
         if(root == null)
             return;
 
-        Node leftmirror = 
+        Node leftmirror = MirrorBST(root.left);
+        
     }
 
     public static void printpath(ArrayList<Integer> path){
