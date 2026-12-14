@@ -116,7 +116,10 @@ public class BST {
         return isValidBST(root.left, min, root) && isValidBST(root.right, root, max);
     }
 
-    public stai
+    public static void MirrorBST(Node root){
+        if(root == null)
+            return;
+    }
 
     public static void printpath(ArrayList<Integer> path){
         for(int i=0; i<path.size(); i++){
