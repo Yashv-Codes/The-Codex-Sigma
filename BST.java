@@ -175,6 +175,6 @@ public class BST {
         for(int i=0; i<values.length; i++){
             root = insert(root, values[i]);
         }
-       Node root = createBST()
+       Node root = createBST(arr,0,arr.length-1);
     }
 }
