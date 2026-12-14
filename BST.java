@@ -131,7 +131,12 @@ public class BST {
         return root;
     }
 
-    public static Node createBST(Node root, int si, int ei)
+    public static Node createBST(Node root, int si, int ei){
+        if(si > ei)
+            return null;
+
+        int mid = 
+    }
 
     public static void printpath(ArrayList<Integer> path){
         for(int i=0; i<path.size(); i++){
