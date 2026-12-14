@@ -131,7 +131,7 @@ public class BST {
         return root;
     }
 
-    public static
+    public static Node createBST(Node root)
 
     public static void printpath(ArrayList<Integer> path){
         for(int i=0; i<path.size(); i++){
