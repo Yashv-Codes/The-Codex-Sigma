@@ -131,6 +131,8 @@ public class BST {
         return root;
     }
 
+    public static
+
     public static void printpath(ArrayList<Integer> path){
         for(int i=0; i<path.size(); i++){
             System.out.print(path.get(i)+" ");
