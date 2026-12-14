@@ -74,7 +74,9 @@ public class BST_Advance {
         int max = Math.max(root.data, Math.max(leftInfo.max, rightInfo.max));
 
         // isValid BST
-        if(root.data <= leftInfo.max || root.data >= rightInfo.min
+        if(root.data <= leftInfo.max || root.data >= rightInfo.min){
+            return new Info(false, size,min,max);
+        }
     }
 
     public static void main(String[] args){
