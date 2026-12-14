@@ -43,9 +43,10 @@ public class BST_Adavance {
     public static void preorder(Node root){
         if(root == null)
             return;
-
-        preorder(root.left);
         
+        System.out.print(root.data+" ");
+        preorder(root.left);
+        preorder(root.right);
     }
 
     public static void main(String[] args){
