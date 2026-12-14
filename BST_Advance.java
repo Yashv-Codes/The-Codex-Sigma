@@ -67,7 +67,7 @@ public class BST_Advance {
 
     // LARGEST BST
     public static Info largestBST(Node root){
-        Info leftInfo = argest
+        Info leftInfo = largestBST
     }
 
     public static void main(String[] args){
