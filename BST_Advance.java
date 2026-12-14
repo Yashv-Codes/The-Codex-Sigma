@@ -89,8 +89,8 @@ public class BST_Advance {
     }
 
     public static void main(String[] args){
-        Node root = new Node(8);
-        root.left = new Node(6);
+        Node root = new Node(50);
+        root.left = new Node(30);
         root.left.left = new Node(5);
         root.left.left.left = new Node(3);
         
