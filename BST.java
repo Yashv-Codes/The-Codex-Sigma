@@ -105,6 +105,13 @@ public class BST {
         path.remove(path.size() - 1);
     }
 
+    public static void printpath(ArrayList<Integer> path){
+        for(int i=0; i<path.size(); i++){
+            System.out.print(path.get(i)+" ");
+        }
+        System.out.println();
+    }
+
     public static boolean isValidBST(Node root, Node min, Node max){
         if(root == null)
             return true;
