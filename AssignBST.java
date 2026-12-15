@@ -107,7 +107,8 @@ public class AssignBST {
         ArrayList<Integer> arr2 = new ArrayList<>();
         getInorder(root2, arr2);
 
-        int i = 0, j = 0, pair
+        int i = 0, j = 0, pair = 0;
+        while(arr1.get)
         
     }
 
