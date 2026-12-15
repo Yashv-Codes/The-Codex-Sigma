@@ -82,7 +82,7 @@ public class AssignBST {
             return;
 
         helper(root.left, k);
-        
+
         // Current node
         count++;
         if(count == k){
@@ -101,8 +101,8 @@ public class AssignBST {
     }
 
     public static void main(String[] args) {
-        Node root = new Node(8);
-        root.left = new Node(5);
+        Node root = new Node(5);
+        root.left = new Node(3);
         root.left.left = new Node(3);
         root.left.right = new Node(6);
         root.right = new Node(11);
