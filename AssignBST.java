@@ -49,7 +49,7 @@ public class AssignBST {
             closestval = root.data;
         }
 
-        if()
+        if(root.data < k)
     }
 
     public static void main(String[] args){
