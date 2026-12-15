@@ -24,7 +24,9 @@ public class AssignBST {
             return rangeSumBST(root.left, l, r);
     }
 
-    public static int maxSum(){}
+    public static int maxSum(){
+        static int mindiff = Integer
+    }
 
     public static void findClosestNode(Node root, int k){
         if
