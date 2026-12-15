@@ -113,9 +113,9 @@ public class AssignBST {
         root2.left = new Node(6);
         root2.left.left = new Node(3);
         root2.left.right = new Node(8);
-        root2.right = new Node(7);
-        root2.right.left = new Node(6);
-        root2.right.right = new Node(8);
+        root2.right = new Node(15);
+        root2.right.left = new Node(11);
+        root2.right.right = new Node(18);
         
     }
 }
