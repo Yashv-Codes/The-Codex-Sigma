@@ -107,7 +107,7 @@ public class AssignBST {
         ArrayList<Integer> arr2 = new ArrayList<>();
         getInorder(root2, arr2);
 
-        int i = 0, j = arr2.size() -1;
+        int i = 0, j = arr2.size() -1; // we have to check all possible combinations 
         int pair = 0;
         while(i < arr1.size() && j < arr2.size()){
             int sum = arr1.get(i) + arr2.get(j);
