@@ -100,7 +100,9 @@ public class AssignBST {
         return ans;
     }
 
-    public static int twoSumBST(Node root1, Node root2, int x){}
+    public static int twoSumBST(Node root1, Node root2, int x){
+        
+    }
 
     public static void main(String[] args) {
         Node root1 = new Node(5);
