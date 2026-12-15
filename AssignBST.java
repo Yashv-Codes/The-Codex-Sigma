@@ -93,7 +93,8 @@ public class AssignBST {
 
     public static int kthSmallest(Node root, int k){
         count = 0; ans = -1;
-        
+        helper(root, k);
+        return 
     }
 
     public static void main(String[] args) {
