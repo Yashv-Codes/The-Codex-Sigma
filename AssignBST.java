@@ -50,7 +50,10 @@ public class AssignBST {
         }
 
         if(root.data < k)
-            
+            findClosestNode(root.right, k);
+
+        else
+            findClosestNode(root.left, k);
     }
 
     public static void main(String[] args){
