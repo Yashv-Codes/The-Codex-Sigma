@@ -112,7 +112,7 @@ public class AssignBST {
             int sum = arr1.get(i) + arr2.get(j);
             if(sum == x){
                 pair++;
-
+                i++; j--;
             }
         }
         return pair;
