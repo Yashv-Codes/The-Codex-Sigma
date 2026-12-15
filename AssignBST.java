@@ -88,7 +88,7 @@ public class AssignBST {
             ans = root.data;
             return;
         }
-        helper
+        helper(root.right, k);
     }
 
     public static void main(String[] args) {
