@@ -101,10 +101,10 @@ public class AssignBST {
     }
 
     public static void main(String[] args) {
-        Node root = new Node(5);
+        Node root1 = new Node(5);
         root.left = new Node(3);
-        root.left.left = new Node(3);
-        root.left.right = new Node(6);
+        root.left.left = new Node(2);
+        root.left.right = new Node(4);
         root.right = new Node(11);
         root.right.right = new Node(20);
         System.out.println(kthSmallest(root, 3));
