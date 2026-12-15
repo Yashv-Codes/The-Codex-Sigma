@@ -21,9 +21,9 @@ public class AssignBST {
             rangeSumBST(root.right, l, r);
 
         else
-            rangeSumBST(root.left, l, r, sum);
+            rangeSumBST(root.left, l, r);
 
-        return sum;
+        
     }
 
     public static void main(String[] args){
@@ -33,6 +33,6 @@ public class AssignBST {
         root.left.right = new Node(6);
         root.right = new Node(11);
         root.right.right = new Node(20);
-        System.out.println(rangeSumBST(root, 3, 15, 0));
+        System.out.println(rangeSumBST(root, 3, 15));
     }
 }
