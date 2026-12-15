@@ -38,7 +38,9 @@ public class AssignBST {
         if(root == null)
             return;
 
-        if(root.data == k){}
+        if(root.data == k){
+            mindiff = 0;
+        }
     }
 
     public static void main(String[] args){
