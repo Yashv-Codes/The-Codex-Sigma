@@ -102,7 +102,10 @@ public class AssignBST {
 
     public static int twoSumBST(Node root1, Node root2, int x){
         ArrayList<Integer> arr1 = new ArrayList<>();
-        getInorder(arr)
+        getInorder(root1, arr1);
+
+        ArrayList<Integer> arr2 = new ArrayList<>();
+        
     }
 
     public static void main(String[] args) {
