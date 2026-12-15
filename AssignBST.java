@@ -42,7 +42,8 @@ public class AssignBST {
             mindiff = 0;
             closestval = root.data;
         }
-
+        
+        // Update minDiff and closestVal if current node is closer to k
         int currdiff = Math.abs(root.data - k);
         if(mindiff > currdiff){
             mindiff = currdiff;
