@@ -132,6 +132,8 @@ public class AssignBST {
         root2.right = new Node(15);
         root2.right.left = new Node(11);
         root2.right.right = new Node(18);
+
+        System.out.println(twoSumBST(root1, root2, 16));
         
     }
 }
