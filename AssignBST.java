@@ -105,7 +105,7 @@ public class AssignBST {
         getInorder(root1, arr1);
 
         ArrayList<Integer> arr2 = new ArrayList<>();
-        
+        getInorder(root2, arr2);
     }
 
     public static void main(String[] args) {
