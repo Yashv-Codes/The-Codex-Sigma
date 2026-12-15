@@ -50,6 +50,7 @@ public class AssignBST {
         }
 
         if(root.data < k)
+            
     }
 
     public static void main(String[] args){
