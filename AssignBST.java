@@ -40,6 +40,7 @@ public class AssignBST {
 
         if(root.data == k){
             mindiff = 0;
+            closestval = root.data;
         }
     }
 
