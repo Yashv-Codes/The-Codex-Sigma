@@ -77,7 +77,12 @@ public class AssignBST {
     static int count;
     static int ans;
 
-    public static void helper(Node root, int k)
+    public static void helper(Node root, int k){
+        if(root == null || count >= k)
+            return;
+
+        
+    }
 
     public static void main(String[] args) {
         Node root = new Node(8);
