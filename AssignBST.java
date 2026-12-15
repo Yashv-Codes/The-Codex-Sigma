@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 public class AssignBST {
     static class Node{
         int data;
@@ -56,6 +58,19 @@ public class AssignBST {
         else
             findClosestNode(root.left, k);
     }
+
+    public static void getInorder(Node root, ArrayList<Integer> arr) {
+    if (root == null) return;
+    getInorder(root.left, arr);
+    arr.add(root.data);
+    getInorder(root.right, arr);
+}
+
+public static int kthSmallestBrute(Node root, int k) {
+    ArrayList<Integer> arr = new ArrayList<>();
+    getInorder(root, arr);
+    return arr.get(k - 1); // For Kth Largest: arr.get(arr.size() - k)
+}
 
     public static void main(String[] args){
         Node root = new Node(8);
