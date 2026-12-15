@@ -12,7 +12,8 @@ public class AssignBST {
     public static int rangeSumBST(Node root, int l, int r, int sum){
         if(root == null)
             return 0;
-
+        
+        // root is INSIDE [low, high] -> include root.data + both subtrees
         if(root.data >= l && root.data <= r){
             rangeSumBST(root.left, l, r, sum);
             sum += root.data;
