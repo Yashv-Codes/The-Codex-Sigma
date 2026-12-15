@@ -19,5 +19,8 @@ public class AssignBST {
             rangeSumBST(root.right, l, r, sum);
         }
         else if(root.data < l)
+            rangeSumBST(root.right, l, r, sum);
+
+        else
     }
 }
