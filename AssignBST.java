@@ -115,6 +115,9 @@ public class AssignBST {
                 i++; j--;
             }
             else if(sum < x)
+                i++;
+            else
+                j--;
         }
         return pair;
     }
