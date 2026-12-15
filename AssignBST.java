@@ -82,7 +82,8 @@ public class AssignBST {
             return;
 
         helper(root.left, k);
-
+        
+        // Current node
         count++;
         if(count == k){
             ans = root.data;
