@@ -27,7 +27,9 @@ public class AssignBST {
     public static int maxSum(){
         
     }
-    
+
+    static int mindiff;
+    static int closestval;
 
     public static void findClosestNode(Node root, int k){
         if
