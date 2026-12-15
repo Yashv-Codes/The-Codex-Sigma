@@ -81,7 +81,7 @@ public class AssignBST {
         if(root == null || count >= k)
             return;
 
-        
+        helper(root.left, kthSmallestBrute(root, k)
     }
 
     public static void main(String[] args) {
