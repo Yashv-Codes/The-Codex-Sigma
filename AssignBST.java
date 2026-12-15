@@ -22,5 +22,8 @@ public class AssignBST {
             rangeSumBST(root.right, l, r, sum);
 
         else
+            rangeSumBST(root.left, l, r, sum);
+
+        return sum;
     }
 }
