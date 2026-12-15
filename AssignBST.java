@@ -35,7 +35,10 @@ public class AssignBST {
     static int closestval;
 
     public static void findClosestNode(Node root, int k){
-        if
+        if(root == null)
+            return;
+
+        if(root.data == k){}
     }
 
     public static void main(String[] args){
