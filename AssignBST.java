@@ -24,8 +24,8 @@ public class AssignBST {
             return rangeSumBST(root.left, l, r);
     }
 
-    public static int maxSum(){
-        
+    public static int maxSum(Node root, int k){
+        mindiff = Integer
     }
 
     static int mindiff;
