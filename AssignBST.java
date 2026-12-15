@@ -111,9 +111,9 @@ public class AssignBST {
         while(i < arr1.size() && j < arr2.size()){
             if(arr1.get(i) + arr2.get(j) == x)
                 pair++;
-            
+            i++; j++;
         }
-        
+        return pair;
     }
 
     public static void main(String[] args) {
