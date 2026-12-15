@@ -82,6 +82,13 @@ public class AssignBST {
             return;
 
         helper(root.left, k);
+
+        count++;
+        if(count == k){
+            ans = root.data;
+            return;
+        }
+        helper
     }
 
     public static void main(String[] args) {
