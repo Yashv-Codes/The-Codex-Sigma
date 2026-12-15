@@ -25,7 +25,7 @@ public class AssignBST {
     }
 
     public static int maxSum(Node root, int k){
-        mindiff = Integer
+        mindiff = Integer.
     }
 
     static int mindiff;
