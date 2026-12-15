@@ -44,6 +44,11 @@ public class AssignBST {
         }
 
         int currdiff = Math.abs(root.data - k);
+        if(mindiff > currdiff){
+            mindiff = currdiff;
+            closestval = root.data;
+        }
+
         
     }
 
