@@ -43,7 +43,8 @@ public class AssignBST {
             closestval = root.data;
         }
 
-        int currdiff = 
+        int currdiff = Math.abs(root.data - k);
+        
     }
 
     public static void main(String[] args){
