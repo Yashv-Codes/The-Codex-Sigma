@@ -36,7 +36,7 @@ public class AssignBST {
 
     public static void findClosestNode(Node root, int k){
         if(root == null)
-            return;
+            return; // 
 
         if(root.data == k){
             mindiff = 0;
