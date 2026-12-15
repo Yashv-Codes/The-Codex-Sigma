@@ -28,6 +28,7 @@ public class AssignBST {
     }
 
     public static void main(String[] args){
+        Node root = new Node(8);
         
     }
 }
