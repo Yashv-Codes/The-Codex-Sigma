@@ -88,6 +88,8 @@ public class AssignBST {
             ans = root.data;
             return;
         }
+
+        // needed if k hasn't been reached yet
         helper(root.right, k);
     }
 
