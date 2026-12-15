@@ -24,7 +24,7 @@ public class AssignBST {
             return rangeSumBST(root.left, l, r);
     }
 
-    public static void findClosestNode()
+    public static void findClosestNode(Node root, int k)
 
     public static void main(String[] args){
         Node root = new Node(8);
