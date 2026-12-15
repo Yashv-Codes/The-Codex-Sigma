@@ -22,8 +22,6 @@ public class AssignBST {
 
         else
             return rangeSumBST(root.left, l, r);
-
-        
     }
 
     public static void main(String[] args){
