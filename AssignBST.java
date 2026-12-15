@@ -108,7 +108,9 @@ public class AssignBST {
         getInorder(root2, arr2);
 
         int i = 0, j = 0, pair = 0;
-        while(i < arr1.size() && j < arr.size())
+        while(i < arr1.size() && j < arr2.size()){
+            if
+        }
         
     }
 
