@@ -9,7 +9,7 @@ public class AssignBST {
             this.right = null;
         }
     }
-    public static int rangeSumBST(Node root, int l, int r){
+    public static int rangeSumBST(Node root, int l, int r, int sum){
         if(root == null)
             return 0;
     }
