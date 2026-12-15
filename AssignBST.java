@@ -15,9 +15,7 @@ public class AssignBST {
         
         // root is INSIDE [low, high] -> include root.data + both subtrees
         if(root.data >= l && root.data <= r){
-            rangeSumBST(root.left, l, r, sum);
-            sum += root.data;
-            rangeSumBST(root.right, l, r, sum);
+            return root.data + 
         }
         else if(root.data < l)
             rangeSumBST(root.right, l, r, sum);
