@@ -12,5 +12,9 @@ public class AssignBST {
     public static int rangeSumBST(Node root, int l, int r, int sum){
         if(root == null)
             return 0;
+
+        if(root.data >= l && root.data <= r){
+            
+        }
     }
 }
