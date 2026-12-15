@@ -45,7 +45,7 @@ public class MergeBST {
         ArrayList<Integer> arr2 = new ArrayList<>();
         getInorder(root2, arr2);
 
-        // Step 2: Merge the two sorted ArrayLists into one sorted ArrayList
+        // Step 2: Merge the two sorted ArrayLists
         ArrayList<Integer> finalArr = new ArrayList<>();
         int i = 0, j = 0;
 
