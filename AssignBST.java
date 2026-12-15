@@ -63,6 +63,6 @@ public class AssignBST {
         root.left.right = new Node(6);
         root.right = new Node(11);
         root.right.right = new Node(20);
-        System.out.println(maxSum(root, 20));
+        System.out.println(maxSum(root, 19));
     }
 }
