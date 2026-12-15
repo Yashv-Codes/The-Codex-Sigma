@@ -42,6 +42,8 @@ public class AssignBST {
             mindiff = 0;
             closestval = root.data;
         }
+
+        
     }
 
     public static void main(String[] args){
