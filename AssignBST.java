@@ -1,32 +1,33 @@
 import java.util.ArrayList;
 
 public class AssignBST {
-    static class Node{
+    static class Node {
         int data;
         Node left, right;
 
-        public Node(int data){
+        public Node(int data) {
             this.data = data;
             this.left = null;
             this.right = null;
         }
     }
-    public static int rangeSumBST(Node root, int l, int r){
-        if(root == null)
+
+    public static int rangeSumBST(Node root, int l, int r) {
+        if (root == null)
             return 0;
-        
+
         // root is INSIDE [low, high] -> include root.data + both subtrees
-        if(root.data >= l && root.data <= r)
+        if (root.data >= l && root.data <= r)
             return root.data + rangeSumBST(root.left, l, r) + rangeSumBST(root.right, l, r);
-        
-        else if(root.data < l)
+
+        else if (root.data < l)
             return rangeSumBST(root.right, l, r);
 
         else
             return rangeSumBST(root.left, l, r);
     }
 
-    public static int maxSum(Node root, int k){
+    public static int maxSum(Node root, int k) {
         mindiff = Integer.MAX_VALUE;
         closestval = -1;
         findClosestNode(root, k);
@@ -36,23 +37,23 @@ public class AssignBST {
     static int mindiff;
     static int closestval;
 
-    public static void findClosestNode(Node root, int k){
-        if(root == null)
+    public static void findClosestNode(Node root, int k) {
+        if (root == null)
             return; // best answer already saved in closestval
 
-        if(root.data == k){
+        if (root.data == k) {
             mindiff = 0;
             closestval = root.data;
         }
-        
+
         // Update minDiff and closestVal if current node is closer to k
         int currdiff = Math.abs(root.data - k);
-        if(mindiff > currdiff){
+        if (mindiff > currdiff) {
             mindiff = currdiff;
             closestval = root.data;
         }
 
-        if(root.data < k)
+        if (root.data < k)
             findClosestNode(root.right, k);
 
         else
@@ -60,19 +61,20 @@ public class AssignBST {
     }
 
     public static void getInorder(Node root, ArrayList<Integer> arr) {
-    if (root == null) return;
-    getInorder(root.left, arr);
-    arr.add(root.data);
-    getInorder(root.right, arr);
-}
+        if (root == null)
+            return;
+        getInorder(root.left, arr);
+        arr.add(root.data);
+        getInorder(root.right, arr);
+    }
 
-public static int kthSmallestBrute(Node root, int k) {
-    ArrayList<Integer> arr = new ArrayList<>();
-    getInorder(root, arr);
-    return arr.get(k - 1); // For Kth Largest: arr.get(arr.size() - k)
-}
+    public static int kthSmallestBrute(Node root, int k) {
+        ArrayList<Integer> arr = new ArrayList<>();
+        getInorder(root, arr);
+        return arr.get(k - 1); // For Kth Largest: arr.get(arr.size() - k)
+    }
 
-    public static void main(String[] args){
+    public static void main(String[] args) {
         Node root = new Node(8);
         root.left = new Node(5);
         root.left.left = new Node(3);
