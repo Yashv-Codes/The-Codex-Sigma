@@ -15,7 +15,7 @@ public class AssignBST {
 
         if(root.data >= l && root.data <= r){
             rangeSumBST(root.left, l, r, sum);
-            sum += 
+            sum += root.data;
         }
     }
 }
