@@ -108,7 +108,7 @@ public class AssignBST {
         getInorder(root2, arr2);
 
         int i = 0, j = 0, pair = 0;
-        while(arr1.get)
+        while(arr1.get(i))
         
     }
 
