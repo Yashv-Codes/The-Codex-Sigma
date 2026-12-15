@@ -91,6 +91,10 @@ public class AssignBST {
         helper(root.right, k);
     }
 
+    public static int kthSmallest(Node root, int k){
+        count = 0, ans = -1;
+    }
+
     public static void main(String[] args) {
         Node root = new Node(8);
         root.left = new Node(5);
