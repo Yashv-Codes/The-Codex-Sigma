@@ -140,7 +140,7 @@ public class AssignBST {
         if(root == null)
             return new Info(true, Integer.MAX_VALUE, Integer.MIN_VALUE);
 
-        Info left = 
+        Info left = maxSumBST(root.left)
     }
 
     public static void main(String[] args) {
