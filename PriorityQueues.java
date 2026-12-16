@@ -6,6 +6,8 @@ public class PriorityQueues {
         pq.add(2);
         pq.add(7);
         pq.add(1);
-        
+        while(!pq.isEmpty()){
+            System.out.printl
+        }
     }
 }
