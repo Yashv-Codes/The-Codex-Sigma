@@ -142,6 +142,7 @@ public class AssignBST {
 
         Info left = maxSumBST(root.left);
         Info right = maxSumBST(root.right);
+        min = Math.min
 
         if(root.data <= left.max || root.data >= right.min){
             return new Info(false, min, max);
