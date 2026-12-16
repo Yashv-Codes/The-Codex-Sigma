@@ -15,7 +15,9 @@ public class PriorityQueues {
         }
     }
 
-    static 
+    static class Heap{
+        ArrayList
+    }
 
     public static void main(String[] args){
         PriorityQueue<Student> pq = new PriorityQueue<>();
