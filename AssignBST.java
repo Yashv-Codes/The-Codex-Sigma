@@ -149,7 +149,9 @@ public class AssignBST {
             return new Info(false, min, max);
         }
         
-        if(left.isBST && right.isBST)
+        if(left.isBST && right.isBST){
+            
+        }
     }
 
     public static void main(String[] args) {
