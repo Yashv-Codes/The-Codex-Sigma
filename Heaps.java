@@ -96,7 +96,8 @@ public class Heaps {
         heap h = new heap();
         h.add(3);
         h.add(4);
-
+        h.add(1);
+        h.add(5);
     }
 }
         
