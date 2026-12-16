@@ -21,7 +21,7 @@ public class PriorityQueues {
             arr.add(data); // add at last idx
         }
 
-        int x = 
+        int x = arr.size() - 1; // child's 
     }
 
     public static void main(String[] args){
