@@ -159,7 +159,8 @@ public class AssignBST {
 
     public static int maxSumBST(Node root){
         maxsum = 0;
-        
+        maxSum(root);
+        return maxsum;
     }
 
     public static void main(String[] args) {
