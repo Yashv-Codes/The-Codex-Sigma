@@ -11,12 +11,12 @@ public class PriorityQueues {
 
         @Override
         public int compareTo(Student s2){
-            return 
+            return this.rank - s2.rank;
         }
     }
 
     public static void main(String[] args){
-        PriorityQueue<Integer> pq = new PriorityQueue<>();
+        PriorityQueue<Student> pq = new PriorityQueue<>();
         
         while(!pq.isEmpty()){
             System.out.println(pq.remove());
