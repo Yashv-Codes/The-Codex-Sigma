@@ -140,8 +140,8 @@ public class AssignBST {
         if(root == null)
             return new Info(true, Integer.MAX_VALUE, Integer.MIN_VALUE);
 
-        Info left = MaxSumBST(root.left);
-        Info right = maxSumBST(root.right);
+        Info left = maxSum(root.left);
+        Info right = maxSum(root.right);
         int min = Math.min(root.data, Math.min(left.min, right.min));
         int max = Math.max(root.data, Math.max(left.max, right.max));
 
