@@ -150,7 +150,7 @@ public class AssignBST {
         }
         
         if(left.isBST && right.isBST){
-            
+            maxSum = Math.max()
         }
     }
 
