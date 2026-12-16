@@ -10,6 +10,7 @@ public class PriorityQueues {
         }
 
         @Override
+        public int compareTo
     }
 
     public static void main(String[] args){
