@@ -34,7 +34,7 @@ public class Heaps {
                 par = (x-1) / 2;
             }
         }
-
+        // min element
         public int peek(){
             return arr.get(0);
         }
