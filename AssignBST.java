@@ -155,7 +155,7 @@ public class AssignBST {
             maxsum = Math.max(maxsum, sum);
             return new Info(true, min, max, sum);
         }
-        return new Info(false, min, max);
+        return new Info(false, min, max, sum);
     }
 
     public static int maxSumBST(Node root){
