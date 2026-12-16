@@ -24,7 +24,7 @@ public class PriorityQueues {
         pq.add(new Student("D", 12));
 
         while(!pq.isEmpty()){
-            System.out.println(pq.peek().name +" ->");
+            System.out.println(pq.peek().name +" -> "+ pq.peek().rank);
         }
     }
 }
