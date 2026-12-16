@@ -93,7 +93,8 @@ public class Heaps {
     }
 
     public static void main(String[] args){
-        Heap h = 
+        heap h = new heap();
+        h.add()
 
     }
 }
