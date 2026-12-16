@@ -23,7 +23,7 @@ public class PriorityQueues {
             int x = arr.size() - 1; // child's idx
             int par = (x - 1) / 2;
 
-            while(arr.get(x) < arr.get(par)){
+            while(arr.get(x) < arr.get(par)){ // O(logn)
                 // swap
                 int temp = arr.get(x);
                 arr.set(x, arr.get(par));
