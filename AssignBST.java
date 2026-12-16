@@ -136,11 +136,11 @@ public class AssignBST {
         }
     }
 
-    public static Info calcMaxSum(Node root){
+    public static Info maxSum(Node root){
         if(root == null)
             return new Info(true, Integer.MAX_VALUE, Integer.MIN_VALUE);
 
-        Info left = maxSumBST(root.left);
+        Info left = MaxSumBST(root.left);
         Info right = maxSumBST(root.right);
         int min = Math.min(root.data, Math.min(left.min, right.min));
         int max = Math.max(root.data, Math.max(left.max, right.max));
