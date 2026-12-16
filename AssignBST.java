@@ -124,7 +124,6 @@ public class AssignBST {
     }
 
     // Max sum BST
-    static int maxsum = 0;
     static class Info{
         boolean isBST;
         int min, max;
