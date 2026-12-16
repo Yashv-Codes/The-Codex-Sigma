@@ -1,6 +1,9 @@
 import java.util.*;
 public class PriorityQueues {
-    static class Student implements Comparable<Student>{}
+    static class Student implements Comparable<Student>{
+        String name;
+        int rank;
+    }
 
     public static void main(String[] args){
         PriorityQueue<Integer> pq = new PriorityQueue<>();
