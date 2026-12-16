@@ -3,6 +3,8 @@ public class PriorityQueues {
     static class Student implements Comparable<Student>{
         String name;
         int rank;
+
+        public Student
     }
 
     public static void main(String[] args){
