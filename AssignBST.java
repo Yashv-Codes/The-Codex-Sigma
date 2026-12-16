@@ -143,7 +143,7 @@ public class AssignBST {
         Info left = maxSumBST(root.left);
         Info right = maxSumBST(root.right);
 
-        if(root.data >= left.max || root.data)
+        if(root.data >= left.max || root.data <= right.min)
     }
 
     public static void main(String[] args) {
