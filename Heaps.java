@@ -40,11 +40,11 @@ public class Heaps {
         }
 
         public int remove() {
-        if (arr.isEmpty()) {
+        if (arr.isEmpty())
             throw new IllegalStateException("Heap is empty");
-        }
+        
 
-        int data = arr.get(0); // Save root value to return later
+        int data = arr.get(0); 
 
         // Step 1: Swap first (root) and last element
         int temp = arr.get(0);
