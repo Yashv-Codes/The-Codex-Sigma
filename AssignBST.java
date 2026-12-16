@@ -136,7 +136,10 @@ public class AssignBST {
         }
     }
 
-    public static int maxSumBST(Node root)
+    public static int maxSumBST(Node root){
+        if(root == null)
+            return new Info(true, Integer.MAX_Value)
+    }
 
     public static void main(String[] args) {
         Node root1 = new Node(5);
