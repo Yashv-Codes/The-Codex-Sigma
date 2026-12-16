@@ -48,7 +48,7 @@ public class Heaps {
 
             int data = arr.get(0);
 
-            // Step 1: Swap first (root) and last element
+            // Step 1: Swap first and last
             int temp = arr.get(0);
             arr.set(0, arr.get(arr.size() - 1));
             arr.set(arr.size() - 1, temp);
