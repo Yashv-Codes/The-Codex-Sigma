@@ -30,6 +30,10 @@ public class PriorityQueues {
                 arr.set(par, temp);
             }
         }
+
+        public int peek(){
+            return
+        }
     }
 
     public static void main(String[] args){
