@@ -15,6 +15,8 @@ public class PriorityQueues {
         }
     }
 
+    static 
+
     public static void main(String[] args){
         PriorityQueue<Student> pq = new PriorityQueue<>();
         
