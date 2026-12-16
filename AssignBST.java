@@ -147,7 +147,7 @@ public class AssignBST {
         int max = Math.max(root.data, Math.max(left.max, right.max));
 
         if(root.data <= left.max || root.data >= right.min){
-            return new Info(false, min, max, sum);
+            return new Info(false, min, max, 0);
         }
         
         if(left.isBST && right.isBST){
@@ -155,7 +155,7 @@ public class AssignBST {
             maxsum = Math.max(maxsum, sum);
             return new Info(true, min, max, sum);
         }
-        return new Info(false, min, max, sum);
+        return new Info(false, min, max, 0);
     }
 
     public static int maxSumBST(Node root){
