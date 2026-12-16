@@ -133,6 +133,7 @@ public class AssignBST {
             this.isBST = isBST;
             this.min = min;
             this.max = max;
+            this.sum = sum;
         }
     }
 
@@ -146,13 +147,13 @@ public class AssignBST {
         int max = Math.max(root.data, Math.max(left.max, right.max));
 
         if(root.data <= left.max || root.data >= right.min){
-            return new Info(false, min, max);
+            return new Info(false, min, max, sum);
         }
         
         if(left.isBST && right.isBST){
             int sum = root.data + left.sum + right.sum;
             maxsum = Math.max(maxsum, sum);
-            return new Info(true, min, max);
+            return new Info(true, min, max, sum);
         }
         return new Info(false, min, max);
     }
