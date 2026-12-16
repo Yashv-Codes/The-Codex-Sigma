@@ -4,7 +4,7 @@ public class PriorityQueues {
         String name;
         int rank;
 
-        public Student
+        public Student(String name, int rank)
     }
 
     public static void main(String[] args){
