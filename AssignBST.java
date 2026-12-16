@@ -156,6 +156,10 @@ public class AssignBST {
         return new Info(false, min, max);
     }
 
+    public static int maxSumBST(Node root){
+        max
+    }
+
     public static void main(String[] args) {
         Node root = new Node(1);
         root.left = new Node(4);
