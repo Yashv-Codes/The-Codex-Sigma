@@ -91,7 +91,7 @@ public class Heaps {
     public boolean isEmpty() {
         return arr.isEmpty();
     }
-    }
+}
 
     public static void main(String[] args){
         PriorityQueue<Student> pq = new PriorityQueue<>();
