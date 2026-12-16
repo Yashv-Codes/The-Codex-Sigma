@@ -154,6 +154,7 @@ public class AssignBST {
             maxSum = Math.max(maxSum, sum);
             return new Info(true, min, max);
         }
+        return new Info(false, min, max);
     }
 
     public static void main(String[] args) {
