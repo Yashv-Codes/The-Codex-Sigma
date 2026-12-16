@@ -18,6 +18,7 @@ public class PriorityQueues {
     public static void main(String[] args){
         PriorityQueue<Student> pq = new PriorityQueue<>();
         
+        pq.add
         while(!pq.isEmpty()){
             System.out.println(pq.remove());
         }
