@@ -20,8 +20,8 @@ public class PriorityQueues {
         
         pq.add(new Student("A", 4));
         pq.add(new Student("B", 4));
-        pq.add(new Student("A", 4));
-        pq.add(new Student("A", 4));
+        pq.add(new Student("C", 4));
+        pq.add(new Student("D", 12));
         while(!pq.isEmpty()){
             System.out.println(pq.remove());
         }
