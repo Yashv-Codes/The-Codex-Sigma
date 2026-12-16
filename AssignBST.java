@@ -127,9 +127,9 @@ public class AssignBST {
     static int maxsum;
     static class Info{
         boolean isBST;
-        int min, max;
+        int min, max, sum;
 
-        public Info(boolean isBST, int min, int max){
+        public Info(boolean isBST, int min, int max, int sum){
             this.isBST = isBST;
             this.min = min;
             this.max = max;
@@ -138,7 +138,7 @@ public class AssignBST {
 
     public static Info maxSum(Node root){
         if(root == null)
-            return new Info(true, Integer.MAX_VALUE, Integer.MIN_VALUE);
+            return new Info(true, Integer.MAX_VALUE, Integer.MIN_VALUE, 0);
 
         Info left = maxSum(root.left);
         Info right = maxSum(root.right);
