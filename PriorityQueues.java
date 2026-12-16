@@ -19,7 +19,7 @@ public class PriorityQueues {
         ArrayList<Integer> arr = new ArrayList<>();
         public void add(int data){
             arr.add(data); // add at last idx
-        }
+        
 
         int x = arr.size() - 1; // child's idx
         int par = (x - 1) / 2;
@@ -31,6 +31,7 @@ public class PriorityQueues {
             arr.set(par, temp);
         }
     }
+}
 
     public static void main(String[] args){
         PriorityQueue<Student> pq = new PriorityQueue<>();
