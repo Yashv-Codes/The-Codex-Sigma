@@ -25,6 +25,7 @@ public class PriorityQueues {
 
         while(!pq.isEmpty()){
             System.out.println(pq.peek().name +" -> "+ pq.peek().rank);
+            pq.remove();
         }
     }
 }
