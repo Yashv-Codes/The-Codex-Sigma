@@ -28,6 +28,10 @@ public class PriorityQueues {
                 int temp = arr.get(x);
                 arr.set(x, arr.get(par));
                 arr.set(par, temp);
+
+                // update pointers
+                x = par;
+                par = (x-1) / 2;
             }
         }
 
