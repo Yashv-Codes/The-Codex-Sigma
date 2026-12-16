@@ -124,6 +124,7 @@ public class AssignBST {
     }
 
     // Max sum BST
+    static int maxsum;
     static class Info{
         boolean isBST;
         int min, max;
@@ -157,7 +158,7 @@ public class AssignBST {
     }
 
     public static int maxSumBST(Node root){
-        max
+        maxsum = 0;
     }
 
     public static void main(String[] args) {
