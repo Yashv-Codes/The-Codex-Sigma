@@ -1,5 +1,5 @@
 import java.util.*;
-public class PriorityQueues {
+public class Heaps {
     static class Student implements Comparable<Student>{
         String name;
         int rank;
