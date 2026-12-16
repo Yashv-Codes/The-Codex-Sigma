@@ -127,7 +127,8 @@ public class AssignBST {
     static int maxSum;
     static class Info{
         boolean isBST;
-        int min
+        int min, max;
+        
     }
 
     public static void main(String[] args) {
