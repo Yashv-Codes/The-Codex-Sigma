@@ -32,7 +32,7 @@ public class PriorityQueues {
         }
 
         public int peek(){
-            return
+            return arr.get(0);
         }
     }
 
