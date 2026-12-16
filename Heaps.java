@@ -94,7 +94,8 @@ public class Heaps {
 
     public static void main(String[] args){
         heap h = new heap();
-        h.add()
+        h.add(3);
+        h.add(4);
 
     }
 }
