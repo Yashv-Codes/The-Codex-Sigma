@@ -10,7 +10,9 @@ public class PriorityQueues {
         }
 
         @Override
-        public int compareTo
+        public int compareTo(Student s2){
+            return 
+        }
     }
 
     public static void main(String[] args){
