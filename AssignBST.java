@@ -150,7 +150,7 @@ public class AssignBST {
         }
         
         if(left.isBST && right.isBST){
-            int sum = root.data + left.data + right.max;
+            int sum = root.data + left.sum + right.sum;
             maxsum = Math.max(maxsum, sum);
             return new Info(true, min, max);
         }
