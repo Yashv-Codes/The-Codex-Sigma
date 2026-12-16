@@ -56,7 +56,7 @@ public class Heaps {
             // Delete last element
             arr.remove(arr.size() - 1);
 
-            // Restore Min-Heap property from root downwards
+            // fix heap
             if (!arr.isEmpty()) {
                 heapify(0);
             }
