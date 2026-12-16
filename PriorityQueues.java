@@ -20,9 +20,8 @@ public class PriorityQueues {
         public void add(int data){
             arr.add(data); // add at last idx
         
-
-        int x = arr.size() - 1; // child's idx
-        int par = (x - 1) / 2;
+            int x = arr.size() - 1; // child's idx
+            int par = (x - 1) / 2;
 
         while(arr.get(x) < arr.get(par)){ // O(logn)
             // swap
