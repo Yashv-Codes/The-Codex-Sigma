@@ -19,11 +19,12 @@ public class PriorityQueues {
         PriorityQueue<Student> pq = new PriorityQueue<>();
         
         pq.add(new Student("A", 4));
-        pq.add(new Student("B", 4));
-        pq.add(new Student("C", 4));
+        pq.add(new Student("B", 5));
+        pq.add(new Student("C", 2));
         pq.add(new Student("D", 12));
+
         while(!pq.isEmpty()){
-            System.out.println(pq.remove());
+            System.out.println(pq.peek);
         }
     }
 }
