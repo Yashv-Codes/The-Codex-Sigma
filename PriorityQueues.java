@@ -4,7 +4,12 @@ public class PriorityQueues {
         String name;
         int rank;
 
-        public Student(String name, int rank)
+        public Student(String name, int rank){
+            this.name = name;
+            this.rank = rank;
+        }
+
+        @Override
     }
 
     public static void main(String[] args){
