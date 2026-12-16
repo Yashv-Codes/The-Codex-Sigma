@@ -48,12 +48,12 @@ public class Heaps {
 
             int data = arr.get(0);
 
-            // Step 1: Swap first and last
+            // Swap first and last
             int temp = arr.get(0);
             arr.set(0, arr.get(arr.size() - 1));
             arr.set(arr.size() - 1, temp);
 
-            // Step 2: Delete last element
+            // Delete last element
             arr.remove(arr.size() - 1);
 
             // Step 3: Restore Min-Heap property from root downwards
