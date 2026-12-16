@@ -167,5 +167,6 @@ public class AssignBST {
         root.right.right = new Node(5);
         root.right.right.left = new Node(4);
         root.right.right.right = new Node(6);
+        System.out.println(maxSumBST(root));
     }
 }
