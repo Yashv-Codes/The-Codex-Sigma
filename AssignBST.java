@@ -128,7 +128,8 @@ public class AssignBST {
     static class Info{
         boolean isBST;
         int min, max;
-        
+
+        public Info()
     }
 
     public static void main(String[] args) {
