@@ -75,7 +75,7 @@ public class Heaps {
                 minIdx = left;
             }
 
-            // Check if right child exists and is smaller than current min
+            // 
             if (right < arr.size() && arr.get(minIdx) > arr.get(right)) {
                 minIdx = right;
             }
