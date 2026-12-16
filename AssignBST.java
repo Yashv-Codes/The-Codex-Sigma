@@ -165,5 +165,6 @@ public class AssignBST {
         root.right = new Node(3);
         root.right.left = new Node(2);
         root.right.right = new Node(5);
+        root.right.right.left = new Node(4);
     }
 }
