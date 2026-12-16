@@ -15,7 +15,7 @@ public class Heaps {
         }
     }
 
-    static class Heap {
+    static class heap {
         ArrayList<Integer> arr = new ArrayList<>();
 
         public void add(int data) {
