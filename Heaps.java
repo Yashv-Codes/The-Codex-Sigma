@@ -60,7 +60,6 @@ public class Heaps {
             if (!arr.isEmpty()) {
                 heapify(0);
             }
-
             return data;
         }
         
