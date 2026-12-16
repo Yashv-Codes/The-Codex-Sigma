@@ -16,7 +16,7 @@ public class PriorityQueues {
     }
 
     static class Heap{
-        ArrayList
+        ArrayList<Integer> 
     }
 
     public static void main(String[] args){
