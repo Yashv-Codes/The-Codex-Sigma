@@ -144,11 +144,12 @@ public class AssignBST {
         Info right = maxSumBST(root.right);
         int min = Math.min(root.data, Math.min(left.min, right.min));
         int max = Math.max(root.data, Math.max(left.max, right.max));
-        
+
         if(root.data <= left.max || root.data >= right.min){
             return new Info(false, min, max);
         }
         
+        if(left.isBST && right.isBST)
     }
 
     public static void main(String[] args) {
