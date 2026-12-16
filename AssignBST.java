@@ -131,8 +131,8 @@ public class AssignBST {
 
         public Info(boolean isBST, int min, int max){
             this.isBST = isBST;
-            this.min = Integer.MAX_VALUE;
-            this.max = Integer.MIN_VALUE;
+            this.min = min;
+            this.max = max;
         }
     }
 
