@@ -26,7 +26,9 @@ public class PriorityQueues {
 
         while(arr.get(x) < arr.get(par)){
             // swap
-            
+            int temp = arr.get(x);
+            arr.set(x, arr.get(par));
+            arr.set()
         }
     }
 
