@@ -70,12 +70,12 @@ public class Heaps {
             int right = 2 * i + 2;
             int minIdx = i; // Assume current node is smallest
 
-            // Check if left child exists and is smaller than current min
+            // Check if left child exists -> leaf node 
             if (left < arr.size() && arr.get(minIdx) > arr.get(left)) {
                 minIdx = left;
             }
 
-            // 
+            // leaf node case
             if (right < arr.size() && arr.get(minIdx) > arr.get(right)) {
                 minIdx = right;
             }
