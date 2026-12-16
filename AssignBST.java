@@ -129,7 +129,9 @@ public class AssignBST {
         boolean isBST;
         int min, max;
 
-        public Info()
+        public Info(boolean isBST, int min, int max){
+            
+        }
     }
 
     public static void main(String[] args) {
