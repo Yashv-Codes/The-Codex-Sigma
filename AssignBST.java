@@ -124,7 +124,7 @@ public class AssignBST {
     }
 
     // Max sum BST
-    static int maxSum = 0;
+    static int maxsum = 0;
     static class Info{
         boolean isBST;
         int min, max;
@@ -151,7 +151,7 @@ public class AssignBST {
         
         if(left.isBST && right.isBST){
             int sum = root.data + left.max + right.max;
-            maxSum = Math.max(maxSum, sum);
+            maxsum = Math.max(maxsum, sum);
             return new Info(true, min, max);
         }
         return new Info(false, min, max);
