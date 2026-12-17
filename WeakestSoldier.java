@@ -23,5 +23,20 @@ public class WeakestSoldier {
                         {1, 0, 0, 0},
                         {1, 0, 0, 0}};
         int k = 2;
+
+        PriorityQueue<Row> pq = new PriorityQueue<>();
+
+        // Count soldiers in each row and add to PriorityQueue
+        for (int i = 0; i < army.length; i++) {
+            int count = 0;
+            for (int j = 0; j < army[0].length; j++) {
+                count += army[i][j] == 1 ? 1 : 0;
+            }
+            pq.add(new Row(count, i));
+        }
+
+        // Step 2: Remove and print the k weakest rows
+        for (int i = 0; i < k; i++) {
+            System.out.println("R" + pq.remove().idx);
     }
 }
