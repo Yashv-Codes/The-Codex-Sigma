@@ -12,7 +12,8 @@ public class MinCostRope {
         while(pq.size() > 1){
             int min1 = pq.remove();
             int min2 = pq.remove();
-            cost += 
+            cost += min1 + min2;
+            pq.add()
         }
     }
 }
