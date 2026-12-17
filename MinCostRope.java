@@ -9,5 +9,6 @@ public class MinCostRope {
         }
 
         int cost = 0;
+        while(pq.size() > 1)
     }
 }
