@@ -5,7 +5,8 @@ public class NearbyCars {
 
         public Point(int x, int y, int distSq, int i){
             this.x = x;
-            this.
+            this.y = y;
+            
         }
     }
 }
