@@ -24,12 +24,12 @@ public class HeapSort {
     public static void heapSort(int[] arr) {
         int n = arr.length;
 
-        // Step 1: Build Max-Heap
+        // Build Max-Heap
         for (int i = n / 2 - 1; i >= 0; i--) {
             heapify(arr, i, n);
         }
 
-        // Step 2: Push largest element to the end
+        // Push largest element to the end
         for (int i = n - 1; i > 0; i--) {
             int temp = arr[0];
             arr[0] = arr[i];
