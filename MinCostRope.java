@@ -15,5 +15,6 @@ public class MinCostRope {
             cost += min1 + min2;
             pq.add(cost);
         }
+        System.out.println("Min cost = "+cost);
     }
 }
