@@ -12,9 +12,7 @@ public class Copy_constructor {
         for(int i=0; i<3; i++){
             System.out.print(s2.marks[i]+" ");
         }
-
     }
-    
 }
 class Student{
     String name;
