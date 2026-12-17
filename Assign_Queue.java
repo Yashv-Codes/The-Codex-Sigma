@@ -139,24 +139,8 @@ public class Assign_Queue {
     public static void main(String[] args){
         // int[] ropes = {4, 6, 2, 3};
         // System.out.println(MinimumCost(ropes));
-        // Job[] jobs = { new Job('A', 2, 100),
-        //                new Job('B', 1, 50),
-        //                new Job('C', 2, 20)};
-        // jobSequencing(jobs);
-        // Queue<Integer> q = new LinkedList<>();
-        // q.add(10);
-        // q.add(20);
-        // q.add(30);
-        // q.add(40);
-        // q.add(50);
-        // reverseFirstK(q,3);
-        // while(!q.isEmpty()){
-        //     System.out.print(q.remove()+" ");
-        // }
-        // System.out.println();
-        int[] arr = {1, 3, -1, -3, 5, 3, 6, 7};
-        int[] ans = maxSlidingWindow(arr, 3);
-        System.out.println(Arrays.toString(ans));
+        
+        
     }
 }
     
