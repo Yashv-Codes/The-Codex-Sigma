@@ -26,6 +26,8 @@ public class NearbyCars {
             pq.add(new Point(pts[i][0], pts[i][1], distSq, i));
         }
 
-        
+        for(int i=0; i<k; i++){
+            
+        }
     }
 }
