@@ -23,7 +23,7 @@ public class SlidingWindowMax {
 
         PriorityQueue<Pair> pq = new PriorityQueue<>();
 
-        // Add the 1st window of k elements
+        // Add the window of k elements
         for (int i = 0; i < k; i++) {
             pq.add(new Pair(arr[i], i));
         }
@@ -31,7 +31,7 @@ public class SlidingWindowMax {
         // The max of the 1st window is at the top
         res[0] = pq.peek().val;
 
-        // Step 2: Slide the window from index k to n - 1
+        // Slide the window from index k to n - 1
         for (int i = k; i < arr.length; i++) {
             // Remove elements from the top if they are OUTSIDE the current window
             while (pq.size() > 0 && pq.peek().idx <= (i - k)) {
