@@ -23,7 +23,7 @@ public class NearbyCars {
         PriorityQueue<Point> pq = new PriorityQueue<>();
         for(int i=0; i<pts.length; i++){
             int distSq = (pts[i][0] * pts[i][0]) + (pts[i][1] * pts[i][1]);
-            pq.add(new Point(pts[i][0], pts[i][1], distSq, i));
+            pq.add(new Point(pts[i][0], pts[i][1], distSq, i)); // Insert in 
         }
 
         for(int i=0; i<k; i++){
