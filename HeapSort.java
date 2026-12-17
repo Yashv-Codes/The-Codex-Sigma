@@ -43,7 +43,7 @@ public class HeapSort {
         int[] arr = {1, 2, 4, 5, 3};
         heapSort(arr);
         for (int num : arr) {
-            System.out.print(num + " "); // 1 2 3 4 5
+            System.out.print(num + " "); // Asc order
         }
     }
 }
