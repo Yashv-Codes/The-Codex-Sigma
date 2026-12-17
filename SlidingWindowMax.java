@@ -28,7 +28,7 @@ public class SlidingWindowMax {
             pq.add(new Pair(arr[i], i));
         }
 
-        // The max of the 1st window is at the top
+        // The max of window is at the top
         res[0] = pq.peek().val;
 
         // Slide the window from index k to n - 1
