@@ -21,5 +21,8 @@ public class NearbyCars {
         int k = 2;
 
         PriorityQueue<Point> pq = new PriorityQueue<>();
+        for(int i=0; i<pts.length; i++){
+            int distSq = 
+        }
     }
 }
