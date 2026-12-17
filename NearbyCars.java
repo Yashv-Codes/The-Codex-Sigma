@@ -14,6 +14,9 @@ public class NearbyCars {
         public int compareTo(Point p2){
             return this.distSq - p2.distSq; // Asc order
         }
+    }
 
+    public static void main(String[] args){
+        
     }
 }
