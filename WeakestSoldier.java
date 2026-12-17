@@ -35,7 +35,7 @@ public class WeakestSoldier {
             pq.add(new Row(count, i));
         }
 
-        // Step 2: Remove and print the k weakest rows
+        // Remove and print the k weakest rows
         for (int i = 0; i < k; i++) {
             System.out.println("R" + pq.remove().idx);
     }
