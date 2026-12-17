@@ -13,7 +13,7 @@ public class MinCostRope {
             int min1 = pq.remove();
             int min2 = pq.remove();
             cost += min1 + min2;
-            pq.add(cost);
+            pq.add(min1 + min2);
         }
         System.out.println("Min cost = "+cost);
     }
