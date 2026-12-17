@@ -11,7 +11,7 @@ public class NearbyCars {
         }
 
         @Override
-        public int compareTo(Point p2){ // this func decides the 
+        public int compareTo(Point p2){ // this func decides the order of ans (asc / desc)
             return this.distSq - p2.distSq; // soritng obj
         }
     }
