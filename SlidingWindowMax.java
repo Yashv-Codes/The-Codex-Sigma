@@ -18,7 +18,7 @@ public class SlidingWindowMax {
 
     public static void main(String[] args) {
         int[] arr = {1, 3, -1, -3, 5, 3, 6, 7};
-        int k = 3; // window size
+        int k = 3;
         int[] res = new int[arr.length - k + 1]; // total windows = n - k + 1
 
         PriorityQueue<Pair> pq = new PriorityQueue<>();
