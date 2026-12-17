@@ -3,7 +3,10 @@ public class WeakestSoldier {
     static class Row implements Comparable<Row>{
         int soldiers, idx;
 
-        public Row()
+        public Row(int soldiers, int idx){
+            this.soldiers = soldiers;
+            this.idx = idx;
+        }
     }
     public static void main(String[] args){
         int[][] army = {{1, 0, 0, 0},
