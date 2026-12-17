@@ -23,7 +23,7 @@ public class SlidingWindowMax {
 
         PriorityQueue<Pair> pq = new PriorityQueue<>();
 
-        // Step 1: Add the 1st window of k elements
+        // Add the 1st window of k elements
         for (int i = 0; i < k; i++) {
             pq.add(new Pair(arr[i], i));
         }
