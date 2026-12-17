@@ -20,6 +20,6 @@ public class NearbyCars {
         int pts[][] = {{3, 3}, {5, -1,}, {-2, 4}};
         int k = 2;
 
-        PriorityQueue<Integer> pq = new 
+        PriorityQueue<Point> pq = new 
     }
 }
