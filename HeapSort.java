@@ -21,7 +21,7 @@ public class HeapSort {
         }
     }
 
-    public static void heapSort(int[] arr) {
+    public static void Sort(int[] arr) {
         int n = arr.length;
 
         // Build Max-Heap
@@ -41,7 +41,7 @@ public class HeapSort {
 
     public static void main(String[] args) {
         int[] arr = {1, 2, 4, 5, 3};
-        heapSort(arr);
+        Sort(arr);
         for (int num : arr) {
             System.out.print(num + " "); // Asc order
         }
