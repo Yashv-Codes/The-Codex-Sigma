@@ -11,6 +11,7 @@ public class NearbyCars {
         }
 
         @Override
-        public int compareTo()
+        public int compareTo(Point p2)
+        
     }
 }
