@@ -1,6 +1,6 @@
 import java.util.*;
 public class NearbyCars {
-    static class Point Comparable<Point>{
+    static class Point implements Comparable<Point>{
         int x, y, distSq, i;
 
         public Point(int x, int y, int distSq, int i){
