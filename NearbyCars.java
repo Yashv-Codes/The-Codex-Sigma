@@ -27,7 +27,7 @@ public class NearbyCars {
         }
 
         for(int i=0; i<k; i++){
-            System.out.println("C"+pq.remove().i);
+            System.out.println("C"+pq.remove().i); // pq remove will remove in asc order
         }
     }
 }
