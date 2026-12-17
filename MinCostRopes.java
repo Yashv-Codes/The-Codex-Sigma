@@ -1,5 +1,5 @@
 import java.util.*;
-public class MinCostRope {
+public class MinCostRopes {
     public static void main(String[] args){
         int[] ropes = {4, 3, 2, 6};
 
