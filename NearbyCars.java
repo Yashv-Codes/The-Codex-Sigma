@@ -17,6 +17,6 @@ public class NearbyCars {
     }
 
     public static void main(String[] args){
-        int pts[][] = {{3, 3}, {}}
+        int pts[][] = {{3, 3}, {5, -1,}, {-2, 4}};
     }
 }
