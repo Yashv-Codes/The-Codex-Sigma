@@ -9,5 +9,8 @@ public class NearbyCars {
             this.distSq = distSq;
             this.i = i;
         }
+
+        @Override
+        public int compareTo()
     }
 }
