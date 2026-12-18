@@ -64,6 +64,7 @@ public class AssignmentHeaps {
                 pq.add(new Pair(pos+1, t+1));
             }
         }
+        return mintime;
     }
 
     public static void main(String[] args){
