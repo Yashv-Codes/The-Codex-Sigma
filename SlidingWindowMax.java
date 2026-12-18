@@ -19,7 +19,7 @@ public class SlidingWindowMax {
     public static void main(String[] args) {
         int[] arr = {1, 3, -1, -3, 5, 3, 6, 7};
         int k = 3;
-        int[] res = new int[arr.length - k + 1]; // valid windows = n - k + 1
+        int[] ans = new int[arr.length - k + 1]; // valid windows = n - k + 1
 
         PriorityQueue<Pair> pq = new PriorityQueue<>();
 
@@ -29,7 +29,7 @@ public class SlidingWindowMax {
         }
 
         // The max of window is at the top
-        res[0] = pq.peek().val;
+        ans[0] = pq.peek().val;
 
         // Slide the window from index k to n - 1
         for (int i = k; i < arr.length; i++) {
