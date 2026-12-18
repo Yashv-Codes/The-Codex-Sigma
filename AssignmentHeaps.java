@@ -49,7 +49,9 @@ public class AssignmentHeaps {
         while(!pq.isEmpty()){
             Pair curr = pq.remove();
             int pos = curr.slot;
-            int t = curr.t;
+            int t = curr.time;
+
+            
         }
     }
 
