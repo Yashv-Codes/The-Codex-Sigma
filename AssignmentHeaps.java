@@ -7,7 +7,7 @@ public class AssignmentHeaps {
         for(int i=0; i<stream.length; i++){
             int val = stream[i];
 
-            
+            pq.add(val);
         }
     }
 }
