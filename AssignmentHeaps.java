@@ -46,7 +46,9 @@ public class AssignmentHeaps {
         }
 
         int minTime = 0;
-        while()
+        while(!pq.isEmpty()){
+            
+        }
     }
 
     public static void main(String[] args){
