@@ -1,4 +1,4 @@
-public class Assign_LL {
+public class AssignmentLL {
     static class Node{
         int data;
         Node next;
@@ -135,7 +135,7 @@ public class Assign_LL {
     }
     
     public static void main(String[] args){
-        Assign_LL list = new Assign_LL();
+        AssignmentLL list = new AssignmentLL();
         int k = 3;
         Node[] arr = new Node[k];
 
