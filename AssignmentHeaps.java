@@ -23,7 +23,7 @@ public class AssignmentHeaps {
     }
 
     // Min Time to fill given slots
-    static class Pair implements Comaparable<Pair>{
+    static class Pair implements Comparable<Pair>{
         int slot, time;
 
         public Pair(int slot, int time){
