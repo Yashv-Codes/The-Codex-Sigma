@@ -58,6 +58,8 @@ public class AssignmentHeaps {
                 visited[pos] = true;
                 pq.add(new Pair(pos-1, t+1));
             }
+
+            if(pos + 1 <= n)
         }
     }
 
