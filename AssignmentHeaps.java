@@ -11,6 +11,8 @@ public class AssignmentHeaps {
 
             if(pq.size() > 3)
                 pq.remove();
+
+            if(pq.size() < 3)
         }
     }
 }
