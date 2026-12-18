@@ -33,7 +33,7 @@ public class AssignmentHeaps {
 
         @Override
         public int compareTo(Pair p2){
-            return this.time - p2.time;
+            return this.time - p2.time; // slot with the SMALLEST time comes out first
         }
     }
 
