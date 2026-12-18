@@ -23,13 +23,15 @@ public class AssignmentHeaps {
     }
 
     // Min Time to fill given slots
-    static class Pair{
+    static class Pair implements Comaprable{
         int slot, time;
 
         public Pair(int slot, int time){
             this.time = time;
             this.slot = slot;
         }
+
+        @Override
     }
 
     public static void main(String[] args){
