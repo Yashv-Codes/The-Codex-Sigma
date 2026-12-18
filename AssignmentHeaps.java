@@ -47,6 +47,8 @@ public class AssignmentHeaps {
         }
 
         int mintime = 0;
+
+        // Always pop the slot with the earliest time
         while(!pq.isEmpty()){
             Pair curr = pq.remove();
             int pos = curr.slot;
