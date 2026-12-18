@@ -13,6 +13,10 @@ public class AssignmentHeaps {
                 pq.remove();
 
             if(pq.size() < 3)
+                ans.add(-1);
+
+            else
+                ans.add(pq.peek());
         }
     }
 }
