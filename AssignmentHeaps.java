@@ -37,7 +37,9 @@ public class AssignmentHeaps {
         }
     }
 
-    public static minTime(int[] arr, int n, int k)
+    public static minTime(int[] arr, int n, int k){
+        Queue<Pair> pq = new PriorityQueue<>();
+    }
 
     public static void main(String[] args){
         int[] stream = {4, 5, 8, 2, 10};
