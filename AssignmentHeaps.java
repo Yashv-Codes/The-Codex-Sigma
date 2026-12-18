@@ -53,7 +53,8 @@ public class AssignmentHeaps {
             int t = curr.time;
 
             mintime = Math.max(t, mintime);
-
+            
+            // Right neighbour
             if(pos - 1 >= 1 && !visited[pos - 1]){
                 visited[pos] = true;
                 pq.add(new Pair(pos-1, t+1));
