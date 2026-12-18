@@ -33,7 +33,7 @@ public class AssignmentHeaps {
 
         @Override
         public int compareTo(Pair p2){
-            
+            return this.time - p2.time;
         }
     }
 
