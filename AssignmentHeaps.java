@@ -10,7 +10,7 @@ public class AssignmentHeaps {
             pq.add(val);
 
             if(pq.size() > 3)
-                pq.remove()
+                pq.remove();
         }
     }
 }
