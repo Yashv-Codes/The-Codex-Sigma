@@ -32,6 +32,7 @@ public class AssignmentHeaps {
         }
 
         @Override
+        public int compareTo(Pair p2)
     }
 
     public static void main(String[] args){
