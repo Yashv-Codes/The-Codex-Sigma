@@ -1,5 +1,5 @@
 import java.util.*;
-public class Assign_Greedy {
+public class AssignmentGreedy {
     public static int balancePartition(String str){
         int balance = 0;
         int ans = 0;
