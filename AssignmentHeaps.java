@@ -23,7 +23,9 @@ public class AssignmentHeaps {
     }
 
     // Min Time to fill given slots
-    static class
+    static class Pair{
+        int slot, time;
+    }
 
     public static void main(String[] args){
         int[] stream = {4, 5, 8, 2, 10};
