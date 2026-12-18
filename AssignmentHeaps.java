@@ -51,7 +51,7 @@ public class AssignmentHeaps {
             int pos = curr.slot;
             int t = curr.time;
 
-            if()
+            if([pos - 1])
         }
     }
 
