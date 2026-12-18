@@ -22,6 +22,7 @@ public class AssignmentHeaps {
     }
 
     public static void main(String[] args){
-        int[] stream = {}
+        int[] stream = {4, 8, 5, 10, 2};
+        
     }
 }
