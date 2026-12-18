@@ -8,6 +8,9 @@ public class AssignmentHeaps {
             int val = stream[i];
 
             pq.add(val);
+
+            if(pq.size() > 3)
+                pq.remove()
         }
     }
 }
