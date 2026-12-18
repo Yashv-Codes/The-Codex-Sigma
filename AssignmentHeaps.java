@@ -46,11 +46,13 @@ public class AssignmentHeaps {
             visited[i] = true;
         }
 
-        int minTime = 0;
+        int mintime = 0;
         while(!pq.isEmpty()){
             Pair curr = pq.remove();
             int pos = curr.slot;
             int t = curr.time;
+
+            mintime
 
             if(pos - 1 >= 1 && !visited[pos - 1]){
                 visited[pos] = true;
