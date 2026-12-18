@@ -37,7 +37,7 @@ public class AssignmentHeaps {
         }
     }
 
-    public static minTime(int[] arr, int n, int k){
+    public static minTimetoFill(int[] arr, int n, int k){
         Queue<Pair> pq = new PriorityQueue<>();
         boolean[] visited = new boolean[n + 1];
 
