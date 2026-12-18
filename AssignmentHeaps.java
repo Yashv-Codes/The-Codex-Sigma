@@ -24,6 +24,8 @@ public class AssignmentHeaps {
     public static void main(String[] args){
         int[] stream = {4, 8, 5, 10, 2};
         List<Integer> ans = kthLargest(stream, 3);
-        for(int i=0; i<ans.size(); i++)
+        for(int i=0; i<ans.size(); i++){
+            System.out.print()
+        }
     }
 }
