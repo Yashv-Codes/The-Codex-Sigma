@@ -4,6 +4,8 @@ public class AssignmentHeaps {
         List<Integer> ans = new ArrayList<>();
         Queue<Integer> pq = new PriorityQueue<>();
 
-        for(int i=0; i<stream.length, i++)
+        for(int i=0; i<stream.length; i++){
+            int val = stream[i];
+        }
     }
 }
