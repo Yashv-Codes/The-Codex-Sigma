@@ -51,7 +51,8 @@ public class AssignmentHeaps {
             Pair curr = pq.remove();
             int pos = curr.slot;
             int t = curr.time;
-
+            
+            // keep track of largest time taken to fill any slot
             mintime = Math.max(t, mintime);
             
             // Left neighbour
