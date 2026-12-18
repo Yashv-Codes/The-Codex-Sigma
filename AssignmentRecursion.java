@@ -1,4 +1,4 @@
-public class Assign_Recursion{
+public class AssignmentRecursion{
     // Calculate all occurences
     public static void occurence(int arr[], int key, int i){
         if(i == arr.length)
