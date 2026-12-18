@@ -42,7 +42,7 @@ public class AssignmentHeaps {
         boolean[] visited = new boolean[n + 1];
 
         for(int i=0; i<k; i++){
-            
+            pq.add(new Pair(arr[i], 0));
         }
     }
 
