@@ -12,7 +12,7 @@ public class HeapSort {
         }
 
         if (maxIdx != i) {
-            // Swap
+            // Swap 
             int temp = arr[i];
             arr[i] = arr[maxIdx];
             arr[maxIdx] = temp;
