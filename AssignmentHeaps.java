@@ -59,7 +59,8 @@ public class AssignmentHeaps {
                 visited[pos] = true;
                 pq.add(new Pair(pos-1, t+1));
             }
-
+            
+            // Right neighbour
             if(pos + 1 <= n && !visited[pos + 1]){
                 visited[pos + 1] = true;
                 pq.add(new Pair(pos+1, t+1));
