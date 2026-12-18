@@ -37,7 +37,7 @@ public class AssignmentHeaps {
         }
     }
 
-    public static minTime(int[] arr, int k)
+    public static minTime(int[] arr, int n, int k)
 
     public static void main(String[] args){
         int[] stream = {4, 5, 8, 2, 10};
