@@ -40,6 +40,10 @@ public class AssignmentHeaps {
     public static minTime(int[] arr, int n, int k){
         Queue<Pair> pq = new PriorityQueue<>();
         boolean[] visited = new boolean[n + 1];
+
+        for(int i=0; i<k; i++){
+            
+        }
     }
 
     public static void main(String[] args){
