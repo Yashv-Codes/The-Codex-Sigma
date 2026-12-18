@@ -52,7 +52,7 @@ public class AssignmentHeaps {
             int pos = curr.slot;
             int t = curr.time;
 
-            mintime
+            mintime = Math.max(t, mintime);
 
             if(pos - 1 >= 1 && !visited[pos - 1]){
                 visited[pos] = true;
