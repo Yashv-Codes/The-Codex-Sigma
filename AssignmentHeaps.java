@@ -40,7 +40,8 @@ public class AssignmentHeaps {
     public static int minTimetofill(int[] arr, int n, int k){
         Queue<Pair> pq = new PriorityQueue<>();
         boolean[] visited = new boolean[n + 1];
-
+        
+        // Add all initially filled slots at time = 0
         for(int i=0; i<k; i++){
             pq.add(new Pair(arr[i], 0));
             visited[i] = true;
