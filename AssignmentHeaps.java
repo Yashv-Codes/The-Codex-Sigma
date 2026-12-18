@@ -25,6 +25,11 @@ public class AssignmentHeaps {
     // Min Time to fill given slots
     static class Pair{
         int slot, time;
+
+        public Pair(int slot, int time){
+            this.time = time;
+            this.slot = slot;
+        }
     }
 
     public static void main(String[] args){
