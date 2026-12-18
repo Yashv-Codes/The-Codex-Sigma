@@ -52,7 +52,7 @@ public class AssignmentHeaps {
             int pos = curr.slot;
             int t = curr.time;
 
-            if([pos - 1] >= 1 && !visited[pos - 1]){
+            if(pos - 1 >= 1 && !visited[pos - 1]){
                 visited[pos] = true;
                 pq.add(new Pair(pos-1, t+1));
             }
