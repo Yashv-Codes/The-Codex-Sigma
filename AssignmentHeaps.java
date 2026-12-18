@@ -9,7 +9,7 @@ public class AssignmentHeaps {
 
             pq.add(val);
             
-            // Keep size ltd. to k 
+            // Keep size ltd. to k since its min heap 
             if(pq.size() > 3)
                 pq.remove();
 
