@@ -20,4 +20,8 @@ public class AssignmentHeaps {
         }
         return ans;
     }
+
+    public static void main(String[] args){
+        int[] stream = {}
+    }
 }
