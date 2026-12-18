@@ -43,6 +43,7 @@ public class AssignmentHeaps {
 
         for(int i=0; i<k; i++){
             pq.add(new Pair(arr[i], 0));
+            visited[]
         }
 
         int minTime = 0;
@@ -51,7 +52,7 @@ public class AssignmentHeaps {
             int pos = curr.slot;
             int t = curr.time;
 
-            if([pos - 1])
+            if([pos - 1] >= 1 && )
         }
     }
 
