@@ -18,5 +18,6 @@ public class AssignmentHeaps {
             else
                 ans.add(pq.peek());
         }
+        return ans;
     }
 }
