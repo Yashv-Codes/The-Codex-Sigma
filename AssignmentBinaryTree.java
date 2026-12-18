@@ -1,5 +1,5 @@
 import java.util.*;
-public class AssignBinaryTree {
+public class AssignmentBinaryTree {
     static class Node{
         int data;
         Node left, right;
