@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class AssignBST {
+public class AssignmentBST {
     static class Node {
         int data;
         Node left, right;

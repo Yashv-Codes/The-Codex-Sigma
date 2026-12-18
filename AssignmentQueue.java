@@ -1,5 +1,5 @@
 import java.util.*;
-public class Assign_Queue {
+public class AssignmentQueue {
     static class Job{
         char id;
         int deadline;
