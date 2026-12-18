@@ -22,7 +22,7 @@ public class AssignmentHeaps {
         return ans;
     }
 
-    // 
+    // Min Time to fill given slots
 
     public static void main(String[] args){
         int[] stream = {4, 5, 8, 2, 10};
