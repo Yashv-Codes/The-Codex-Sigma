@@ -17,7 +17,7 @@ public class AssignmentHeaps {
                 ans.add(-1);
 
             else
-                ans.add(pq.peek()); // top of min heap 
+                ans.add(pq.peek()); // top of min heap contains kth largest
         }
         return ans;
     }
