@@ -43,7 +43,7 @@ public class AssignmentHeaps {
 
         for(int i=0; i<k; i++){
             pq.add(new Pair(arr[i], 0));
-            visited[]
+            visited[i] = true;
         }
 
         int minTime = 0;
