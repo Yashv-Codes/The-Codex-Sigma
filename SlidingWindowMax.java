@@ -42,11 +42,11 @@ public class SlidingWindowMax {
             pq.add(new Pair(arr[i], i));
 
             // Top element is guaranteed to be inside the window and the maximum
-            res[i - k + 1] = pq.peek().val;
+            ans[i - k + 1] = pq.peek().val;
         }
 
         // Print result
-        for (int num : res) {
+        for (int num : ans) {
             System.out.print(num + " "); 
         }
     }
