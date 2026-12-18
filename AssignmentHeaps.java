@@ -45,7 +45,8 @@ public class AssignmentHeaps {
             pq.add(new Pair(arr[i], 0));
         }
 
-        int min
+        int minTime = 0;
+        while()
     }
 
     public static void main(String[] args){
