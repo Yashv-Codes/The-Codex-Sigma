@@ -54,7 +54,7 @@ public class AssignmentHeaps {
 
             if([pos - 1] >= 1 && !visited[pos - 1]){
                 visited[pos] = true;
-                pq.add(new Pair())
+                pq.add(new Pair(pos-1, ))
             }
         }
     }
