@@ -90,52 +90,62 @@ public class AssignmentHeaps {
     }
 
     public static int PathwithMinEffort(int[][] height){
-        int rows = height.length;
-        int cols = height[0].length;
-        int[][] path = new int[rows][cols];
-        Queue<Cell> pq = new PriorityQueue<>();
+        int rows = heights.length;
+        int cols = heights[0].length;
 
-        for(int i=0; i<height.length; i++){
-            for(int j=0; j<height[0].length; j++){
-                path[i][j] = Integer.MAX_VALUE;
+        // 1. dist[r][c] stores the smallest effort needed to reach (r, c)
+        int[][] dist = new int[rows][cols];
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                dist[i][j] = Integer.MAX_VALUE;
             }
         }
-        path[0][0] = 0;
+        dist[0][0] = 0;
+
+        // 2. Min-Heap starting at (0, 0) with effort 0
+        PriorityQueue<Cell> pq = new PriorityQueue<>();
         pq.add(new Cell(0, 0, 0));
+
+        // Helper arrays to move Up, Down, Left, Right
         int[] dr = {-1, 1, 0, 0};
         int[] dc = {0, 0, -1, 1};
-        while(!pq.isEmpty()){
+
+        // 3. Keep popping the cheapest cell
+        while (pq.size() > 0) {
             Cell curr = pq.remove();
             int r = curr.r;
             int c = curr.c;
             int currEffort = curr.effort;
 
-            if(r == rows-1 && c == cols-1)
+            // If we popped the destination, return immediately
+            if (r == rows - 1 && c == cols - 1) {
                 return currEffort;
+            }
 
-            if(currEffort > path[r][c])
+            // If we already found a better way to this cell, ignore this old copy
+            if (currEffort > dist[r][c]) {
                 continue;
+            }
 
-            
-            
-            // Check for all directions
-            for(int i=0; i<4; i++){
+            // Check all 4 neighbors
+            for (int i = 0; i < 4; i++) {
                 int nr = r + dr[i];
                 int nc = c + dc[i];
-                
-                // Boundary conditions
-                if(nr >=0 && nr < rows && nc>=0 && nc<cols){
-                    int diff = Math.abs(height[nr][nc] - height[r][c]);
-                    int newEffort = Math.max(diff, currEffort);
-                    
+
+                // Make sure neighbor is inside the grid
+                if (nr >= 0 && nr < rows && nc >= 0 && nc < cols) {
+                    int diff = Math.abs(heights[nr][nc] - heights[r][c]);
+                    int newEffort = Math.max(currEffort, diff);
+
                     // Only save and push if we found a smaller effort
-                    if(newEffort < path[nr][nc]){
-                        path[nr][nc] = newEffort;
+                    if (newEffort < dist[nr][nc]) {
+                        dist[nr][nc] = newEffort;
                         pq.add(new Cell(nr, nc, newEffort));
                     }
                 }
             }
         }
+
         return 0;
     }
 
