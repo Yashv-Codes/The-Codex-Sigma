@@ -148,7 +148,7 @@ public class AssignmentHeaps {
     }
 
     // Q4 : Min operations to halve arr sum
-    public static int 
+    public static int toHalve
 
     public static void main(String[] args){
         int[][] heights = {{1, 2, 2},
