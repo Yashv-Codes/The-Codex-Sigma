@@ -55,17 +55,21 @@ public class AssignmentLL {
         Node dummy = new Node(0);
         dummy.next = head;
         Node prevX = dummy, currX = head;
+
         while(currX != null && currX.data!=x){
             prevX = currX;
             currX = currX.next;
         }
+
         Node prevY = dummy, currY = head;
         while(currY!= null && currY.data!=y){
             prevY = currY;
             currY = currY.next;
         }
+
         if(currX == null || currY == null)
             return head;
+        
         Node nextX = currX.next;
         Node nextY = currY.next;
         if(currX.next == currY){
