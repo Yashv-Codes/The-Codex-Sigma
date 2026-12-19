@@ -161,7 +161,8 @@ public class AssignmentHeaps {
 
         while(currsum > target){
             double curr = pq.remove();
-            curr
+            curr /= 2;
+            
         }
     }
 
