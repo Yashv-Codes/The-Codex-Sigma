@@ -195,6 +195,8 @@ public class AssignmentHeaps {
             if(lists[i] != null)
                 pq.add(lists[i]);
         }
+
+        
     }
 
     public static void main(String[] args){
