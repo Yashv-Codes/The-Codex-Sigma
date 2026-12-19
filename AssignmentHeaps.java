@@ -127,7 +127,7 @@ public class AssignmentHeaps {
 
                     if(newEffort < path[nr][nc]){
                         path[nr][nc] = newEffort;
-                        pq.add(new)
+                        pq.add(new Cell(nr, nc, neweffort))
                     }
                 }
             }
