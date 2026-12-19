@@ -160,7 +160,7 @@ public class AssignmentHeaps {
         double currsum = totalsum;
         int ops = 0;
         
-        // Keep halving the largest number
+        // Keep halving the largest number until target
         while(currsum > target){
             double currval = pq.remove();
             currval /= 2;
