@@ -162,7 +162,7 @@ public class AssignmentHeaps {
 
         while(currsum > target){
             double currval = pq.remove();
-            curr /= 2;
+            currval /= 2;
             currsum -= curr
         }
     }
