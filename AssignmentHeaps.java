@@ -171,6 +171,7 @@ public class AssignmentHeaps {
     }
 
     public static void main(String[] args){
-        
+        int[] arr = {19, 5, 1, 8};
+        System.out.println(minOps(arr));
     }
 }
