@@ -132,7 +132,7 @@ public class AssignmentHeaps {
                 int nr = r + dr[i];
                 int nc = c + dc[i];
 
-                // Make sure neighbor is inside the grid
+                // Boundary conditions
                 if (nr >= 0 && nr < rows && nc >= 0 && nc < cols) {
                     int diff = Math.abs(heights[nr][nc] - heights[r][c]);
                     int newEffort = Math.max(currEffort, diff);
