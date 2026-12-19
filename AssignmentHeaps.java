@@ -102,6 +102,8 @@ public class AssignmentHeaps {
         }
         path[0][0] = 0;
         pq.add(new Cell(0, 0, 0));
+        int[] dr = {-1, 1, 0, 0};
+        int[] dc = {0, 0, -1, 1};
         while(!pq.isEmpty()){
             Cell curr = pq.remove();
             int r = curr.r;
