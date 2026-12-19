@@ -9,5 +9,7 @@ public class Hashmap {
         hm.put("China", 150);
 
         System.out.println(hm);
+
+        // Get - O(1)
     }
 }
