@@ -126,6 +126,7 @@ public class AssignmentLL {
     public static Node sortedMerge(Node a, Node b){
         Node dummy = new Node(-1);
         Node temp = dummy;
+
         while(a != null && b !=null){
             if(a.data <= b.data){
                 temp.next = a;
@@ -141,14 +142,16 @@ public class AssignmentLL {
             temp.next = a;
         else
             temp.next = b;
-        
+
         return dummy.next;
     }
     public static Node merge(Node[] arr, int start, int end){
         if(start > end)
             return null;
+
         if(start == end)
             return arr[start];
+        
         int mid = start+(end-start)/2;
         Node left = merge(arr,start,mid);
         Node right = merge(arr, mid+1, end);
