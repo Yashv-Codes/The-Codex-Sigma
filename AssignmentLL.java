@@ -116,11 +116,12 @@ public class AssignmentLL {
             }
             curr = curr.next;
         }
-        
+
         eventail.next = odddummy.next;
         oddtail.next = null;
         return evendummy.next;
     }
+
     // Merge K Sorted lists
     public static Node sortedMerge(Node a, Node b){
         Node dummy = new Node(-1);
@@ -140,6 +141,7 @@ public class AssignmentLL {
             temp.next = a;
         else
             temp.next = b;
+        
         return dummy.next;
     }
     public static Node merge(Node[] arr, int start, int end){
