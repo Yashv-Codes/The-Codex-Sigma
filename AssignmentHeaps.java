@@ -105,7 +105,7 @@ public class AssignmentHeaps {
         PriorityQueue<Cell> pq = new PriorityQueue<>();
         pq.add(new Cell(0, 0, 0));
 
-        // Move Up, Down, Left, Right
+        // Move all directions
         int[] dr = {-1, 1, 0, 0};
         int[] dc = {0, 0, -1, 1};
 
