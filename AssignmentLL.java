@@ -65,7 +65,7 @@ public class AssignmentLL {
         }
 
         Node prevY = dummy, currY = head;
-        while(currY!= null && currY.data!=y){
+        while(currY != null && currY.data != y){
             prevY = currY;
             currY = currY.next;
         }
