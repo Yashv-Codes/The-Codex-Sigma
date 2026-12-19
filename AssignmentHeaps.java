@@ -158,11 +158,12 @@ public class AssignmentHeaps {
         }
         double target = totalsum / 2;
         double currsum = totalsum;
+        int ops = 0;
 
         while(currsum > target){
             double curr = pq.remove();
             curr /= 2;
-            
+            currsum
         }
     }
 
