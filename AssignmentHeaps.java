@@ -205,6 +205,7 @@ public class AssignmentHeaps {
             temp = temp.next;
 
             if(minNode.next != null)
+                pq.add(minNode.next);
         }
     }
 
