@@ -190,7 +190,7 @@ public class AssignmentHeaps {
         if(lists == null || lists.length == 0)
             return null;
 
-        PriorityQueue<Node> pq = new PriorityQueue<>();
+        PriorityQueue<Node> pq = new PriorityQueue<>((a, b) -> a.data - b.data);
     }
 
     public static void main(String[] args){
