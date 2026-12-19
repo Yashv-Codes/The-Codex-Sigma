@@ -176,6 +176,9 @@ public class AssignmentHeaps {
     }
 
     // Q5: Merge k Sorted LL
+    static class Node{
+        int 
+    }
 
     public static void main(String[] args){
         int[] arr = {19, 5, 1, 8};
