@@ -156,6 +156,8 @@ public class AssignmentHeaps {
             totalsum += val;
             pq.add(val);
         }
+        double target = totalsum / 2;
+        double currsum = totalsum;
     }
 
     public static void main(String[] args){
