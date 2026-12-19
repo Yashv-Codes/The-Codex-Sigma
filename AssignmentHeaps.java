@@ -136,7 +136,11 @@ public class AssignmentHeaps {
     }
 
     public static void main(String[] args){
-        int[] arr = {1, 3, 4};
-        System.out.println("Min time to fill = "+minTimetofill(arr, 5, 3));
+        int[][] height = {
+            {1, 2, 2},
+            {3, 8, 2},
+            {5, 3, 5}
+        };
+        System.out.println(minimumEffortPath(heights));
     }
 }
