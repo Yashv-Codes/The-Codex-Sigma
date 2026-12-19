@@ -90,6 +90,7 @@ public class AssignmentHeaps {
     }
 
     public static int PathwithMinEffort(int[][] height){
+        int row = 
 
     }
 
