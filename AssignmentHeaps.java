@@ -144,7 +144,6 @@ public class AssignmentHeaps {
                 }
             }
         }
-
         return 0;
     }
 
