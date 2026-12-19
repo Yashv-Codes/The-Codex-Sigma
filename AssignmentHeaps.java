@@ -193,7 +193,7 @@ public class AssignmentHeaps {
         // Min heap sorted by node data
         PriorityQueue<Node> pq = new PriorityQueue<>((a, b) -> a.data - b.data);
         for(int i=0; i<lists.length; i++){
-            if(lists[i] != null) // Add head of every list
+            if(lists[i] != null) // Add the head of every list
                 pq.add(lists[i]);
         }
 
