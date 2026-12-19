@@ -147,6 +147,8 @@ public class AssignmentHeaps {
         return 0;
     }
 
+    // Q
+
     public static void main(String[] args){
         int[][] heights = {{1, 2, 2},
                           {3, 8, 2},
