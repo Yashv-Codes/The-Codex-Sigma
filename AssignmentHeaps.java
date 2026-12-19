@@ -127,7 +127,7 @@ public class AssignmentHeaps {
                 continue;
             }
 
-            // Check all 4 neighbors
+            // Check all directions
             for (int i = 0; i < 4; i++) {
                 int nr = r + dr[i];
                 int nc = c + dc[i];
