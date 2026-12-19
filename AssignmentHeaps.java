@@ -158,6 +158,10 @@ public class AssignmentHeaps {
         }
         double target = totalsum / 2;
         double currsum = totalsum;
+
+        while(currsum > target){
+            
+        }
     }
 
     public static void main(String[] args){
