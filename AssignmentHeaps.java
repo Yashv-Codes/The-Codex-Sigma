@@ -125,8 +125,6 @@ public class AssignmentHeaps {
                     int diff = Math.abs(height[nr][nc] - height[r][c]);
                     int newEffort = Math.max(diff, currEffort);
                 }
-                
-                
             }
         }
     }
