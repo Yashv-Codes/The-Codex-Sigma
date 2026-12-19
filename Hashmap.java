@@ -11,6 +11,9 @@ public class Hashmap {
         System.out.println(hm);
 
         // Get - O(1)
-        int val = hm.get("")
+        int val = hm.get("China");
+        System.out.println(val);
+
+        // contains
     }
 }
