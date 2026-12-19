@@ -106,7 +106,7 @@ public class AssignmentHeaps {
             Cell curr = pq.remove();
             int r = curr.r;
             int c = curr.c;
-            int 
+            int effort = curr.effort;
         }
     }
 
