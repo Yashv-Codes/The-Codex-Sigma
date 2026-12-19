@@ -14,6 +14,7 @@ public class Hashmap {
         int val = hm.get("China");
         System.out.println(val);
 
-        // contains
+        // contains - O(1)
+        
     }
 }
