@@ -203,6 +203,8 @@ public class AssignmentHeaps {
             Node minNode = pq.remove();
             temp.next = minNode;
             temp = temp.next;
+
+            if(minNode.next != null)
         }
     }
 
