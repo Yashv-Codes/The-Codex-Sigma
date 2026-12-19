@@ -110,6 +110,8 @@ public class AssignmentHeaps {
 
             if(r == rows-1 && c == cols-1)
                 return curr.effort;
+
+            if()
         }
     }
 
