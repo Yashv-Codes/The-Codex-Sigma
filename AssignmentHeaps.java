@@ -100,7 +100,7 @@ public class AssignmentHeaps {
                 path[i][j] = Integer.MAX_VALUE;
             }
         }
-        dist[0][0] = 0;
+        path[0][0] = 0;
 
         // Starting at (0, 0) with effort 0
         PriorityQueue<Cell> pq = new PriorityQueue<>();
@@ -123,7 +123,7 @@ public class AssignmentHeaps {
             }
 
             // If we already found a better way to this cell, ignore this old copy
-            if (currEffort > dist[r][c]) {
+            if (currEffort > path[r][c]) {
                 continue;
             }
 
