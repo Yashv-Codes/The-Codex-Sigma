@@ -130,7 +130,7 @@ public class AssignmentLL {
         Node dummy = new Node(-1);
         Node temp = dummy;
 
-        while(a != null && b !=null){
+        while(a != null && b != null){
             if(a.data <= b.data){
                 temp.next = a;
                 a = a.next;
