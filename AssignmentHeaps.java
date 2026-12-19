@@ -99,7 +99,7 @@ public class AssignmentHeaps {
                 path[i][j] = Integer.MAX_VALUE; 
             }
         }
-        path[0][0] = 0;
+        path[0][0] = 0; // start 
 
         // Starting at (0, 0) with effort 0
         PriorityQueue<Cell> pq = new PriorityQueue<>();
