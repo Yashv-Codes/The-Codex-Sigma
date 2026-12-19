@@ -89,7 +89,9 @@ public class AssignmentHeaps {
         }
     }
 
-    public static int PathwithMinEffort{int[][] height}{}
+    public static int PathwithMinEffort{int[][] height}{
+        
+    }
 
     public static void main(String[] args){
         int[] arr = {1, 3, 4};
