@@ -84,7 +84,7 @@ public class AssignmentHeaps {
         }
 
         @Override
-        public int compareTo()
+        public int compareTo(Cell other)
     }
 
     public static void main(String[] args){
