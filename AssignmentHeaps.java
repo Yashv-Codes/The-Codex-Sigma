@@ -197,11 +197,11 @@ public class AssignmentHeaps {
                 pq.add(lists[i]);
         }
 
-        Node dummy = new Node(-1); // 
+        Node dummy = new Node(-1); // dummy node will build our ans
         Node temp = dummy;
 
         while(!pq.isEmpty()){
-            Node minNode = pq.remove();
+            Node minNode = pq.remove(); // 
             temp.next = minNode;
             temp = temp.next;
 
