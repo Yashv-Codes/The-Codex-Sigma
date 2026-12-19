@@ -104,7 +104,9 @@ public class AssignmentHeaps {
         pq.add(new Cell(0, 0, 0));
         while(!pq.isEmpty()){
             Cell curr = pq.remove();
-            int row = curr.r;
+            int r = curr.r;
+            int c = curr.c;
+            int 
         }
     }
 
