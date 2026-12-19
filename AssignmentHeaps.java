@@ -114,8 +114,7 @@ public class AssignmentHeaps {
             if(currEffort > path[r][c])
                 continue;
 
-            int[] dr = {-1, 1, 0, 0};
-            int[] dc = {0, 0, -1, 1};
+            
             
             // Check for all directions
             for(int i=0; i<4; i++){
