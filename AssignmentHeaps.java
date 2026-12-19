@@ -148,12 +148,11 @@ public class AssignmentHeaps {
     }
 
     // Q4 : Min operations to halve arr sum
-    public static int minOps(int[] arr)
+    public static int minOps(int[] arr){
+
+    }
 
     public static void main(String[] args){
-        int[][] heights = {{1, 2, 2},
-                          {3, 8, 2},
-                          {5, 3, 5}};
-        System.out.println(PathwithMinEffort(heights));
+        
     }
 }
