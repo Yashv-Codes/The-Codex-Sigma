@@ -15,7 +15,9 @@ public class Hashmap {
         // System.out.println(val);
 
         // contains - O(1)
-        System.out.println(hm.containsKey("India"));
+        // System.out.println(hm.containsKey("India"));
+
+        // remove - 
 
     }
 }
