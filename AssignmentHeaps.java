@@ -96,7 +96,7 @@ public class AssignmentHeaps {
         int[][] path = new int[rows][cols]; // stores the best path for destination
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < cols; j++) {
-                path[i][j] = Integer.MAX_VALUE;
+                path[i][j] = Integer.MAX_VALUE; 
             }
         }
         path[0][0] = 0;
