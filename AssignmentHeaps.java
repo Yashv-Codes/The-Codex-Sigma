@@ -197,7 +197,7 @@ public class AssignmentHeaps {
                 pq.add(lists[i]);
         }
 
-        Node dummy = new Node(-1);
+        Node dummy = new Node(-1); // 
         Node temp = dummy;
 
         while(!pq.isEmpty()){
