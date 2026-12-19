@@ -73,7 +73,7 @@ public class AssignmentHeaps {
         return mintime;
     }
 
-    // Q3 : 
+    // Q3 : Path with min effort
 
     public static void main(String[] args){
         int[] arr = {1, 3, 4};
