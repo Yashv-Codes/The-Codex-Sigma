@@ -187,7 +187,8 @@ public class AssignmentHeaps {
     }
 
     public static Node mergeKlists(Node[] lists){
-        if(lis)
+        if(lists == null || lists.length == 0)
+            return null;
     }
 
     public static void main(String[] args){
