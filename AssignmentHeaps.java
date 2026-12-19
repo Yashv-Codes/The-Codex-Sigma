@@ -147,7 +147,7 @@ public class AssignmentHeaps {
         return 0;
     }
 
-    // Q
+    // Q4 : Min operations 
 
     public static void main(String[] args){
         int[][] heights = {{1, 2, 2},
