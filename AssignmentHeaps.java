@@ -93,7 +93,7 @@ public class AssignmentHeaps {
         int rows = height.length;
         int cols = height[0].length;
         int[][] path = new int[rows][cols];
-        Queue<Cell> 
+        Queue<Cell> pq = new PriorityQueue<>();
     }
 
     public static void main(String[] args){
