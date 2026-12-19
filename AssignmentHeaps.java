@@ -90,7 +90,7 @@ public class AssignmentHeaps {
     }
 
     public static int PathwithMinEffort{int[][] height}{
-        
+
     }
 
     public static void main(String[] args){
