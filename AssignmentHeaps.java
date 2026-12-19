@@ -140,7 +140,7 @@ public class AssignmentHeaps {
             {1, 2, 2},
             {3, 8, 2},
             {5, 3, 5}
-        };
-        System.out.println(minimumEffortPath(height));
+        
+        System.out.println(PathwithMinEffort(height));
     }
 }
