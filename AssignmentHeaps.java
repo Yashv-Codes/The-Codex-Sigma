@@ -149,7 +149,7 @@ public class AssignmentHeaps {
 
     // Q4 : Min operations to halve arr sum
     public static int minOps(int[] arr){
-        PriorityQueue<Double> pq = new PriorityQueue<>();
+        PriorityQueue<Double> pq = new PriorityQueue<>(Collections.reverseOrder());
         
     }
 
