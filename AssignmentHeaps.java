@@ -115,7 +115,7 @@ public class AssignmentHeaps {
                 continue;
 
             int[] dr = {-1, 1, 0, 0};
-            int dc[] = {}
+            int[] dc = {}
         }
     }
 
