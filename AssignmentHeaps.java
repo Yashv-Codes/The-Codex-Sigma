@@ -126,7 +126,8 @@ public class AssignmentHeaps {
                     int newEffort = Math.max(diff, currEffort);
 
                     if(newEffort < path[nr][nc]){
-                        path[nr]
+                        path[nr][nc] = newEffort;
+                        pq.add(new)
                     }
                 }
             }
