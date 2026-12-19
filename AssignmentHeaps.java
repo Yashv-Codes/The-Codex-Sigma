@@ -120,7 +120,8 @@ public class AssignmentHeaps {
             for(int i=0; i<4; i++){
                 int nr = r + dr[i];
                 int nc = c + dc[i];
-
+                
+                // Boundary conditions
                 if(nr >=0 && nr < rows && nc>=0 && nc<cols){
                     int diff = Math.abs(height[nr][nc] - height[r][c]);
                     int newEffort = Math.max(diff, currEffort);
