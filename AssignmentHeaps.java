@@ -151,7 +151,9 @@ public class AssignmentHeaps {
     public static int minOps(int[] arr){
         PriorityQueue<Double> pq = new PriorityQueue<>(Collections.reverseOrder());
         double totalsum = 0;
-        for(int i=0; i<arr.length; i++){}
+        for(int i=0; i<arr.length; i++){
+            double val = (double)arr[i];
+        }
     }
 
     public static void main(String[] args){
