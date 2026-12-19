@@ -122,7 +122,7 @@ public class AssignmentHeaps {
                 int nc = c + dc[i];
 
                 if(nr >=0 && nr < rows && nc>=0 && nc<cols){
-                    int diff = Math.abs()
+                    int diff = Math.abs(height[r][c] - )
                 }
             }
         }
