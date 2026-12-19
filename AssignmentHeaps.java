@@ -149,6 +149,7 @@ public class AssignmentHeaps {
 
     // Q4 : Min operations to halve arr sum
     public static int minOps(int[] arr){
+        // Max-Heap storing doubles (largest number comes out first)
         PriorityQueue<Double> pq = new PriorityQueue<>(Collections.reverseOrder());
         double totalsum = 0;
         for(int i=0; i<arr.length; i++){
