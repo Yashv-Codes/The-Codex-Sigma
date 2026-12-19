@@ -51,6 +51,7 @@ public class AssignmentLL {
     public Node swapNodes(Node head, int x, int y){
         if(x==y || head == null)
             return head;
+
         Node dummy = new Node(0);
         dummy.next = head;
         Node prevX = dummy, currX = head;
