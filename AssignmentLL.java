@@ -8,6 +8,7 @@ public class AssignmentLL {
         }
     }
     public static Node head;
+    
     public Node getpoint(Node head1, Node head2){
         if(head1 == null || head2 == null)
             return null;
@@ -21,6 +22,7 @@ public class AssignmentLL {
         }
         return ptr1;
     }
+
     public void print(Node head){
         while(head != null){
             System.out.print(head.data+" -> ");
@@ -151,7 +153,7 @@ public class AssignmentLL {
 
         if(start == end)
             return arr[start];
-        
+
         int mid = start+(end-start)/2;
         Node left = merge(arr,start,mid);
         Node right = merge(arr, mid+1, end);
