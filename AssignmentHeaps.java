@@ -113,6 +113,8 @@ public class AssignmentHeaps {
 
             if(currEffort > path[r][c])
                 continue;
+
+            int dr[] = {-1, }
         }
     }
 
