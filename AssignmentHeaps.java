@@ -94,10 +94,10 @@ public class AssignmentHeaps {
         int cols = heights[0].length;
 
         // 1. dist[r][c] stores the smallest effort needed to reach (r, c)
-        int[][] dist = new int[rows][cols];
+        int[][] path = new int[rows][cols];
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < cols; j++) {
-                dist[i][j] = Integer.MAX_VALUE;
+                path[i][j] = Integer.MAX_VALUE;
             }
         }
         dist[0][0] = 0;
