@@ -90,8 +90,8 @@ public class AssignmentHeaps {
     }
 
     public static int PathwithMinEffort(int[][] height){
-        int row = height
-
+        int rows = height.length;
+        
     }
 
     public static void main(String[] args){
