@@ -151,14 +151,14 @@ public class AssignmentHeaps {
     public static int minOps(int[] arr){
         // Max-Heap storing doubles (largest number comes out first)
         PriorityQueue<Double> pq = new PriorityQueue<>(Collections.reverseOrder());
-
         double totalsum = 0;
-        
+
         for(int i=0; i<arr.length; i++){
             double val = (double)arr[i];
             totalsum += val;
             pq.add(val);
         }
+        
         double target = totalsum / 2;
         double currsum = totalsum;
         int ops = 0;
