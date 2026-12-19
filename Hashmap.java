@@ -3,6 +3,7 @@ public class Hashmap {
     public static void main(String[] args){
         HashMap<String,Integer> hm = new HashMap<>();
         // insert
-        hm.put("India")
+        hm.put("India", 100);
+        hm.put("US", )
     }
 }
