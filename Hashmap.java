@@ -26,7 +26,7 @@ public class Hashmap {
         System.out.println(keys);
 
         for (String k : keys) {
-            
+            System.out.println("key =")
         }
 
     }
