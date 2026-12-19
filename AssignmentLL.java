@@ -84,7 +84,7 @@ public class AssignmentLL {
             currX.next = currY;
             currY.next = nextX;
         }
-        
+
         else{
             prevX.next = currY;
             currY.next = nextX;
@@ -93,9 +93,11 @@ public class AssignmentLL {
         }
         return dummy.next;
     }
+
     public Node OddEvenLL(Node head){
         if(head == null || head.next == null)
             return head;
+        
         Node evendummy = new Node(0);
         Node odddummy = new Node(0);
         Node eventail = evendummy;
