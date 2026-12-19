@@ -124,6 +124,10 @@ public class AssignmentHeaps {
                 if(nr >=0 && nr < rows && nc>=0 && nc<cols){
                     int diff = Math.abs(height[nr][nc] - height[r][c]);
                     int newEffort = Math.max(diff, currEffort);
+
+                    if(newEffort < path[nr][nc]){
+                        path[nr]
+                    }
                 }
             }
         }
