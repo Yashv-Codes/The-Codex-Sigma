@@ -95,8 +95,8 @@ public class AssignmentHeaps {
         int[][] path = new int[rows][cols];
         Queue<Cell> pq = new PriorityQueue<>();
 
-        for(int i=0; i<rows.length; i++){
-            for(int j=0; j<cols.length; j++){
+        for(int i=0; i<height.length; i++){
+            for(int j=0; j<height[0].length; j++){
                 path[i][j] = Integer.MAX_VALUE;
             }
         }
