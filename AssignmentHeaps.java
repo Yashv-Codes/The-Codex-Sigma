@@ -125,7 +125,7 @@ public class AssignmentHeaps {
                     int diff = Math.abs(height[nr][nc] - height[r][c]);
                     int newEffort = Math.max(diff, currEffort);
                     
-                    // Only save and push if we found a smaller effort thr
+                    // Only save and push if we found a smaller effort through the path
                     if(newEffort < path[nr][nc]){
                         path[nr][nc] = newEffort;
                         pq.add(new Cell(nr, nc, newEffort));
