@@ -189,7 +189,8 @@ public class AssignmentHeaps {
     public static Node mergeKlists(Node[] lists){
         if(lists == null || lists.length == 0)
             return null;
-
+        
+        // Min heap sorted by node data
         PriorityQueue<Node> pq = new PriorityQueue<>((a, b) -> a.data - b.data);
         for(int i=0; i<lists.length; i++){
             if(lists[i] != null)
