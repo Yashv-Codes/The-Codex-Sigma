@@ -175,6 +175,8 @@ public class AssignmentHeaps {
         return ops;
     }
 
+    // Q5: 
+
     public static void main(String[] args){
         int[] arr = {19, 5, 1, 8};
         System.out.println(minOps(arr));
