@@ -101,6 +101,9 @@ public class AssignmentHeaps {
             }
         }
         path[0][0] = 0;
+        while(!pq.isEmpty){
+            
+        }
     }
 
     public static void main(String[] args){
