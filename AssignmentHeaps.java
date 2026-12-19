@@ -89,7 +89,7 @@ public class AssignmentHeaps {
         }
     }
 
-    public static int PathwithMinEffort(int[][] height){
+    public static int PathwithMinEffort(int[][] heights){
         int rows = heights.length;
         int cols = heights[0].length;
 
@@ -150,9 +150,9 @@ public class AssignmentHeaps {
     }
 
     public static void main(String[] args){
-        int[][] height = {{1, 2, 2},
+        int[][] heights = {{1, 2, 2},
                           {3, 8, 2},
                           {5, 3, 5}};
-        System.out.println(PathwithMinEffort(height));
+        System.out.println(PathwithMinEffort(heights));
     }
 }
