@@ -121,7 +121,7 @@ public class AssignmentHeaps {
                 int nr = r + dr[i];
                 int nc = c + dc[i];
 
-                if(nr >=0)
+                if(nr >=0 && nr < rows)
             }
         }
     }
