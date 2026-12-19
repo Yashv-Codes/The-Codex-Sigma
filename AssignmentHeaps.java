@@ -102,11 +102,11 @@ public class AssignmentHeaps {
         }
         dist[0][0] = 0;
 
-        // 2. Min-Heap starting at (0, 0) with effort 0
+        // Min-Heap starting at (0, 0) with effort 0
         PriorityQueue<Cell> pq = new PriorityQueue<>();
         pq.add(new Cell(0, 0, 0));
 
-        // Helper arrays to move Up, Down, Left, Right
+        // Move Up, Down, Left, Right
         int[] dr = {-1, 1, 0, 0};
         int[] dc = {0, 0, -1, 1};
 
