@@ -137,9 +137,8 @@ public class AssignmentHeaps {
 
     public static void main(String[] args){
         int[][] height = {{1, 2, 2},
-                        
-            {3, 8, 2},
-            {5, 3, 5}};
+                          {3, 8, 2},
+                          {5, 3, 5}};
         System.out.println(PathwithMinEffort(height));
     }
 }
