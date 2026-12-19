@@ -111,7 +111,8 @@ public class AssignmentHeaps {
             if(r == rows-1 && c == cols-1)
                 return currEffort;
 
-            if(currEffort > )
+            if(currEffort > path[r][c])
+                continue;
         }
     }
 
