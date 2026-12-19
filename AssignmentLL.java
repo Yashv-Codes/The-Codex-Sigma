@@ -14,7 +14,7 @@ public class AssignmentLL {
 
         Node ptr1 = head1;
         Node ptr2 = head2;
-        
+
         while(ptr1 != ptr2){
             ptr1 = (ptr1 == null)? head2 : ptr1.next;
             ptr2 = (ptr2 == null)? head1: ptr2.next;
@@ -28,6 +28,7 @@ public class AssignmentLL {
         }
         System.out.println("null");
     }
+    
     public void deleteNode(Node head, int m, int n){
         Node curr = head;
         while(curr != null){
