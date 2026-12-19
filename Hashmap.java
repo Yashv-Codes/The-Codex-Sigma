@@ -6,5 +6,7 @@ public class Hashmap {
         hm.put("India", 100);
         hm.put("US", 70);
         hm.put("China", 150);
+
+        System.out.println(hm);
     }
 }
