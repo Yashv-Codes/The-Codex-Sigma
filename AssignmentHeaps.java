@@ -205,7 +205,7 @@ public class AssignmentHeaps {
             temp.next = minNode; // attach to the rail
             temp = temp.next; // move the pointer
 
-            if(minNode.next != null)
+            if(minNode.next != null) // add remaining nodes of 
                 pq.add(minNode.next);
         }
         return dummy.next;
