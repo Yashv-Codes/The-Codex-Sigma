@@ -165,7 +165,7 @@ public class AssignmentHeaps {
             currval /= 2;
 
             currsum -= currval; // Subtract the amount we reduced
-            pq.add(currval);
+            // pq.add(currval); 
             ops++;
         }
         return ops;
