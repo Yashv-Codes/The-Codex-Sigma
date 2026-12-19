@@ -2,7 +2,7 @@ import java.util.*;
 public class Hashmap {
     public static void main(String[] args){
         HashMap<String,Integer> hm = new HashMap<>();
-        // insert
+        // insert - O(1)
         hm.put("India", 100);
         hm.put("Russia", 90);
         hm.put("US", 70);
@@ -11,5 +11,6 @@ public class Hashmap {
         System.out.println(hm);
 
         // Get - O(1)
+        int pop
     }
 }
