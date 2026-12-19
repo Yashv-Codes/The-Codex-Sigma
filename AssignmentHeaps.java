@@ -74,7 +74,11 @@ public class AssignmentHeaps {
     }
 
     // Q3 : Path with min effort
-    static class Cell implements Comparable<
+    static class Cell implements Comparable<Cell>{
+        int r, c, effort;
+
+        public 
+    }
 
     public static void main(String[] args){
         int[] arr = {1, 3, 4};
