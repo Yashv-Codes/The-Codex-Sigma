@@ -19,7 +19,7 @@ public class Hashmap {
 
         // remove - O(1)
         System.out.println(hm.remove("China"));
-        System.out.println(hm.remove(""))
+        System.out.println(hm.remove("japan"));
 
     }
 }
