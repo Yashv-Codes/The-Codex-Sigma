@@ -8,7 +8,7 @@ public class AssignmentLL {
         }
     }
     public static Node head;
-    
+
     public Node getpoint(Node head1, Node head2){
         if(head1 == null || head2 == null)
             return null;
@@ -50,6 +50,7 @@ public class AssignmentLL {
             curr = temp;
         }
     }
+    
     public Node swapNodes(Node head, int x, int y){
         if(x==y || head == null)
             return head;
