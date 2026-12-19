@@ -97,23 +97,26 @@ public class AssignmentLL {
     public Node OddEvenLL(Node head){
         if(head == null || head.next == null)
             return head;
-        
+
         Node evendummy = new Node(0);
         Node odddummy = new Node(0);
         Node eventail = evendummy;
         Node oddtail = odddummy;
         Node curr = head;
+
         while(curr != null){
             if(curr.data % 2 == 0){
                 eventail.next = curr;
                 eventail = eventail.next;
             }
+
             else{
                 oddtail.next = curr;
                 oddtail = oddtail.next;
             }
             curr = curr.next;
         }
+        
         eventail.next = odddummy.next;
         oddtail.next = null;
         return evendummy.next;
