@@ -93,7 +93,6 @@ public class AssignmentHeaps {
         int rows = heights.length;
         int cols = heights[0].length;
 
-        // 1. dist[r][c] stores the smallest effort needed to reach (r, c)
         int[][] path = new int[rows][cols];
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < cols; j++) {
