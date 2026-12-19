@@ -153,6 +153,8 @@ public class AssignmentHeaps {
         double totalsum = 0;
         for(int i=0; i<arr.length; i++){
             double val = (double)arr[i];
+            totalsum += val;
+            pq.add(val);
         }
     }
 
