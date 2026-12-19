@@ -97,7 +97,7 @@ public class AssignmentHeaps {
 
         for(int i=0; i<rows.length; i++){
             for(int j=0; j<cols.length; j++){
-                dist[i][j] = Integer
+                path[i][j] = Integer.
             }
         }
     }
