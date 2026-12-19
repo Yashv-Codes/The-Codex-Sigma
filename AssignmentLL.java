@@ -156,8 +156,6 @@ public class AssignmentLL {
 
         Node mergedHead = merge(arr, 0, k - 1);
         list.print(mergedHead);
-        
-       
     } 
 }
 
