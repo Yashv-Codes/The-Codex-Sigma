@@ -100,6 +100,7 @@ public class AssignmentHeaps {
                 path[i][j] = Integer.MAX_VALUE;
             }
         }
+        path[0][0] = 0;
     }
 
     public static void main(String[] args){
