@@ -85,6 +85,7 @@ public class Linked_List {
         size--;
         return val;
     }
+    
     public int removeLast(){
         if(size == 0){
             System.out.println("ll is empty");
