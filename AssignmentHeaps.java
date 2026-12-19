@@ -118,7 +118,7 @@ public class AssignmentHeaps {
             int[] dc = {0, 0, -1, 1};
 
             for(int i=0; i<4; i++){
-                
+                int nr = 
             }
         }
     }
