@@ -85,7 +85,7 @@ public class AssignmentHeaps {
 
         @Override
         public int compareTo(Cell other){
-            return this.effort - other.effort;
+            return this.effort - other.effort; // Min-Heap: smallest effort comes out first
         }
     }
 
