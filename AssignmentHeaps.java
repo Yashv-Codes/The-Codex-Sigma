@@ -89,6 +89,8 @@ public class AssignmentHeaps {
         }
     }
 
+    public static int PathwithMinEffort
+
     public static void main(String[] args){
         int[] arr = {1, 3, 4};
         System.out.println("Min time to fill = "+minTimetofill(arr, 5, 3));
