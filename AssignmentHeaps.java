@@ -163,8 +163,8 @@ public class AssignmentHeaps {
         while(currsum > target){
             double currval = pq.remove();
             currval /= 2;
-            
-            currsum -= currval;
+
+            currsum -= currval; // Subtract the amount we reduced
             pq.add(currval);
             ops++;
         }
