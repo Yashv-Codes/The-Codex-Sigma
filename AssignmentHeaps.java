@@ -203,7 +203,7 @@ public class AssignmentHeaps {
         while(!pq.isEmpty()){
             Node minNode = pq.remove(); // remove the smallest node
             temp.next = minNode; // attach to the rail
-            temp = temp.next;
+            temp = temp.next; // move the pointer
 
             if(minNode.next != null)
                 pq.add(minNode.next);
