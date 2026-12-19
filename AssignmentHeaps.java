@@ -186,7 +186,7 @@ public class AssignmentHeaps {
         }
     }
 
-    public static 
+    public static Node mergeKlists(Lists)
 
     public static void main(String[] args){
         int[] arr = {19, 5, 1, 8};
