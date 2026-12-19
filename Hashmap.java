@@ -4,6 +4,7 @@ public class Hashmap {
         HashMap<String,Integer> hm = new HashMap<>();
         // insert
         hm.put("India", 100);
-        hm.put("US", )
+        hm.put("US", 70);
+        hm.put("China", 150);
     }
 }
