@@ -69,19 +69,22 @@ public class AssignmentLL {
 
         if(currX == null || currY == null)
             return head;
-        
+
         Node nextX = currX.next;
         Node nextY = currY.next;
+
         if(currX.next == currY){
             prevX.next = currY;
             currY.next = currX;
             currX.next = nextY;
         }
+
         else if(currY.next == currX){
             prevY.next = currX;
             currX.next = currY;
             currY.next = nextX;
         }
+        
         else{
             prevX.next = currY;
             currY.next = nextX;
