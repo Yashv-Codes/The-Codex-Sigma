@@ -189,6 +189,8 @@ public class AssignmentHeaps {
     public static Node mergeKlists(Node[] lists){
         if(lists == null || lists.length == 0)
             return null;
+
+        PriorityQueue<Node> pq = new PriroityQueue<>();
     }
 
     public static void main(String[] args){
