@@ -82,6 +82,9 @@ public class AssignmentHeaps {
             this.c = c;
             this.effort = effort;
         }
+
+        @Override
+        public int compareTo()
     }
 
     public static void main(String[] args){
