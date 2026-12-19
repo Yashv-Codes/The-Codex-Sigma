@@ -106,10 +106,10 @@ public class AssignmentHeaps {
             Cell curr = pq.remove();
             int r = curr.r;
             int c = curr.c;
-            int effort = curr.effort;
+            int curreffort = curr.effort;
 
             if(r == rows-1 && c == cols-1)
-                return curr.effort;
+                return currEffort;
 
             if()
         }
