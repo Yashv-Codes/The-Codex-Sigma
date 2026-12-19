@@ -177,7 +177,13 @@ public class AssignmentHeaps {
 
     // Q5: Merge k Sorted LL
     static class Node{
-        int 
+        int data;
+        Node next;
+
+        public Node(int data){
+            this.data = data;
+            this.next = null;
+        }
     }
 
     public static void main(String[] args){
