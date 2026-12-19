@@ -11,6 +11,6 @@ public class Hashmap {
         System.out.println(hm);
 
         // Get - O(1)
-        int pop
+        int val = hm.get("")
     }
 }
