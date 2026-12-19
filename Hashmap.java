@@ -17,7 +17,8 @@ public class Hashmap {
         // contains - O(1)
         // System.out.println(hm.containsKey("India"));
 
-        // remove - 
+        // remove - O(1)
+        System.out.println(hm.remove("China"))
 
     }
 }
