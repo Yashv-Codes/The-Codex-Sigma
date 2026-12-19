@@ -207,6 +207,7 @@ public class AssignmentHeaps {
             if(minNode.next != null)
                 pq.add(minNode.next);
         }
+        return dummy.next;
     }
 
     public static void main(String[] args){
