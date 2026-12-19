@@ -108,6 +108,8 @@ public class AssignmentHeaps {
             int c = curr.c;
             int effort = curr.effort;
         }
+
+        if(r == rows-1 && c == cols-1)
     }
 
     public static void main(String[] args){
