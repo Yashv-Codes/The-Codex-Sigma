@@ -167,6 +167,7 @@ public class AssignmentHeaps {
             pq.add(currval);
             ops++;
         }
+        return ops;
     }
 
     public static void main(String[] args){
