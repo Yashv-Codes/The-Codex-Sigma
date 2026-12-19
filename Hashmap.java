@@ -25,7 +25,9 @@ public class Hashmap {
         Set<String> keys = hm.keySet();
         System.out.println(keys);
 
-        foreach()
+        for (String k : keys) {
+            
+        }
 
     }
 }
