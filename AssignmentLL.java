@@ -28,19 +28,22 @@ public class AssignmentLL {
         }
         System.out.println("null");
     }
-    
+
     public void deleteNode(Node head, int m, int n){
         Node curr = head;
         while(curr != null){
             for(int i=1; i<m && curr!=null; i++){
                 curr = curr.next;
             }
+
             if(curr == null)
                 return;
+
             Node temp = curr.next;
             for(int j=1; j<=n && temp!=null; j++){
                 temp = temp.next;
             }
+            
             curr.next = temp;
             curr = temp;
         }
