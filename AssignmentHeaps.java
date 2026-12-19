@@ -109,6 +109,7 @@ public class AssignmentHeaps {
             int effort = curr.effort;
 
             if(r == rows-1 && c == cols-1)
+                return curr.effort;
         }
     }
 
