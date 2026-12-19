@@ -110,7 +110,7 @@ public class AssignmentHeaps {
         int[] dr = {-1, 1, 0, 0};
         int[] dc = {0, 0, -1, 1};
 
-        // 3. Keep popping the cheapest cell
+        // Keep popping the cheapest cell
         while (pq.size() > 0) {
             Cell curr = pq.remove();
             int r = curr.r;
