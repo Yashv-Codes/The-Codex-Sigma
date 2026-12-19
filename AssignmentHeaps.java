@@ -102,7 +102,7 @@ public class AssignmentHeaps {
         }
         dist[0][0] = 0;
 
-        // Min-Heap starting at (0, 0) with effort 0
+        // Starting at (0, 0) with effort 0
         PriorityQueue<Cell> pq = new PriorityQueue<>();
         pq.add(new Cell(0, 0, 0));
 
