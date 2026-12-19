@@ -22,7 +22,8 @@ public class Hashmap {
         // System.out.println(hm.remove("japan"));
 
         // Iteration
-        Set<String> 
+        Set<String> keys = hm.keySet();
+        
 
     }
 }
