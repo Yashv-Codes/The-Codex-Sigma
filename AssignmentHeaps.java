@@ -103,7 +103,7 @@ public class AssignmentHeaps {
         path[0][0] = 0;
         while(!pq.isEmpty){
             Cell curr = pq.remove();
-            int r = 
+            int row = r
         }
     }
 
