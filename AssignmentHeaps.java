@@ -101,9 +101,9 @@ public class AssignmentHeaps {
             }
         }
         path[0][0] = 0;
-        while(!pq.isEmpty){
+        while(!pq.isEmpty()){
             Cell curr = pq.remove();
-            int row = r
+            int row = 
         }
     }
 
