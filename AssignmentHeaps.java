@@ -77,7 +77,11 @@ public class AssignmentHeaps {
     static class Cell implements Comparable<Cell>{
         int r, c, effort;
 
-        public 
+        public Cell(int r, int c, int effort){
+            this.r = r;
+            this.c = c;
+            this.effort = effort;
+        }
     }
 
     public static void main(String[] args){
