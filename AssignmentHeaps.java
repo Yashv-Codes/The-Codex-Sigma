@@ -198,6 +198,10 @@ public class AssignmentHeaps {
 
         Node dummy = new Node(-1);
         Node temp = dummy;
+
+        while(!pq.isEmpty()){
+            Node minNode = pq.remove();
+        }
     }
 
     public static void main(String[] args){
