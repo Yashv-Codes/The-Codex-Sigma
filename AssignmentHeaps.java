@@ -160,7 +160,7 @@ public class AssignmentHeaps {
         double currsum = totalsum;
 
         while(currsum > target){
-            
+            double 
         }
     }
 
