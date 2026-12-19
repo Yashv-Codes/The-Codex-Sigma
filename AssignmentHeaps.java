@@ -138,8 +138,8 @@ public class AssignmentHeaps {
                     int newEffort = Math.max(currEffort, diff);
 
                     // Only save and push if we found a smaller effort
-                    if (newEffort < dist[nr][nc]) {
-                        dist[nr][nc] = newEffort;
+                    if (newEffort < path[nr][nc]) {
+                        path[nr][nc] = newEffort;
                         pq.add(new Cell(nr, nc, newEffort));
                     }
                 }
