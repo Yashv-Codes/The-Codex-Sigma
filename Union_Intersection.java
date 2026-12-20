@@ -5,6 +5,7 @@ public class Union_Intersection {
         int[] arr2 = {6, 3, 9, 2, 9, 4};
 
         // Uniom
+        HashSet<Integer> set = new HashSet<>();
         
     }
 }
