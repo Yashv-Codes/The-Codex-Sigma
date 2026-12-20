@@ -10,7 +10,7 @@ public class MajorityElement {
         }
 
         for (Integer key : map.keySet()) {
-            
+            if(map.get(key) > arr.length / 3)
         }
     }
 }
