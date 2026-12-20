@@ -22,10 +22,9 @@ public class ValidAnagram {
                     map.remove(ch);
                 else 
                     map.put(ch, map.get(ch) - 1);
-                
-            } else {
+                } else 
                 return false; // extra character found in t
-            }
+            
         }
 
         // If map is empty, both strings had exact same characters & counts
