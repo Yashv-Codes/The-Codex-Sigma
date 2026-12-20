@@ -31,5 +31,6 @@ public class Hashset {
         city.add("Pilani");
         city.add("Chirawa");
         city.add("Sultana");
+        System.out.println(city);
     }
 }
