@@ -16,5 +16,7 @@ public class Hashset {
         set.add("Delhi");
         set.add("Rajasthan");
         set.add("Calcutta");
+
+        Iterator i = 
     }
 }
