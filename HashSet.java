@@ -19,7 +19,7 @@ public class Hashset {
 
         Iterator i = set.iterator();
         while(i.hasNext()){
-            
+            System.out.println(i.next());
         }
     }
 }
