@@ -10,6 +10,6 @@ public class Hashset {
         System.out.println(set.contains(2));
         set.remove(2);
         System.out.println(set);
-        
+        System.out.println("Size = "+set.size());
     }
 }
