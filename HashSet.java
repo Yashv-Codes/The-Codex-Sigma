@@ -38,9 +38,5 @@ public class Hashset {
         ts.add("Washington");
         ts.add("Madrid");
         System.out.println(ts);
-
-
-       
-
     }
 }
