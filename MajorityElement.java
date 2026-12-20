@@ -8,5 +8,9 @@ public class MajorityElement {
             int num = arr[i];
             map.put(num, map.getOrDefault(num, 0) + 1);
         }
+
+        for (int i : arr) {
+            
+        }
     }
 }
