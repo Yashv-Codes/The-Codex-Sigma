@@ -3,6 +3,9 @@ public class MajorityElement {
     public static void main(String[] args){
         HashMap<Integer,Integer> hm = new HashMap<>();
         int[] arr = {1, 3, 2, 5, 1, 3, 1, 5, 1};
-        
+
+        for(int i=0; i<arr.length; i++){
+            int num = arr[i];
+        }
     }
 }
