@@ -15,7 +15,7 @@ public class HashMapImplementation {
         private int N; // no of buckets (array size)
         private LinkedList<Node> buckets[]; // Array of LinkedLists
 
-        
+        @SuppressWarnings("unchecked")
         public HashMap() {
             this.N = 4;
             this.buckets = new LinkedList[4];
@@ -46,7 +46,7 @@ public class HashMapImplementation {
         }
 
         // 3. Double the bucket array when load factor > threshold
-        
+        @SuppressWarnings("unchecked")
         private void rehash() {
             LinkedList<Node> oldBuck[] = buckets;
             buckets = new LinkedList[N * 2];
