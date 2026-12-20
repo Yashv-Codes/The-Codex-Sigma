@@ -68,8 +68,8 @@ public class HashMapImplementation {
 
         // Insert or Update a key-value pair - O(lambda) -> O(1) avg
         public void put(K key, V value) {
-            int bi = hashFunction(key);   // bucket index
-            int di = searchInLL(key, bi); // data index inside bucket (-1 if missing)
+            int bi = hashFunction(key);    // bucket index
+            int di = searchInLL(key, bi);  // data index inside bucket (-1 if missing)
 
             if (di != -1) {
                 // Key already exists -> update value
