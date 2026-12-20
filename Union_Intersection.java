@@ -4,7 +4,7 @@ public class Union_Intersection {
         int[] arr1 = {7, 3, 9};
         int[] arr2 = {6, 3, 9, 2, 9, 4};
 
-        // Uniom
+        // Union
         HashSet<Integer> set = new HashSet<>();
         for(int i=0; i<arr1.length; i++){
             set.add(arr1[i]);
@@ -15,5 +15,9 @@ public class Union_Intersection {
         }
 
         System.out.println("Union = "+set.size());
+
+        // Intersection
+        set.clear();
+        
     }
 }
