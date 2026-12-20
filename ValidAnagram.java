@@ -35,6 +35,6 @@ public class ValidAnagram {
     public static void main(String[] args) {
         String s = "race";
         String t = "care";
-        System.out.println(isAnagram(s, t)); // Prints: true
+        System.out.println(isAnagram(s, t)); 
     }
 }
