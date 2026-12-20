@@ -2,7 +2,6 @@ import java.util.*;
 
 public class ValidAnagram {
     public static boolean isAnagram(String s, String t) {
-        // Different lengths can never be anagrams
         if (s.length() != t.length()) {
             return false;
         }
