@@ -1,11 +1,9 @@
 import java.util.*;
-
 public class ValidAnagram {
     public static boolean isAnagram(String s, String t) {
         if (s.length() != t.length()) 
             return false;
         
-
         HashMap<Character, Integer> map = new HashMap<>();
 
         // Add in map
