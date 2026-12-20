@@ -17,9 +17,13 @@ public class Hashset {
         set.add("Rajasthan");
         set.add("Calcutta");
 
-        Iterator i = set.iterator();
-        while(i.hasNext()){
-            System.out.println(i.next());
+        // Iterator i = set.iterator();
+        // while(i.hasNext()){
+        //     System.out.println(i.next());
+        // }
+
+        for (String string : set) {
+            
         }
     }
 }
