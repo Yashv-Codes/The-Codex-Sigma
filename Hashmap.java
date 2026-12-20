@@ -8,7 +8,7 @@ public class Hashmap {
         hm.put("US", 70);
         hm.put("China", 150);
 
-        System.out.println(hm);
+        // System.out.println(hm);
 
         // Get - O(1)
         // System.out.println(hm.get("China"));
