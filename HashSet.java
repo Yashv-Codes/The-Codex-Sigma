@@ -13,6 +13,8 @@ public class Hashset {
         // System.out.println("Size = "+set.size());
 
         HashSet<String> set = new HashSet<>();
-        
+        set.add("Delhi");
+        set.add("Rajasthan");
+        set.add("")
     }
 }
