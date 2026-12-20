@@ -35,6 +35,6 @@ public class Hashmap {
         LinkedHashMap<String,Integer> lhm = new LinkedHashMap<>();
         lhm.put("India", 100);
         lhm.put("China", 150);
-        lhm.put("USA", )
+        lhm.put("USA", 80);
     }
 }
