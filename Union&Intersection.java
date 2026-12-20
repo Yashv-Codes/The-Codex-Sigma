@@ -1,3 +1,3 @@
-public class Union&Intersection {
+public class Union_Intersection {
     
 }
