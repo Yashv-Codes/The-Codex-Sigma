@@ -11,8 +11,8 @@ public class HashMapImplementation {
             }
         }
 
-        private int n; // nodes/pairs
-        private int N; // Total number of buckets (array size)
+        private int n; // no of nodes
+        private int N; // no of buckets (array size)
         private LinkedList<Node> buckets[]; // Array of LinkedLists
 
         @SuppressWarnings("unchecked")
