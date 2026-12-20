@@ -28,6 +28,6 @@ public class Hashset {
         // }
 
         LinkedHashSet<String> city = new LinkedHashSet<>();
-        city.add()
+        city.add("")
     }
 }
