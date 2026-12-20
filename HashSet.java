@@ -18,5 +18,6 @@ public class Hashset {
         set.add("Calcutta");
 
         Iterator i = set.iterator();
+        while()
     }
 }
