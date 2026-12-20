@@ -45,5 +45,7 @@ public class Hashmap {
         tm.put("India", 150);
         tm.put("Austarlia", 70);
         tm.put("USA", 90);
+
+        System.out.println(tm);
     }
 }
