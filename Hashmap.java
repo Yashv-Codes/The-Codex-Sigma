@@ -33,7 +33,8 @@ public class Hashmap {
 
         // 2. LINKED HASHMAP
         LinkedHashMap<String,Integer> lhm = new LinkedHashMap<>();
-        lhm.put
+        lhm.put("India", 100);
+        lhm.put("")
  
     }
 }
