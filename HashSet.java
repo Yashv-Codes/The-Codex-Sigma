@@ -27,6 +27,6 @@ public class Hashset {
         //     System.out.println(city);
         // }
 
-        LinkedHashSet<String> 
+        LinkedHashSet<String> city = new LinkedHashSet<>();
     }
 }
