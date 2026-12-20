@@ -13,5 +13,7 @@ public class Union_Intersection {
         for(int j=0; j<arr2.length; j++){
             set.add(arr2[j]);
         }
+
+        System.out.println("Union = "")
     }
 }
