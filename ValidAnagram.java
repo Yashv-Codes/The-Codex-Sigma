@@ -1,4 +1,4 @@
-import java.util.HashMap;
+import java.util.*;
 
 public class ValidAnagram {
     public static boolean isAnagram(String s, String t) {
