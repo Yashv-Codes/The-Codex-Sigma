@@ -42,6 +42,8 @@ public class Hashmap {
 
         // 3. TREE HASHMAP
         TreeMap<String,Integer> tm = new TreeMap<>();
-        tm.put("India")
+        tm.put("India", 100);
+        tm.put("Austarlia", 70);
+        tm.put("")
     }
 }
