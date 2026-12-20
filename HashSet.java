@@ -35,6 +35,7 @@ public class Hashset {
 
         TreeSet<String> ts = new TreeSet<>();
         ts.add("Alabama");
-        ts.add("")
+        ts.add("Washington");
+        ts.add("M")
     }
 }
