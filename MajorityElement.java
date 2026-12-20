@@ -9,7 +9,7 @@ public class MajorityElement {
             map.put(num, map.getOrDefault(num, 0) + 1);
         }
 
-        for (int key : map.keySet()) {
+        for (Integer key : map.keySet()) {
             if(map.get(key) > arr.length / 3)
                 System.out.println(key);
         }
