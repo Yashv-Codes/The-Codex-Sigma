@@ -1,5 +1,5 @@
 import java.util.*;
-public class HashMapImplementation {
+public class HashMap_Implementation {
     static class HashMap<K, V> { // Generics
         private class Node {
             K key;
