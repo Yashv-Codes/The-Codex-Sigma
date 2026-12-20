@@ -16,14 +16,15 @@ public class Hashset {
         set.add("Delhi");
         set.add("Rajasthan");
         set.add("Calcutta");
+        
 
         // Iterator i = set.iterator();
         // while(i.hasNext()){
         //     System.out.println(i.next());
         // }
 
-        for (String city : set) {
-            System.out.println(city);
-        }
+        // for (String city : set) {
+        //     System.out.println(city);
+        // }
     }
 }
