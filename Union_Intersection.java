@@ -21,9 +21,10 @@ public class Union_Intersection {
         for(int i=0; i<arr1.length; i++){
             set.add(arr1[i]);
         }
-
+        
+        int freq = 0;
         for(int j=0; j<arr2.length; j++){
-            if
+            if(set.contains(j))
         }
     }
 }
