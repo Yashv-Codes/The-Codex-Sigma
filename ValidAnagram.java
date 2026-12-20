@@ -14,13 +14,13 @@ public class ValidAnagram {
             map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
 
-        // Traverse 
+        // Traverse and verify
         for (int i = 0; i < t.length(); i++) {
             char ch = t.charAt(i);
             if (map.get(ch) != null) {
-                if (map.get(ch) == 1) {
+                if (map.get(ch) == 1)
                     map.remove(ch);
-                } else {
+                else 
                     map.put(ch, map.get(ch) - 1);
                 }
             } else {
