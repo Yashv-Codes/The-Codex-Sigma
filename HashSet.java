@@ -34,6 +34,7 @@ public class Hashset {
         System.out.println(city);
 
         TreeSet<String> ts = new TreeSet<>();
-        ts.add("A")
+        ts.add("Alabama");
+        ts.add("")
     }
 }
