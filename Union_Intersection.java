@@ -29,5 +29,7 @@ public class Union_Intersection {
                 set.remove(arr2[j]);
             }
         }
+
+        System.out.println("Intersection = "+freq);
     }
 }
