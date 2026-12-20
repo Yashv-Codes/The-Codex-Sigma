@@ -11,5 +11,8 @@ public class Hashset {
         // set.remove(2);
         // System.out.println(set);
         // System.out.println("Size = "+set.size());
+
+        HashSet<String> set = new HashSet<>();
+        
     }
 }
