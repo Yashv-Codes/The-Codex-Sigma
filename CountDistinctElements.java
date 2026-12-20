@@ -8,6 +8,6 @@ public class CountDistinctElements {
             set.add(nums[i]);
         }
         
-
+        System.out.println("ans = "+set.size());
     }
 }
