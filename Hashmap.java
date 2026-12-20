@@ -36,5 +36,7 @@ public class Hashmap {
         lhm.put("India", 100);
         lhm.put("China", 150);
         lhm.put("USA", 80);
+
+        System.out.println(lhm);
     }
 }
