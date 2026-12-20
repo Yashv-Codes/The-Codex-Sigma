@@ -24,9 +24,8 @@ public class ValidAnagram {
                     map.put(ch, map.get(ch) - 1);
                 } 
             
-            
-            
-            
+            else
+                return false; // extra ch found in t
         }
 
         // If map is empty, both strings had exact same characters & counts
