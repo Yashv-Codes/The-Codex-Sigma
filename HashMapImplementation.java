@@ -45,7 +45,7 @@ public class HashMapImplementation {
             return -1; // key not found
         }
 
-        // 3. Double the bucket array when load factor > threshold
+        // Double the bucket array when load factor > threshold
         @SuppressWarnings("unchecked")
         private void rehash() {
             LinkedList<Node> oldBuck[] = buckets;
