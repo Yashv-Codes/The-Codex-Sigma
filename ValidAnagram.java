@@ -2,14 +2,14 @@ import java.util.*;
 
 public class ValidAnagram {
     public static boolean isAnagram(String s, String t) {
-        if (s.length() != t.length()) {
+        if (s.length() != t.length()) 
             return false;
-        }
+        
 
         HashMap<Character, Integer> map = new HashMap<>();
 
         // Add in map
-        for (int i = 0; i < s.length(); i++) {
+        for (int i = 0; i < s.length(); i++){
             char ch = s.charAt(i);
             map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
