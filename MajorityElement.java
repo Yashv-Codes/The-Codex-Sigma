@@ -9,7 +9,7 @@ public class MajorityElement {
             map.put(num, map.getOrDefault(num, 0) + 1);
         }
 
-        for (int i : arr) {
+        for (Integer key : arr) {
             
         }
     }
