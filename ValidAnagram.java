@@ -23,9 +23,11 @@ public class ValidAnagram {
                 else 
                     map.put(ch, map.get(ch) - 1);
                 } 
-                
-            else 
+            
+                else 
             return false; // extra character found in t
+                
+            
             
         }
 
