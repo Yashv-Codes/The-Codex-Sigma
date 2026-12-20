@@ -14,7 +14,7 @@ public class ValidAnagram {
             map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
 
-        // Step 2: Subtract frequency using characters in string t
+        // Traverse 
         for (int i = 0; i < t.length(); i++) {
             char ch = t.charAt(i);
             if (map.get(ch) != null) {
