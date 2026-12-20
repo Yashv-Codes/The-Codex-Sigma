@@ -30,6 +30,8 @@ public class Hashmap {
 
         // System.out.println(hm.entrySet());
 
+
+        // 2. LINKED HASHMAP
         
  
     }
