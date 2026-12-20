@@ -24,7 +24,10 @@ public class Union_Intersection {
         
         int freq = 0;
         for(int j=0; j<arr2.length; j++){
-            if(set.contains(arr2[j]))
+            if(set.contains(arr2[j])){
+                freq++;
+                set.remove(arr[2])
+            }
         }
     }
 }
