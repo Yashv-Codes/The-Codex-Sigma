@@ -1,4 +1,4 @@
 import java.util.*;
 public class Hashset {
-    public 
+    public static void main(String[ ])
 }
