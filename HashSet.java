@@ -22,7 +22,7 @@ public class Hashset {
         //     System.out.println(i.next());
         // }
 
-        for (String cities : set) {
+        for (String city : set) {
             
         }
     }
