@@ -32,7 +32,7 @@ public class Hashmap {
 
 
         // 2. LINKED HASHMAP
-        LinkedHashMap<
+        LinkedHashMap<String,Integer> lhm = new Linke
  
     }
 }
