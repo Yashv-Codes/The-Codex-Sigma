@@ -41,5 +41,7 @@ public class Hashmap {
 
 
         // 3. TREE HASHMAP
+        TreeMap<String,Integer> tm = new TreeMap<>();
+        
     }
 }
