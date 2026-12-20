@@ -7,5 +7,6 @@ public class Hashset {
         set.add(1);
         set.add(3);
         System.out.println(set);
+        System.out.println(set.contains(2));
     }
 }
