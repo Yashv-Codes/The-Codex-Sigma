@@ -14,6 +14,6 @@ public class Union_Intersection {
             set.add(arr2[j]);
         }
 
-        System.out.println("Union = "")
+        System.out.println("Union = "+set.size());
     }
 }
