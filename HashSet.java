@@ -29,6 +29,7 @@ public class Hashset {
 
         LinkedHashSet<String> city = new LinkedHashSet<>();
         city.add("Pilani");
-        city.add("")
+        city.add("Chirawa");
+        city.add("Sultana");
     }
 }
