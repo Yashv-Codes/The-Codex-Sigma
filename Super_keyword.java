@@ -18,6 +18,5 @@ class Horse extends Animal{
         super.name = "Yash";
         System.out.println("horse constructor is called");
     }
-
 }
 
