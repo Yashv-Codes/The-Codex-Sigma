@@ -24,13 +24,13 @@ public class HashMapImplementation {
             }
         }
 
-        // 1. Convert key -> valid bucket index (0 to N-1)
+        // Convert key -> valid bucket index (0 to N-1)
         private int hashFunction(K key) {
             int hc = key.hashCode();
             return Math.abs(hc) % N;
         }
 
-        // 2. Search for key inside a specific bucket's LinkedList
+        // Search for key inside a specific bucket's LinkedList
         private int searchInLL(K key, int bi) {
             LinkedList<Node> ll = buckets[bi];
             int di = 0;
