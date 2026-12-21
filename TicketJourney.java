@@ -3,6 +3,7 @@ public class TicketJourney {
     public static void main(String[] args){
         HashMap<String,String> map = new HashMap<>();
         map.put("Chennai", "Bengaluru");
+        map.put("Mumbai", "Delhi");
         map.put("")
     }
 }
