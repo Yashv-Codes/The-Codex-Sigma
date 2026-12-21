@@ -3,7 +3,7 @@ public class SubarraySumEqualsK {
     public static int subarraySum(int[] arr, int k) {
         HashMap<Integer, Integer> map = new HashMap<>(); 
 
-        // Crucial base case: prefix sum 0 has occurred once (empty subarray)
+        // Crucial base case
         map.put(0, 1);
 
         int sum = 0;
