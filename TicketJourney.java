@@ -5,6 +5,6 @@ public class TicketJourney {
         map.put("Chennai", "Bengaluru");
         map.put("Mumbai", "Delhi");
         map.put("Goa", "Chennai");
-        map.put("Delhi", "")
+        map.put("Delhi", "Goa");
     }
 }
