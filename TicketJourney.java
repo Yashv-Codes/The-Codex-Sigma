@@ -1,6 +1,8 @@
 import java.util.*;
 public class TicketJourney {
-    public static String getStart(HashMap<)
+    public static String getStart(HashMap<String,String> tickets){
+        
+    }
     public static void main(String[] args){
         HashMap<String,String> tickets = new HashMap<>();
         map.put("Chennai", "Bengaluru");
