@@ -4,6 +4,7 @@ public class TicketJourney {
         HashMap<String,String> map = new HashMap<>();
         map.put("Chennai", "Bengaluru");
         map.put("Mumbai", "Delhi");
-        map.put("")
+        map.put("Goa", "Chennai");
+        map.put("Delhi", "")
     }
 }
