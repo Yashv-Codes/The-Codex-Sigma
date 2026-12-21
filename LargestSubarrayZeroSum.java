@@ -26,6 +26,6 @@ public class LargestSubarrayZeroSum {
 
     public static void main(String[] args) {
         int[] arr = {15, -2, 2, -8, 1, 7, 10, 23};
-        System.out.println(maxLen(arr)); // Prints: 5
+        System.out.println(maxLen(arr)); 
     }
 }
