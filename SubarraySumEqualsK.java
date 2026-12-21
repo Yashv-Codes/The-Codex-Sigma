@@ -12,20 +12,19 @@ public class SubarraySumEqualsK {
         for (int j = 0; j < arr.length; j++) {
             sum += arr[j]; // current prefix sum
 
-            if (map.containsKey(sum - k)) {
+            if (map.containsKey(sum - k)) 
                 ans += map.get(sum - k);
             }
 
             // Add current prefix sum in the map
             map.put(sum, map.getOrDefault(sum, 0) + 1);
         }
-
         return ans;
     }
 
     public static void main(String[] args) {
         int[] arr = {10, 2, -2, -20, 10};
         int k = -10;
-        System.out.println(subarraySum(arr, k)); // Prints: 3
+        System.out.println(subarraySum(arr, k)); 
     }
 }
