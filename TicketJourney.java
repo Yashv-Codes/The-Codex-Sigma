@@ -24,7 +24,7 @@ public class TicketJourney {
         System.out.print(st);
         for(String key : tickets.keySet()){
             System.out.print(" -> " + tickets.get(st));
-            st = 
+            st = tickets.get(st);
         }
     }
 }
