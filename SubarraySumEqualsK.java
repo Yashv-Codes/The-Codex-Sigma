@@ -16,7 +16,7 @@ public class SubarraySumEqualsK {
                 ans += map.get(sum - k);
             }
 
-            // Record the current prefix sum in the map
+            // Add current prefix sum in the map
             map.put(sum, map.getOrDefault(sum, 0) + 1);
         }
 
