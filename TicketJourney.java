@@ -22,6 +22,8 @@ public class TicketJourney {
 
         String st = getStart(tickets);
         System.out.print(st);
-        for
+        for(String key : tickets){
+            
+        }
     }
 }
