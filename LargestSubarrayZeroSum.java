@@ -15,13 +15,11 @@ public class LargestSubarrayZeroSum {
             } else if (map.containsKey(sum))
                 // Same sum seen before! Subarray between (firstIdx + 1) and j sums to 0
                 len = Math.max(len, j - map.get(sum));
-             else {
+             else 
                 // First time seeing this sum -> save it
                 map.put(sum, j);
             }
-        }
-
-        return len;
+            return len;
     }
 
     public static void main(String[] args) {
