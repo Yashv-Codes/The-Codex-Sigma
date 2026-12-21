@@ -15,7 +15,6 @@ public class SubarraySumEqualsK {
             if (map.containsKey(sum - k)) 
                 ans += map.get(sum - k);
             
-
             // Add current prefix sum in the map
             map.put(sum, map.getOrDefault(sum, 0) + 1);
         }
