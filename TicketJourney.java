@@ -8,7 +8,8 @@ public class TicketJourney {
         }
 
         for(String key : tickets.keySet()){
-            if(!revMap.contains(key))
+            if(!revMap.containsKey(key))
+                return key;
         }
     }
     public static void main(String[] args){
