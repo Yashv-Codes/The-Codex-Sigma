@@ -15,8 +15,10 @@ public class TicketJourney {
     public static void main(String[] args){
         HashMap<String,String> tickets = new HashMap<>();
         tickets.put("Chennai", "Bengaluru");
-        map.put("Mumbai", "Delhi");
-        map.put("Goa", "Chennai");
-        map.put("Delhi", "Goa");
+        tickets.put("Mumbai", "Delhi");
+        tickets.put("Goa", "Chennai");
+        tickets.put("Delhi", "Goa");
+
+        
     }
 }
