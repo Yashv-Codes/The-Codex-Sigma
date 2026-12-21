@@ -2,6 +2,6 @@ import java.util.*;
 public class TicketJourney {
     public static void main(String[] args){
         HashMap<String,String> map = new HashMap<>();
-        map.put()
+        map.put("Chennai")
     }
 }
