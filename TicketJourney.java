@@ -14,7 +14,7 @@ public class TicketJourney {
     }
     public static void main(String[] args){
         HashMap<String,String> tickets = new HashMap<>();
-        map.put("Chennai", "Bengaluru");
+        tickets.put("Chennai", "Bengaluru");
         map.put("Mumbai", "Delhi");
         map.put("Goa", "Chennai");
         map.put("Delhi", "Goa");
