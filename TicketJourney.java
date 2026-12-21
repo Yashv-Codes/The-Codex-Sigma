@@ -23,7 +23,7 @@ public class TicketJourney {
         String st = getStart(tickets);
         System.out.print(st);
         for(String key : tickets.keySet()){
-            
+            System.out.print(" -> " + )
         }
     }
 }
