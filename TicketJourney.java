@@ -21,6 +21,6 @@ public class TicketJourney {
         tickets.put("Delhi", "Goa");
 
         String st = getStart(tickets);
-        System.out
+        System.out.print(st);
     }
 }
