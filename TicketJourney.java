@@ -11,6 +11,7 @@ public class TicketJourney {
             if(!revMap.containsKey(key))
                 return key;
         }
+        return null;
     }
     public static void main(String[] args){
         HashMap<String,String> tickets = new HashMap<>();
@@ -19,6 +20,6 @@ public class TicketJourney {
         tickets.put("Goa", "Chennai");
         tickets.put("Delhi", "Goa");
 
-        
+
     }
 }
