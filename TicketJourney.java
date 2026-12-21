@@ -13,6 +13,7 @@ public class TicketJourney {
         }
         return null;
     }
+    
     public static void main(String[] args){
         HashMap<String,String> tickets = new HashMap<>();
         tickets.put("Chennai", "Bengaluru");
@@ -22,10 +23,10 @@ public class TicketJourney {
 
         String st = getStart(tickets);
         System.out.print(st);
-        for(String key : tickets.keySet()){
-            System.out.print(" -> " + tickets.get(st));
-            st = tickets.get(st);
-        }
-        System.out.println();
+        // for(String key : tickets.keySet()){
+        //     System.out.print(" -> " + tickets.get(st));
+        //     st = tickets.get(st);
+        // }
+        // System.out.println();
     }
 }
