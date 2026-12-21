@@ -1,7 +1,7 @@
 import java.util.*;
 public class LargestSubarrayZeroSum {
     public static int maxLen(int[] arr) {
-        HashMap<Integer, Integer> map = new HashMap<>(); // sum -> first index
+        HashMap<Integer, Integer> map = new HashMap<>(); 
 
         int sum = 0;
         int len = 0;
