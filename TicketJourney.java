@@ -4,7 +4,7 @@ public class TicketJourney {
         HashMap<String,String> revMap = new HashMap<>();
         
         for(String key : tickets.keySet()){
-            revMap.put()
+            revMap.put(tickets.get(key), key);
         }
     }
     public static void main(String[] args){
