@@ -12,10 +12,10 @@ public class LargestSubarrayZeroSum {
             if (sum == 0) {
                 // Subarray from index 0 to j itself sums to 0
                 len = j + 1;
-            } else if (map.containsKey(sum)) {
+            } else if (map.containsKey(sum))
                 // Same sum seen before! Subarray between (firstIdx + 1) and j sums to 0
                 len = Math.max(len, j - map.get(sum));
-            } else {
+             else {
                 // First time seeing this sum -> save it
                 map.put(sum, j);
             }
