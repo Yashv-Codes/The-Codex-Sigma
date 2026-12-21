@@ -1,5 +1,4 @@
-import java.util.HashMap;
-
+import java.util.*;
 public class LargestSubarrayZeroSum {
     public static int maxLen(int[] arr) {
         HashMap<Integer, Integer> map = new HashMap<>(); // sum -> first index
