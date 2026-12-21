@@ -20,6 +20,6 @@ public class TicketJourney {
         tickets.put("Goa", "Chennai");
         tickets.put("Delhi", "Goa");
 
-
+        String st = getStart()
     }
 }
