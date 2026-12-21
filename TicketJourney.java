@@ -26,5 +26,6 @@ public class TicketJourney {
             System.out.print(" -> " + tickets.get(st));
             st = tickets.get(st);
         }
+        System.out.println();
     }
 }
