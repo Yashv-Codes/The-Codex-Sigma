@@ -7,7 +7,9 @@ public class TicketJourney {
             revMap.put(tickets.get(key), key);
         }
 
-        for(String key : tickets.keySet())
+        for(String key : tickets.keySet()){
+            if(!revMap)
+        }
     }
     public static void main(String[] args){
         HashMap<String,String> tickets = new HashMap<>();
