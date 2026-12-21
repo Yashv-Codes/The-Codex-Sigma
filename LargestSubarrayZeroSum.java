@@ -21,7 +21,7 @@ public class LargestSubarrayZeroSum {
                 // First time seeing this sum -> save it
                 map.put(sum, j);
         }
-            return len;
+        return len;
     }
 
     public static void main(String[] args) {
