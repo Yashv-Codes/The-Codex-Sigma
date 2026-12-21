@@ -2,7 +2,7 @@ import java.util.*;
 public class TicketJourney {
     public static String getStart(HashMap<)
     public static void main(String[] args){
-        HashMap<String,String> map = new HashMap<>();
+        HashMap<String,String> tickets = new HashMap<>();
         map.put("Chennai", "Bengaluru");
         map.put("Mumbai", "Delhi");
         map.put("Goa", "Chennai");
