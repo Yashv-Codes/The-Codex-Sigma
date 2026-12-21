@@ -22,10 +22,6 @@ public class TicketJourney {
 
         String st = getStart(tickets);
         System.out.print(st);
-        for(String key : tickets.keySet()){
-            System.out.print(" -> " + tickets.get(st));
-            st = tickets.get(st);
-        }
-        System.out.println();
+        for
     }
 }
