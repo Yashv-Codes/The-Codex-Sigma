@@ -9,10 +9,10 @@ public class LargestSubarrayZeroSum {
         for (int j = 0; j < arr.length; j++) {
             sum += arr[j];
 
-            if (sum == 0) {
+            if (sum == 0)
                 // Subarray from index 0 to j itself sums to 0
                 len = j + 1;
-            } else if (map.containsKey(sum))
+            else if (map.containsKey(sum))
                 // Same sum seen before! Subarray between (firstIdx + 1) and j sums to 0
                 len = Math.max(len, j - map.get(sum));
              else 
