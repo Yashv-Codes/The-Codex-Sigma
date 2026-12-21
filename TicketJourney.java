@@ -1,7 +1,7 @@
 import java.util.*;
 public class TicketJourney {
     public static String getStart(HashMap<String,String> tickets){
-        
+        HashMap<String,String> 
     }
     public static void main(String[] args){
         HashMap<String,String> tickets = new HashMap<>();
