@@ -29,7 +29,10 @@ public class AssignmentHashmap {
         while(!q.isEmpty()){
             Info curr = q.remove();
             if(curr == null){
-                i
+                if(q.isEmpty())
+                    break;
+                else
+                    
             }
         }
     }
