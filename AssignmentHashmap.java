@@ -25,5 +25,7 @@ public class AssignmentHashmap {
 
         q.add(new Info(root, 0));
         q.add(null);
+
+        while(!q.isEmpty())
     }
 }
