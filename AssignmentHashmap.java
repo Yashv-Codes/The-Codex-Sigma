@@ -72,9 +72,9 @@ public class AssignmentHashmap {
                 return ans;  // found pair, stop here
             }
 
-            map.put(arr[i], i); // 
+            map.put(arr[i], i); // add curr element and its idx
         }
-        return ans;
+        return ans; // 
     }
     
     public static void main(String[] args){
