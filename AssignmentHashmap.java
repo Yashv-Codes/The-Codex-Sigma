@@ -80,7 +80,8 @@ public class AssignmentHashmap {
     public static String sortbyFreq(String str){
         HashMap<Character,Integer> map = new HashMap<>();
         for(int i=0; i<str.length(); i++){
-            
+            char s = str.charAt(i);
+            map.put()
         }
     }
 
