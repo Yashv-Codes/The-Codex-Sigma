@@ -81,7 +81,7 @@ public class AssignmentHashmap {
         HashMap<Character,Integer> map = new HashMap<>();
         for(int i=0; i<str.length(); i++){
             char s = str.charAt(i);
-            map.put()
+            map.put(s, map.getOrDefault(s, 0) + 1);
         }
     }
 
