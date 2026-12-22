@@ -39,7 +39,7 @@ public class AssignmentHashmap {
             }
             else{
                 if(!map.containsKey(curr.hd)){
-                    map.put(curr.node, curr.hd, curr.node);
+                    map.put(curr.hd, curr.node);
                 }
                 if(curr.node.left != null){
                     map.put(curr.hd - 1, curr.node.left);
