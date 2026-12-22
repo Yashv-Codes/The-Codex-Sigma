@@ -85,16 +85,16 @@ public class AssignmentHashmap {
             map.put(s, map.getOrDefault(s, 0) + 1);
         }
 
-        ArrayList<Character> chars = new ArrayList<>(map.keySet());
-        chars.sort((a, b) -> map.get(b) - map.get(a));
+        // ArrayList<Character> chars = new ArrayList<>(map.keySet());
+        // chars.sort((a, b) -> map.get(b) - map.get(a));
 
-        StringBuilder sb = new StringBuilder();
-        for (char ch : chars) {
-            int count = map.get(ch);
-            for (int i = 0; i < count; i++) {
-                sb.append(ch);
-            }
-        }
+        // StringBuilder sb = new StringBuilder();
+        // for (char ch : chars) {
+        //     int count = map.get(ch);
+        //     for (int i = 0; i < count; i++) {
+        //         sb.append(ch);
+        //     }
+        // }
 
         PriorityQueue<Character> pq = new PriorityQueue<>((a, b) -> map.get(b) - map.get(a));
         pq.addAll(map.keySet());
