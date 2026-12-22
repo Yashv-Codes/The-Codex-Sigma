@@ -10,6 +10,9 @@ public class AssignmentHashmap {
     }
 
     static class Info{
-        Node 
+        Node node;
+        int hd;
+
+        public Info(Node node)
     }
 }
