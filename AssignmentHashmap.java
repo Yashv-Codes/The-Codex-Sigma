@@ -44,7 +44,7 @@ public class AssignmentHashmap {
                     map.put(curr.hd, curr.node);
                 }
                 if(curr.node.left != null){
-                    q.add(curr.hd - 1, curr.node.left);
+                    q.add(new Info(curr.hd - 1, curr.node.left));
                     min = Math.min(min, curr.hd - 1);
                 }
                 if(curr.node.right != null){
