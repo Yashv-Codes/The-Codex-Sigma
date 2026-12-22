@@ -59,7 +59,7 @@ public class AssignmentHashmap {
         }
     }
 
-    public static List<Integer> twoSum(int[] arr, int target){
+    public static ArrayList<Integer> twoSum(int[] arr, int target){
         HashMap<Integer,Integer> map = new HashMap<>();
         List<Integer> ans = new ArrayList<>();
 
@@ -78,6 +78,6 @@ public class AssignmentHashmap {
     public static void main(String[] args){
         int arr[] = {2, 7, 11, 15};
         ArrayList<Integer> ans = new ArrayList<>();
-        ans = 
+        ans = twoSum(arr, 9);
     }
 }
