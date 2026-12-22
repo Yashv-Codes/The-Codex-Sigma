@@ -48,7 +48,7 @@ public class AssignmentHashmap {
                     min = Math.min(min, curr.hd - 1);
                 }
                 if(curr.node.right != null){
-                    q.add(new Info(curr.hd + 1, curr.node.right));
+                    q.add(new Info(curr.node.right, curr.hd + 1));
                     max = Math.max(max, curr.hd + 1);
                 }
             }
