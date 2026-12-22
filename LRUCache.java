@@ -36,7 +36,7 @@ public class LRUCache {
             remove(map.get(key)); // remove old node
         
         if (map.size() == capacity) 
-            remove(tail.prev);    // evict least recently used
+            remove(tail.prev);    // least recently used
         
         insertFront(new Node(key, value));
     }
