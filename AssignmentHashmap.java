@@ -96,8 +96,7 @@ public class AssignmentHashmap {
         //     }
         // }
         
-        // Max heap, add 
-        PriorityQueue<Character> pq = new PriorityQueue<>((a, b) -> map.get(b) - map.get(a));
+        PriorityQueue<Character> pq = new PriorityQueue<>((a, b) -> map.get(b) - map.get(a)); // Max heap
         pq.addAll(map.keySet());
 
         StringBuilder sb = new StringBuilder("");
