@@ -8,4 +8,8 @@ public class AssignmentHashmap {
             this.data = data;
         }
     }
+
+    static class Info{
+        Node 
+    }
 }
