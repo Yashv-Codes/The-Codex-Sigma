@@ -21,6 +21,6 @@ public class AssignmentHashmap {
 
     public static void topView(Node root){
         HashMap<Node,Integer> hm = new HashMap<>();
-        Queue<Node
+        Queue<Info> q = new Queue<>();
     }
 }
