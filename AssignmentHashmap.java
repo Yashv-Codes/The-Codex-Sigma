@@ -40,7 +40,7 @@ public class AssignmentHashmap {
                     q.add(null);
             }
             else{
-                map.put(curr.hd, curr.node); // No 
+                map.put(curr.hd, curr.node); // No containsKey check 
 
                 if(curr.node.left != null){
                     q.add(new Info(curr.node.left, curr.hd - 1));
