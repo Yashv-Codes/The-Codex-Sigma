@@ -40,7 +40,7 @@ public class AssignmentHashmap {
                     q.add(null);
             }
             else{
-                map.put(curr.hd, curr.node); // No containsKey check 
+                map.put(curr.hd, curr.node); // No containsKey check like we did in topView
 
                 if(curr.node.left != null){
                     q.add(new Info(curr.node.left, curr.hd - 1));
