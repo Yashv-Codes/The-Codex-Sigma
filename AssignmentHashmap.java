@@ -42,7 +42,7 @@ public class AssignmentHashmap {
                     map.put(curr.node, curr.hd);
                 }
                 if(curr.node.left != null){
-                    map.put()
+                    map.put(curr.node.left, )
                 }
             }
         }
