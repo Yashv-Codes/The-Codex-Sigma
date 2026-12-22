@@ -89,7 +89,7 @@ public class AssignmentHashmap {
 
         StringBuilder sb = new StringBuilder("");
         while(!pq.isEmpty()){
-            
+            char ch = pq.poll();
         }
     }
 
