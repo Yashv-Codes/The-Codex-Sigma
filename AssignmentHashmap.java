@@ -42,11 +42,11 @@ public class AssignmentHashmap {
                     map.put(curr.node, curr.hd);
                 }
                 if(curr.node.left != null){
-                    map.put(curr.hd - 1, curr.node.left,);
+                    map.put(curr.hd - 1, curr.node.left);
                     min = Math.min(min, curr.hd - 1);
                 }
                 if(curr.node.right != null){
-                    map.put(curr.node.right, curr.hd + 1);
+                    map.put(curr.hd + 1);
                     max = Math.max(max, curr.hd + 1);
                 }
             }
