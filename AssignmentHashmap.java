@@ -78,7 +78,8 @@ public class AssignmentHashmap {
         }
         return ans; // no pair exists
     }
-
+    
+    // Q3 : Sort by Frequency
     public static String sortbyFreq(String str) {
         HashMap<Character, Integer> map = new HashMap<>();
         for (int i = 0; i < str.length(); i++) {
