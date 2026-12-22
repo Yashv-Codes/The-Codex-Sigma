@@ -47,6 +47,7 @@ public class AssignmentHashmap {
                 }
                 if(curr.node.right != null){
                     map.put(curr.node.right, curr.hd + 1);
+                    max = Math.max(max, curr.hd + 1);
                 }
             }
         }
