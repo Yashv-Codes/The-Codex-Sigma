@@ -52,6 +52,8 @@ public class AssignmentHashmap {
             }
         }
 
-        for(int i=m)
+        for(int i=min; i<=max; i++){
+            System.out.print(map.get(i).data+" ");
+        }
     }
 }
