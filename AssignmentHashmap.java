@@ -71,7 +71,10 @@ public class AssignmentHashmap {
                 ans.add(i);
                 return ans;
             }
+
+            map.put(arr[i], i);
         }
+        return ans;
     }
     
     public static void main(String[] args){
