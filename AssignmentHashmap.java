@@ -63,7 +63,13 @@ public class AssignmentHashmap {
         HashMap<Integer,Integer> map = new HashMap<>();
         ArrayList<Integer> ans = new ArrayList<>();
         
-        for(int i=0; i<arr.length; i++)
+        for(int i=0; i<arr.length; i++){
+            int diff = target - arr[i];
+
+            if(map.containsKey(diff)){
+                a
+            }
+        }
     }
     
     public static void main(String[] args){
