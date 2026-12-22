@@ -69,10 +69,10 @@ public class AssignmentHashmap {
             if(map.containsKey(diff)){
                 ans.add(map.get(diff));  // idx of earlier element
                 ans.add(i);  // idx of curr element
-                return ans;  // 
+                return ans;  // found pair, stop here
             }
 
-            map.put(arr[i], i);
+            map.put(arr[i], i); // 
         }
         return ans;
     }
