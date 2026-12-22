@@ -99,6 +99,6 @@ public class AssignmentHashmap {
     }
 
     public static void main(String[] args){
-        System.out.println()
+        System.out.println(sortbyFreq("tree"));
     }
 }
