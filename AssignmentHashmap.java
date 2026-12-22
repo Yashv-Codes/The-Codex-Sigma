@@ -63,18 +63,8 @@ public class AssignmentHashmap {
         HashMap<Integer,Integer> map = new HashMap<>();
         ArrayList<Integer> ans = new ArrayList<>();
 
-        int sum = 0;
-        for(int i=0; i<arr.length; i++){
-            sum += arr[i];
-
-            if(map.containsKey(sum - target))
-                ans.add(map.get(sum));
-
-            map.put(sum, map.getOrDefault(sum, 0) + 1);
-        }
-        return ans;
     }
-
+    
     public static void main(String[] args){
         int arr[] = {2, 7, 11, 15};
         ArrayList<Integer> ans = twoSum(arr, 9);
