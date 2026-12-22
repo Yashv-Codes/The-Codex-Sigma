@@ -69,7 +69,7 @@ public class AssignmentHashmap {
             if(map.containsKey(diff)){
                 ans.add(map.get(diff));
                 ans.add(i);
-                
+                return ans;
             }
         }
     }
