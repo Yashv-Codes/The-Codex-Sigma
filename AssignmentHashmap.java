@@ -41,6 +41,9 @@ public class AssignmentHashmap {
                 if(!map.containsKey(curr.hd)){
                     map.put(curr.node, curr.hd);
                 }
+                if(curr.node.left != null){
+                    map.put()
+                }
             }
         }
     }
