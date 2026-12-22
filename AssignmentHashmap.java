@@ -78,7 +78,7 @@ public class AssignmentHashmap {
     }
     
     public static String sortbyFreq(String str){
-        HashMap<
+        HashMap<Character,Integer> map = new HashMap<>();
 
     }
 
