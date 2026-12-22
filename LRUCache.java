@@ -33,7 +33,7 @@ public class LRUCache {
 
     public void put(int key, int value) {
         if (map.containsKey(key)) 
-            remove(map.get(key)); // remove old node
+            remove(map.get(key)); // old node
         
         if (map.size() == capacity) 
             remove(tail.prev);    // least recently used
