@@ -77,6 +77,7 @@ public class AssignmentHashmap {
 
     public static void main(String[] args){
         int arr[] = {2, 7, 11, 15};
-        Arraylist<Integer> ans = new ArrayList<>();
+        ArrayList<Integer> ans = new ArrayList<>();
+        ans = 
     }
 }
