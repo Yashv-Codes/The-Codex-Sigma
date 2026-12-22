@@ -40,9 +40,8 @@ public class AssignmentHashmap {
                     q.add(null);
             }
             else{
-                if(!map.containsKey(curr.hd)){
-                    map.put(curr.hd, curr.node);
-                }
+                 map.put(curr.hd, curr.node);
+                 
                 if(curr.node.left != null){
                     q.add(new Info(curr.node.left, curr.hd - 1));
                     min = Math.min(min, curr.hd - 1);
