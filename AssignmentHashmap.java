@@ -13,6 +13,9 @@ public class AssignmentHashmap {
         Node node;
         int hd;
 
-        public Info(Node node)
+        public Info(Node node, int hd){
+            this.node = node;
+            this.hd = hd;
+        }
     }
 }
