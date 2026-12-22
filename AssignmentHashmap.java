@@ -26,6 +26,8 @@ public class AssignmentHashmap {
         q.add(new Info(root, 0));
         q.add(null);
 
+        int min = 
+
         while(!q.isEmpty()){
             Info curr = q.remove();
             if(curr == null){
