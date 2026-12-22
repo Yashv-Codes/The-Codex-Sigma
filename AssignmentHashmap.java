@@ -77,8 +77,8 @@ public class AssignmentHashmap {
 
     public static void main(String[] args){
         int arr[] = {2, 7, 11, 15};
-        ArrayList<Integer> ans = new ArrayList<>();
-        ans = twoSum(arr, 9);
+        ArrayList<Integer> ans = twoSum(arr, 9);
+        
         for(int i=0; i<ans.size(); i++){
             System.out.print(ans.get(i)+" ");
         }
