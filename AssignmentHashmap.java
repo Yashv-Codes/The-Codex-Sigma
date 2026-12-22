@@ -68,7 +68,7 @@ public class AssignmentHashmap {
             sum += arr[i];
 
             if(map.containsKey(sum - target))
-                ans.add(map.get(sum))
+                ans.add(map.get(sum));
         }
     }
 
