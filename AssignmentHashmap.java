@@ -56,4 +56,8 @@ public class AssignmentHashmap {
             System.out.print(map.get(i).data+" ");
         }
     }
+
+    public static void main(String[] args){
+        Node root = new Node()
+    }
 }
