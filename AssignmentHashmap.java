@@ -59,7 +59,8 @@ public class AssignmentHashmap {
             System.out.print(map.get(i).data + " ");
         }
     }
-
+    
+    
     public static ArrayList<Integer> twoSum(int[] arr, int target) {
         HashMap<Integer, Integer> map = new HashMap<>();
         ArrayList<Integer> ans = new ArrayList<>();
