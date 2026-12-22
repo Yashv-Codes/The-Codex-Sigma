@@ -22,7 +22,8 @@ public class LRUCache {
     }
 
     public int get(int key) {
-        if (!map.containsKey(key)) return -1;
+        if (!map.containsKey(key)) 
+            return -1;
 
         Node node = map.get(key);
         remove(node);
