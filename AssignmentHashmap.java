@@ -22,5 +22,7 @@ public class AssignmentHashmap {
     public static void topView(Node root){
         HashMap<Node,Integer> hm = new HashMap<>();
         Queue<Info> q = new LinkedList<>();
+
+        q.add(new Info())
     }
 }
