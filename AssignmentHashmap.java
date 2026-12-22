@@ -70,8 +70,9 @@ public class AssignmentHashmap {
             if(map.containsKey(sum - target))
                 ans.add(map.get(sum));
 
-            map.put(sum, map.getorDefault(sum, 0) + 1);
+            map.put(sum, map.getOrDefault(sum, 0) + 1);
         }
+        return ans;
     }
 
     public static void main(String[] args){
