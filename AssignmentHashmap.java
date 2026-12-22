@@ -67,7 +67,8 @@ public class AssignmentHashmap {
             int diff = target - arr[i];
 
             if(map.containsKey(diff)){
-                ans.add(map.get(diff))
+                ans.add(map.get(diff));
+                ans.add(map.)
             }
         }
     }
