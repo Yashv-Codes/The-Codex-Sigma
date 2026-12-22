@@ -24,5 +24,6 @@ public class AssignmentHashmap {
         Queue<Info> q = new LinkedList<>();
 
         q.add(new Info(root, 0));
+        q.add(null);
     }
 }
