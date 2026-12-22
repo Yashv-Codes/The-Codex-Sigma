@@ -20,6 +20,6 @@ public class AssignmentHashmap {
     }
 
     public static void topView(Node root){
-        HashMap<Node,Integer>
+        HashMap<Node,Integer> hm = new HashMap<>();
     }
 }
