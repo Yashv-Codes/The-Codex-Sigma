@@ -58,6 +58,8 @@ public class AssignmentHashmap {
     }
 
     public static void main(String[] args){
-        Node root = new Node()
+        Node root = new Node(1);
+        root.left = new Node(2);
+        root.right = 
     }
 }
