@@ -92,7 +92,7 @@ public class AssignmentHashmap {
             char ch = pq.poll();
             int count = map.get(ch);
             for(int i=0; i<count; i++){
-                sb.append()
+                sb.append(ch);
             }
         }
     }
