@@ -40,8 +40,8 @@ public class AssignmentHashmap {
                     q.add(null);
             }
             else{
-                 map.put(curr.hd, curr.node);
-                 
+                map.put(curr.hd, curr.node);
+
                 if(curr.node.left != null){
                     q.add(new Info(curr.node.left, curr.hd - 1));
                     min = Math.min(min, curr.hd - 1);
@@ -66,6 +66,6 @@ public class AssignmentHashmap {
         root.left.right.right = new Node(5);
         root.left.right.right.right = new Node(6);
 
-        topView(root);
+        BottomView(root);
     }
 }
