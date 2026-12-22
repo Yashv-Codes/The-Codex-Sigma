@@ -95,7 +95,8 @@ public class AssignmentHashmap {
         //         sb.append(ch);
         //     }
         // }
-
+        
+        // Max heap, add 
         PriorityQueue<Character> pq = new PriorityQueue<>((a, b) -> map.get(b) - map.get(a));
         pq.addAll(map.keySet());
 
