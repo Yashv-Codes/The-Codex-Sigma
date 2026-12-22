@@ -74,7 +74,7 @@ public class AssignmentHashmap {
 
             map.put(arr[i], i); // add curr element and its idx
         }
-        return ans; // 
+        return ans; // no pair exists
     }
     
     public static void main(String[] args){
