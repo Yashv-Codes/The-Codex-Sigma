@@ -66,8 +66,8 @@ public class LRUCache {
         System.out.println(cache.get(2)); 
         cache.put(4, 4);                
         System.out.println(cache.get(1)); 
-        System.out.println(cache.get(3)); // returns 3
-        System.out.println(cache.get(4)); // returns 4
+        System.out.println(cache.get(3)); 
+        System.out.println(cache.get(4)); 
     }
 }
-}
+
