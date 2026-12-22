@@ -60,7 +60,8 @@ public class AssignmentHashmap {
     }
 
     public static List<Integer> twoSum(int[] arr, int target){
-        HashMap<Integer,Integer> 
+        HashMap<Integer,Integer> map = new HashMap<>();
+        
     }
 
     public static void main(String[] args){
