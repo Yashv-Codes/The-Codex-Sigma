@@ -65,6 +65,6 @@ public class AssignmentHashmap {
         root.right.right = new Node(5);
         root.right.right.right = new Node(6);
 
-        
+        topView(root);
     }
 }
