@@ -20,7 +20,7 @@ public class AssignmentHashmap {
     }
 
     public static void topView(Node root){
-        HashMap<Node,Integer> map = new HashMap<>();
+        HashMap<Integer, Node> map = new HashMap<>();
         Queue<Info> q = new LinkedList<>();
 
         q.add(new Info(root, 0));
@@ -39,7 +39,7 @@ public class AssignmentHashmap {
             }
             else{
                 if(!map.containsKey(curr.hd)){
-                    map.put(curr.node, curr.hd);
+                    map.put(curr.node, curr.hd, curr.node);
                 }
                 if(curr.node.left != null){
                     map.put(curr.hd - 1, curr.node.left);
