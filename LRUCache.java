@@ -3,7 +3,7 @@ public class LRUCache {
     class Node {
         int key, value;
         Node prev, next;
-        
+
         Node(int key, int value) {
             this.key = key;
             this.value = value;
@@ -40,14 +40,14 @@ public class LRUCache {
         insertFront(new Node(key, value));
     }
 
-    // Helper 1: remove node from both map and DLL
+    // remove node from both map and DLL
     private void remove(Node node) {
         map.remove(node.key);
         node.prev.next = node.next;
         node.next.prev = node.prev;
     }
 
-    // Helper 2: insert node right after dummy head and add to map
+    // insert node right after dummy head and add to map
     private void insertFront(Node node) {
         map.put(node.key, node);
         node.next = head.next;
