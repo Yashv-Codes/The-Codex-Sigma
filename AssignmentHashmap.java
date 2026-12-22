@@ -61,7 +61,7 @@ public class AssignmentHashmap {
 
     public static ArrayList<Integer> twoSum(int[] arr, int target){
         HashMap<Integer,Integer> map = new HashMap<>();
-        List<Integer> ans = new ArrayList<>();
+        ArrayList<Integer> ans = new ArrayList<>();
 
         int sum = 0;
         for(int i=0; i<arr.length; i++){
