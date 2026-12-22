@@ -39,6 +39,7 @@ public class AssignmentHashmap {
                 else
                     q.add(null);
             }
+
             else{
                 map.put(curr.hd, curr.node); // No containsKey check like we did in topView
 
@@ -46,6 +47,7 @@ public class AssignmentHashmap {
                     q.add(new Info(curr.node.left, curr.hd - 1));
                     min = Math.min(min, curr.hd - 1);
                 }
+                
                 if(curr.node.right != null){
                     q.add(new Info(curr.node.right, curr.hd + 1));
                     max = Math.max(max, curr.hd + 1);
