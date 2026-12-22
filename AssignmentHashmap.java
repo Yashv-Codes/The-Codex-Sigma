@@ -84,7 +84,7 @@ public class AssignmentHashmap {
             map.put(s, map.getOrDefault(s, 0) + 1);
         }
 
-        PriorityQueue<Character> pq = new PriorityQueue<>((a, b) -> )
+        PriorityQueue<Character> pq = new PriorityQueue<>((a, b) -> map.get(b) - map.get(a));
     }
 
     public static void main(String[] args){
