@@ -30,7 +30,10 @@ public class Tries {
             int idx = key.charAt(i) - 'a';
             if(curr.children[idx] == null)
                 return false;
+
+            curr = curr.children[idx];
         }
+        return 
     }
 
     public static void main(String[] args){
