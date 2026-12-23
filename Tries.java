@@ -55,7 +55,7 @@ public class Tries {
         for(int i=0; i<words.length; i++){
             insert(words[i]);
         }
-        String key = "ilikesamsung";
+        String key = "ilikeice";
         System.out.println(wordBreak(key));
     }
 }
