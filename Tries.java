@@ -27,7 +27,7 @@ public class Tries {
     public static void main(String[] args){
         String[] words = {"the", "a", "there", "their", "any", "thee"};
         for(int i=0; i<words.length; i++){
-            insert(words[i]
+            insert(words[i]);
         }
     }
 }
