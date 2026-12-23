@@ -85,5 +85,7 @@ public class Tries {
             String suffix = str.substring(i);
             insert(suffix);
         }
+
+        System.out.println(countNodes(root));
     }
 }
