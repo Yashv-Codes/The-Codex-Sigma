@@ -15,7 +15,7 @@ public class Tries {
     public static void insert(String word){
         Node curr = root;
         for(int lvl=0; lvl<word.length(); lvl++){
-            
+            int idx = 
         }
     }
 }
