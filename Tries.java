@@ -70,6 +70,7 @@ public class Tries {
         // suffix -> insert in trie
         for (int i = 0; i < str.length(); i++) {
             String suffix = str.substring(i);
+            insert(suffix);
         }
     }
 }
