@@ -68,6 +68,8 @@ public class Tries {
     String str = "ababa";
 
     // suffix -> insert in trie
-    for(int i=0; i<26; i++)
+    for(int i=0; i<str.length(); i++){
+        
+    }
     }
 }
