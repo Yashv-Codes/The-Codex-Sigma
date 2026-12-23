@@ -41,7 +41,7 @@ public class Tries {
     // PROBLEM
     public static boolean wordBreak(String key){
         for(int i=1; i<key.length(); i++){
-            if(search(key.substring(0, i)))
+            if(search(key.substring(0, i)) && wordBreak)
         }
     }
 
