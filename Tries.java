@@ -25,7 +25,10 @@ public class Tries {
     }
 
     public static boolean search(String key){
-        Node 
+        Node curr = root;
+        for(int i=0; i<key.length(); i++){
+            
+        }
     }
 
     public static void main(String[] args){
