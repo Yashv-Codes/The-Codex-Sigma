@@ -19,7 +19,7 @@ public class Tries {
             if(curr.children[idx] == null)
                 curr.children[idx] = new Node();
 
-            curr = 
+            curr = curr.children[idx];
         }
     }
 }
