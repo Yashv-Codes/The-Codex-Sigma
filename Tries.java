@@ -67,7 +67,6 @@ public class Tries {
         for(int i=0; i<words.length; i++){
             insert(words[i]);
         }
-        String key = "ilikeice";
-        System.out.println(wordBreak(key));
+        System.out.println("app");
     }
 }
