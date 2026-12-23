@@ -21,5 +21,6 @@ public class Tries {
 
             curr = curr.children[idx];
         }
+        curr.eow = true;
     }
 }
