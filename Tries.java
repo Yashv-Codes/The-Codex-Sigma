@@ -25,6 +25,6 @@ public class Tries {
     }
 
     public static void main(String[] args){
-        int[] words = {"the", "a", }
+        String[] words = {"the", "a", "there"}
     }
 }
