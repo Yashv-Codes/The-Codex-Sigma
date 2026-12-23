@@ -12,5 +12,7 @@ public class Tries {
     
     static Node root = new Node();
 
-    public static void insert()
+    public static void insert(String word){
+        
+    }
 }
