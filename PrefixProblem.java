@@ -21,7 +21,7 @@ public class PrefixProblem {
 
             if (curr.children[idx] == null) 
                 curr.children[idx] = new Node();
-            
+
             else 
                 curr.children[idx].freq++; // Shared path -> increment freq
             
@@ -35,7 +35,6 @@ public class PrefixProblem {
         if (root == null) 
             return;
         
-
         if (root.freq == 1) {
             System.out.println(ans);
             return;
