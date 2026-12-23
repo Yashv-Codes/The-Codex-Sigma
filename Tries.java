@@ -1,5 +1,5 @@
 public class Tries {
     static class Node{
-        Node[] childern
+        Node[] children = new 
     }
 }
