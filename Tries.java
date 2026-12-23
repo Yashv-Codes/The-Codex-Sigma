@@ -53,7 +53,9 @@ public class Tries {
     // PROBLEM
     public static boolean startsWith(String prefix){
         Node curr = root;
-        for(int i=0; i<prefix.length())
+        for(int i=0; i<prefix.length(); i++){
+            
+        }
     }
 
     public static void main(String[] args){
