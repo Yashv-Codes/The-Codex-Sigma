@@ -69,6 +69,6 @@ public class Tries {
         for(int i=0; i<words.length; i++){
             insert(words[i]);
         }
-        System.out.println(startsWith("app"));
+        System.out.println(startsWith("thor"));
     }
 }
