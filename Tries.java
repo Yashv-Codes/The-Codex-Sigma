@@ -45,6 +45,6 @@ public class Tries {
         }
 
         System.out.println(search("thee"));
-        System.out.println(search("thro"))
+        System.out.println(search("thor"));
     }
 }
