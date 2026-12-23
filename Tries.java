@@ -13,6 +13,9 @@ public class Tries {
     static Node root = new Node();
 
     public static void insert(String word){
-        
+        Node curr = root;
+        for(int lvl=0; lvl<word.length(); lvl++){
+            
+        }
     }
 }
