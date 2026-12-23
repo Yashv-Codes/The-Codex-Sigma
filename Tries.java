@@ -66,6 +66,10 @@ public class Tries {
 
     // Unique Substr
     public static int countNodes(Node root){
+        if(root == null)
+            return 0;
+
+        int count = 0;
         
     }
 
