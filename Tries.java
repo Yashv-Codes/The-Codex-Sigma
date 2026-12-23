@@ -63,7 +63,7 @@ public class Tries {
     }
 
     public static void main(String[] args){
-        String[] words = {""};
+        String[] words = {"app", "apple", "man", "mango"};
         for(int i=0; i<words.length; i++){
             insert(words[i]);
         }
