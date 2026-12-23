@@ -17,6 +17,7 @@ public class Tries {
         for(int lvl=0; lvl<word.length(); lvl++){
             int idx = word.charAt(lvl) - 'a';
             if(curr.children[idx] == null)
+                curr.children
         }
     }
 }
