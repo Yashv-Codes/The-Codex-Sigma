@@ -1,23 +1,23 @@
 public class Tries {
-    static class Node{
+    static class Node {
         Node[] children = new Node[26];
         boolean eow = false;
 
-        public Node(){
-            for(int i=0; i<26; i++){
+        public Node() {
+            for (int i = 0; i < 26; i++) {
                 children[i] = null;
             }
         }
     }
-    
+
     static Node root = new Node();
 
-    public static void insert(String word){ // O(L)
+    public static void insert(String word) { // O(L)
         Node curr = root;
-        for(int lvl=0; lvl<word.length(); lvl++){
+        for (int lvl = 0; lvl < word.length(); lvl++) {
             int idx = word.charAt(lvl) - 'a';
 
-            if(curr.children[idx] == null)
+            if (curr.children[idx] == null)
                 curr.children[idx] = new Node();
 
             curr = curr.children[idx];
@@ -25,12 +25,12 @@ public class Tries {
         curr.eow = true;
     }
 
-    public static boolean search(String key){
+    public static boolean search(String key) {
         Node curr = root;
-        for(int i=0; i<key.length(); i++){
+        for (int i = 0; i < key.length(); i++) {
             int idx = key.charAt(i) - 'a';
 
-            if(curr.children[idx] == null)
+            if (curr.children[idx] == null)
                 return false;
 
             curr = curr.children[idx];
@@ -39,24 +39,24 @@ public class Tries {
     }
 
     // PROBLEM
-    public static boolean wordBreak(String key){
-        if(key.length() == 0)
+    public static boolean wordBreak(String key) {
+        if (key.length() == 0)
             return true; // entire string matched
 
-        for(int i=1; i<=key.length(); i++){
-            if(search(key.substring(0, i)) && wordBreak(key.substring(i)))
+        for (int i = 1; i <= key.length(); i++) {
+            if (search(key.substring(0, i)) && wordBreak(key.substring(i)))
                 return true;
         }
         return false;
     }
 
     // PROBLEM
-    public static boolean startsWith(String prefix){
+    public static boolean startsWith(String prefix) {
         Node curr = root;
-        for(int i=0; i<prefix.length(); i++){
+        for (int i = 0; i < prefix.length(); i++) {
             int idx = prefix.charAt(i) - 'a';
 
-            if(curr.children[idx] == null)
+            if (curr.children[idx] == null)
                 return false;
 
             curr = curr.children[idx];
@@ -64,12 +64,12 @@ public class Tries {
         return true;
     }
 
-    public static void main(String[] args){
-    String str = "ababa";
+    public static void main(String[] args) {
+        String str = "ababa";
 
-    // suffix -> insert in trie
-    for(int i=0; i<str.length(); i++){
-        String suffix = str.substring(i);
-    }
+        // suffix -> insert in trie
+        for (int i = 0; i < str.length(); i++) {
+            String suffix = str.substring(i);
+        }
     }
 }
