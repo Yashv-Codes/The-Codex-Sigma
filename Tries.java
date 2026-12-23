@@ -16,7 +16,7 @@ public class Tries {
         Node curr = root;
         for(int lvl=0; lvl<word.length(); lvl++){
             int idx = word.charAt(lvl) - 'a';
-            if()
+            if(curr.chilren[idx])
         }
     }
 }
