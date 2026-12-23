@@ -65,7 +65,7 @@ public class Tries {
     }
 
     // Unique Substr
-    
+    public static int countNodes()
 
     public static void main(String[] args) {
         String str = "ababa";
