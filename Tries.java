@@ -65,10 +65,6 @@ public class Tries {
     }
 
     public static void main(String[] args){
-        String[] words = {"app", "apple", "man", "mango"};
-        for(int i=0; i<words.length; i++){
-            insert(words[i]);
-        }
-        System.out.println(startsWith("thor"));
+       String str = "ababa";
     }
 }
