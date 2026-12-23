@@ -39,7 +39,7 @@ public class Tries {
     }
 
     // PROBLEM
-    
+    public static boolean wordBreak
 
     public static void main(String[] args){
         String[] words = {"the", "a", "there", "their", "any", "thee"};
