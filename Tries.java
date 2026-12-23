@@ -74,7 +74,7 @@ public class Tries {
             if(root.children[i] != null)
                 count += countNodes(root.children[i]);
         }
-        return count + 1; 
+        return count + 1; // 
     }
 
     public static void main(String[] args) {
