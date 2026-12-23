@@ -9,5 +9,6 @@ public class Tries {
             }
         }
     }
-
+    
+    static Node root = new Node();
 }
