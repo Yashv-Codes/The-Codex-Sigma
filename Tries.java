@@ -38,7 +38,8 @@ public class Tries {
         return curr.eow == true;
     }
 
-    // 
+    // PROBLEM
+    
 
     public static void main(String[] args){
         String[] words = {"the", "a", "there", "their", "any", "thee"};
