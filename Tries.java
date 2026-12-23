@@ -50,6 +50,8 @@ public class Tries {
         return false;
     }
 
+    // PROBLEM
+
     public static void main(String[] args){
         String[] words = {"i", "like", "sam", "samsung", "mobile", "ice"};
         for(int i=0; i<words.length; i++){
