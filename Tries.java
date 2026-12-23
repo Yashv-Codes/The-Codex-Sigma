@@ -54,6 +54,7 @@ public class Tries {
     public static boolean startsWith(String prefix){
         Node curr = root;
         for(int i=0; i<prefix.length(); i++){
+            int idx = prefix.charAt(i) - 'a';
             
         }
     }
