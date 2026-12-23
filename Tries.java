@@ -5,7 +5,7 @@ public class Tries {
 
         Node(){
             for(int i=0; i<26; i++){
-                childern[i] = null;
+                children[i] = null;
             }
         }
     }
