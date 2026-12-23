@@ -18,11 +18,11 @@ public class PrefixProblem {
         Node curr = root;
         for (int i = 0; i < word.length(); i++) {
             int idx = word.charAt(i) - 'a';
-            if (curr.children[idx] == null) {
+            if (curr.children[idx] == null) 
                 curr.children[idx] = new Node();
-            } else {
+            else 
                 curr.children[idx].freq++; // Shared path -> increment freq
-            }
+            
             curr = curr.children[idx];
         }
         curr.eow = true;
@@ -30,9 +30,9 @@ public class PrefixProblem {
 
     // DFS approach to print shortest unique prefix for all words
     public static void findPrefix(Node root, String ans) {
-        if (root == null) {
+        if (root == null) 
             return;
-        }
+        
 
         if (root.freq == 1) {
             System.out.println(ans);
