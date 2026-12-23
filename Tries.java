@@ -40,7 +40,9 @@ public class Tries {
 
     // PROBLEM
     public static boolean wordBreak(String key){
-        
+        for(int i=1; i<key.length(); i++){
+            if(search)
+        }
     }
 
     public static void main(String[] args){
