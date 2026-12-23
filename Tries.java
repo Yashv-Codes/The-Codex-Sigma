@@ -23,4 +23,8 @@ public class Tries {
         }
         curr.eow = true;
     }
+
+    public static void main(String[] args){
+        int[] words = {"the", "a", }
+    }
 }
