@@ -58,6 +58,8 @@ public class Tries {
 
             if(curr.children[idx] == null)
                 return false;
+
+            curr = curr.children[idx];
         }
         return true;
     }
