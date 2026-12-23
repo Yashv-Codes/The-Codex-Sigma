@@ -72,8 +72,9 @@ public class Tries {
         int count = 0;
         for(int i=0; i<26; i++){
             if(root.children[i] != null)
-                count += countNodes()
+                count += countNodes(root.children[i]);
         }
+        return count + 1; 
     }
 
     public static void main(String[] args) {
