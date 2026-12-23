@@ -16,7 +16,7 @@ public class Tries {
         Node curr = root;
         for(int lvl=0; lvl<word.length(); lvl++){
             int idx = word.charAt(lvl) - 'a';
-            
+
             if(curr.children[idx] == null)
                 curr.children[idx] = new Node();
 
@@ -43,5 +43,8 @@ public class Tries {
         for(int i=0; i<words.length; i++){
             insert(words[i]);
         }
+
+        System.out.println(search("thee"));
+        System.out.println(search("thro"))
     }
 }
