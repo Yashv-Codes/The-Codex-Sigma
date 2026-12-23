@@ -51,6 +51,9 @@ public class Tries {
     }
 
     // PROBLEM
+    public static boolean startsWith(String prefix){
+        
+    }
 
     public static void main(String[] args){
         String[] words = {"i", "like", "sam", "samsung", "mobile", "ice"};
