@@ -11,4 +11,6 @@ public class Tries {
     }
     
     static Node root = new Node();
+
+    public static void insert()
 }
