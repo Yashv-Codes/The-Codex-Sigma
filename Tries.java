@@ -44,6 +44,7 @@ public class Tries {
             if(search(key.substring(0, i)) && wordBreak(key.substring(i)))
                 return true;
         }
+        return false;
     }
 
     public static void main(String[] args){
