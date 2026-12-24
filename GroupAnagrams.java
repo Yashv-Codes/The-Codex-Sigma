@@ -30,7 +30,8 @@ public class GroupAnagrams {
         curr.eow = true;
         curr.data.add(word);
     }
-
+    
+    // walks the entire Trie and grabs every group marked with eow = true
     public static void collector(Node curr, List<List<String>> ans){
         if(curr == null)
             return;
