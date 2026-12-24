@@ -24,5 +24,7 @@ public class practice {
         curr.eow = true;
     }
 
-    public static void longestWord(Node root)
+    public static void longestWord(Node root, StringBuilder temp){
+        
+    }
 }
