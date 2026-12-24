@@ -1,5 +1,10 @@
 public class practice {
     static class Node{
-        Node children[]
+        Node children[] = new Node[26];
+        boolean eow = false;
+
+        public Node(){
+            for()
+        }
     }
 }
