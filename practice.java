@@ -55,6 +55,6 @@ public class practice {
     }
 
     public static void main(String[] args){
-        String[] words = {"w", "wo","wor","worl","world"};
+        String[] words = {"w", "wo", "wor", "worl", "world"};
     }
 }
