@@ -14,7 +14,7 @@ public class GroupAnagrams {
 
     static Node root = new Node();
     
-    // sorts the word, builds the path, drops original word in curr.data
+    // Sorts the word, builds the path, drops original word in curr.data
     public static void insert(String word){
         char[] chars = word.toCharArray();
         Arrays.sort(chars);
@@ -32,7 +32,7 @@ public class GroupAnagrams {
         curr.data.add(word);
     }
     
-    // walks the entire Trie and grabs every group marked with eow = true
+    // Walks the entire Trie and grabs every group marked with eow = true
     public static void collector(Node curr, List<List<String>> ans){
         if(curr == null)
             return;
