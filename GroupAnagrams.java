@@ -40,7 +40,7 @@ public class GroupAnagrams {
 
         for(int i=0; i<26; i++){
             if(curr.children[i] != null)
-                collector()
+                collector(curr.children[i], ans);
         }
     }
 
