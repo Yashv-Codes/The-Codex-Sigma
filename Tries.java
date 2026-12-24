@@ -106,7 +106,7 @@ public class Tries {
             insert(str);
         }
 
-        longestWord
+        longestWord(root, new StringBuilder(""));
     }
 
     public static void main(String[] args) {
