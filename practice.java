@@ -27,5 +27,9 @@ public class practice {
     public static void longestWord(Node root, StringBuilder temp){
         if(root == null)
             return;
+
+        for(int i=0; i<26; i++){
+            if(root.children[i])
+        }
     }
 }
