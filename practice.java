@@ -4,7 +4,9 @@ public class practice {
         boolean eow = false;
 
         public Node(){
-            for(int i : children){}
+            for(Node i : children){
+                
+            }
         }
     }
 }
