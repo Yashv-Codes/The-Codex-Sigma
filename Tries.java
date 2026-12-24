@@ -86,7 +86,9 @@ public class Tries {
 
         for(int i=0; i<26; i++){
             if(root.children[i] != null && root.eow == true){
-                char ch = (char)
+                char ch = (char) (i + 'a');
+                temp.append(ch);
+                
             }
         }
     }
