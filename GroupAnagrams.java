@@ -56,6 +56,7 @@ public class GroupAnagrams {
     }
 
     public static void main(String[] args){
-        String[] strs = {"eat", "tea", "nat", "tan", "bat", ""}
+        String[] strs = {"eat", "tea", "nat", "tan", "bat", "ate"};
+        System.out.println(group)
     }
 }
