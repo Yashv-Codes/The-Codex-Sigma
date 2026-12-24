@@ -15,6 +15,7 @@ public class GroupAnagrams {
     static Node root = new Node();
 
     public static void insert(String word){
+        char[] ch = word.toCharArray();
         
     }
 
