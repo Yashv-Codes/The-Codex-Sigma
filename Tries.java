@@ -77,7 +77,7 @@ public class Tries {
         return count + 1; // root node included
     }
 
-    // Longest Word with all prefixes
+    // Longest Word in Dictionary
     static String ans = "";
 
     public static void longestWord(Node root, StringBuilder temp) {
