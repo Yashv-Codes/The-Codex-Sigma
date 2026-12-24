@@ -54,4 +54,8 @@ public class GroupAnagrams {
         collector(root, ans);
         return ans;
     }
+
+    public static void main(String[] args){
+        String[] strs = {""}
+    }
 }
