@@ -112,5 +112,6 @@ public class Tries {
             insert(words[i]);
         }
         longestWord(root, new StringBuilder(""));
+        System.out.println(ans);
     }
 }
