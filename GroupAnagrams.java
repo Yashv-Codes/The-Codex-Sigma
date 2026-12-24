@@ -3,6 +3,8 @@ public class GroupAnagrams {
     static class Node{
         Node[] children = new Node[26];
         boolean eow = false;
-        A
+        List<String> data = new ArrayList<>();
+
+        public Node()
     }
 }
