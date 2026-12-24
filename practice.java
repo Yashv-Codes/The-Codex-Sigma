@@ -49,6 +49,8 @@ public class practice {
         for(String str : words){
             insert(str);
         }
-        
+
+        longestWord(root, new StringBuilder(""));
+        return ans;
     }
 }
