@@ -17,10 +17,10 @@ public class practice {
         Node curr = root;
         for (int i = 0; i < word.length(); i++) {
             int idx = word.charAt(i) - 'a';
-            if (curr.children[i] == null)
-                curr.children[i] = new Node();
+            if (curr.children[idx] == null)
+                curr.children[idx] = new Node();
 
-            curr = curr.children[i];
+            curr = curr.children[idx];
         }
         curr.eow = true;
     }
