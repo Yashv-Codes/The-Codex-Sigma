@@ -48,8 +48,7 @@ public class GroupAnagrams {
     
     // Inserts all words, collects all groups
     public static List<List<String>> group(String[] strs){
-        
-        root = new Node(); 
+        root = new Node(); // 
         for(String word : strs){
             insert(word);
         }
