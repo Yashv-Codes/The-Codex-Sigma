@@ -45,7 +45,7 @@ public class GroupAnagrams {
     }
 
     public static List<List<String>> group(String[] strs){
-        Node root = new Node();
+        root = new Node();
         for(String word : strs){
             insert(word);
         }
