@@ -108,8 +108,8 @@ public class Tries {
         // }
 
        String[] words = {"a", "banana", "ap", "app", "appl", "apply", "apple"};
-       for(int i=0; i<26; i++)
+       for(int i=0; i<26; i++){
         
-       
+       }
     }
 }
