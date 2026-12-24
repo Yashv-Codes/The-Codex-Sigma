@@ -29,10 +29,10 @@ public class practice {
             return;
 
         for(int i=0; i<26; i++){
-            char ch = (char)
-            if(root.children[i] != null && root.children[i].eow == true){
+            char ch = (char) (i + 'a');
+            if(root.children[i] != null && root.children[i].eow == true)
 
-            }
+            
         }
     }
 }
