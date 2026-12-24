@@ -21,5 +21,8 @@ public class practice {
 
             curr = curr.children[i];
         }
+        curr.eow = true;
     }
+
+    public static 
 }
