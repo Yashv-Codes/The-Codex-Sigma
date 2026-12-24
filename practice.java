@@ -35,6 +35,8 @@ public class practice {
 
             if(temp.length() > ans.length())
                 ans = temp.toString();
+
+            longestWord(curr.children[i])
         }
     }
 }
