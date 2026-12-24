@@ -48,7 +48,7 @@ public class GroupAnagrams {
     
     // Reset trie, inserts all words, collects all groups
     public static List<List<String>> group(String[] strs){
-        root = new Node();  
+        root = new Node();  // reset b/c if new arr passed then root will hold 
         for(String word : strs){
             insert(word);
         }
