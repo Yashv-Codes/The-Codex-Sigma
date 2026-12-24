@@ -99,7 +99,7 @@ public class Tries {
     }
 
     public static String findlongestWord(String[] words){
-        
+        root = new Node(); // reset to pas
     }
 
     public static void main(String[] args) {
