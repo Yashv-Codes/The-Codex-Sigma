@@ -1,6 +1,7 @@
 import java.util.*;
 public class GroupAnagrams {
     static class Node{
-        int[]
+        Node[] children = new Node[26];
+        boolean eoW = false;
     }
 }
