@@ -22,8 +22,11 @@ public class GroupAnagrams {
         for(char ch : chars){
             int idx = ch - 'a';
             if(curr.children[idx] == null)
-                curr.children[idx]
+                curr.children[idx] = new Node();
+
+            curr = curr.children[idx];
         }
+        
     }
 
     public static List<List<String>> group(String[] strs){
