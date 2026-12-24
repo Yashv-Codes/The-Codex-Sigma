@@ -93,7 +93,7 @@ public class Tries {
                     ans = temp.toString();
 
                 longestWord(root.children[i], temp);
-                temp.deleteCharAt(temp.length() - 1); // 
+                temp.deleteCharAt(temp.length() - 1); // Backtrack
             }
         }
     }
