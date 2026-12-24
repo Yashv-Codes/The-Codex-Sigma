@@ -36,7 +36,11 @@ public class GroupAnagrams {
             return;
 
         if(curr.eow)
-            ans.add(curr)
+            ans.add(curr.data);
+
+        for(int i=0; i<26; i++){
+            if(curr.children[i] != null)
+        }
     }
 
     public static List<List<String>> group(String[] strs){
