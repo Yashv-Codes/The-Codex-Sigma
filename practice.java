@@ -16,7 +16,7 @@ public class practice {
     public static void insert(String word){
         Node curr = root;
         for(int i=0; i<word.length(); i++){
-            if(children)
+            if(curr.children[i] == null)
         }
     }
 }
