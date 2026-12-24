@@ -111,7 +111,5 @@ public class Tries {
         for(int i=0; i<words.length; i++){
             insert(words[i]);
         }
-        longestWord(root, new StringBuilder(""));
-        System.out.println(ans);
-    }
-}
+        
+
