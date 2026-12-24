@@ -21,7 +21,8 @@ public class GroupAnagrams {
 
         for(char ch : chars){
             int idx = ch - 'a';
-            
+            if(curr.children[idx] == null)
+                curr.children[idx]
         }
     }
 
