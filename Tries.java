@@ -99,13 +99,13 @@ public class Tries {
     }
 
     public static void main(String[] args) {
-        String str = "ababa";
+        // String str = "ababa";
 
         // suffix -> insert in trie
-        for (int i = 0; i < str.length(); i++) {
-            String suffix = str.substring(i);
-            insert(suffix);
-        }
+        // for (int i = 0; i < str.length(); i++) {
+        //     String suffix = str.substring(i);
+        //     insert(suffix);
+        // }
 
         System.out.println(countNodes(root));
     }
