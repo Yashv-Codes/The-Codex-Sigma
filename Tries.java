@@ -120,6 +120,7 @@ public class Tries {
         // }
 
         String[] words = { "a", "banana", "ap", "app", "appl", "apply", "apple" };
+        System.out.println(findlongestWord())
     }
 }
 
