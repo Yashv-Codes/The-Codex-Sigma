@@ -14,5 +14,8 @@ public class GroupAnagrams {
 
     static Node root = new Node();
 
-    public static List<List<String>> group(String[] strs)
+    public static List<List<String>> group(String[] strs){
+        Node root = new Node();
+        insert()
+    }
 }
