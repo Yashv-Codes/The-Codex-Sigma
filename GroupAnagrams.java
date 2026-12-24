@@ -26,10 +26,12 @@ public class GroupAnagrams {
 
             curr = curr.children[idx];
         }
-        
+
         curr.eow = true;
         curr.data.add(word);
     }
+
+    public static void collector()
 
     public static List<List<String>> group(String[] strs){
         Node root = new Node();
