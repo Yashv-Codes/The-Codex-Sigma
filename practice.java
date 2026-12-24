@@ -17,6 +17,7 @@ public class practice {
         Node curr = root;
         for(int i=0; i<word.length(); i++){
             if(curr.children[i] == null)
+                curr = 
         }
     }
 }
