@@ -5,7 +5,7 @@ public class practice {
 
         public Node(){
             for(Node i : children){
-                
+                children[i] = null;
             }
         }
     }
