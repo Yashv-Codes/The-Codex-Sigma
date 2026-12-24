@@ -98,6 +98,8 @@ public class Tries {
         }
     }
 
+    public static 
+
     public static void main(String[] args) {
         // String str = "ababa";
 
@@ -109,7 +111,7 @@ public class Tries {
 
         String[] words = { "a", "banana", "ap", "app", "appl", "apply", "apple" };
     }
-    }
+}
 
         
 
