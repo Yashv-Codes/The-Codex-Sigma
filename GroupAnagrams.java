@@ -31,7 +31,9 @@ public class GroupAnagrams {
         curr.data.add(word);
     }
 
-    public static void collector(Node curr, List<List<String>> ans){}
+    public static void collector(Node curr, List<List<String>> ans){
+        
+    }
 
     public static List<List<String>> group(String[] strs){
         Node root = new Node();
@@ -40,7 +42,7 @@ public class GroupAnagrams {
         }
 
         List<List<String>> ans = new ArrayList<>();
-        dfs(root, ans);
+        collector(root, ans);
         return ans;
     }
 }
