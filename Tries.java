@@ -90,6 +90,7 @@ public class Tries {
                 temp.append(ch);
 
                 if(temp.length() > ans.length())
+                    ans = temp.toString();
             }
         }
     }
