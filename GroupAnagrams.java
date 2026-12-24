@@ -3,7 +3,7 @@ public class GroupAnagrams {
     static class Node{
         Node[] children = new Node[26];
         boolean eow = false;
-        List<String> data = new ArrayList<>(); // Stores original words that share this sorted path
+        List<String> data = new ArrayList<>(); // Stores original words that share same sorted path
 
         public Node(){
             for(int i=0; i<26; i++){
