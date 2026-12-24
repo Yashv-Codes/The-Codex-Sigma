@@ -88,7 +88,8 @@ public class Tries {
             if(root.children[i] != null && root.eow == true){
                 char ch = (char) (i + 'a');
                 temp.append(ch);
-                
+
+                if(temp.length() > ans.length())
             }
         }
     }
