@@ -18,6 +18,8 @@ public class practice {
         for(int i=0; i<word.length(); i++){
             if(curr.children[i] == null)
                 curr.children[i] = new Node();
+
+            curr = curr.children[i];
         }
     }
 }
