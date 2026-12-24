@@ -49,5 +49,6 @@ public class practice {
         for(String str : words){
             insert(str);
         }
+        
     }
 }
