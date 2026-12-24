@@ -15,7 +15,7 @@ public class practice {
 
     public static void insert(String word){
         for(int i=0; i<word.length(); i++){
-            if
+            if(children)
         }
     }
 }
