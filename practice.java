@@ -32,6 +32,8 @@ public class practice {
             char ch = (char) (i + 'a');
             if(root.children[i] != null && root.children[i].eow == true)
                 temp.append(ch);
+
+            if(temp)
         }
     }
 }
