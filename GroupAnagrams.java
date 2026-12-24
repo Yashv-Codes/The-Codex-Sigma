@@ -5,6 +5,10 @@ public class GroupAnagrams {
         boolean eow = false;
         List<String> data = new ArrayList<>();
 
-        public Node()
+        public Node(){
+            for(int i=0; i<26; i++){
+                children[i] = null;
+            }
+        }
     }
 }
