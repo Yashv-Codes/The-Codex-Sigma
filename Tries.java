@@ -86,7 +86,8 @@ public class Tries {
 
         for(int i=0; i<26; i++){
             char ch = (char) (i + 'a');
-            if(curr)
+            temp.append(ch);
+            if()
         }
     }
 
