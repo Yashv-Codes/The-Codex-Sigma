@@ -19,5 +19,9 @@ public class GroupAnagrams {
         for(String word : strs){
             insert(word);
         }
+
+        List<List<String>> ans = new ArrayList<>();
+        dfs(root, ans);
+        return ans;
     }
 }
