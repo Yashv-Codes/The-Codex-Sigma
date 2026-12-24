@@ -1,10 +1,10 @@
 public class practice {
-    static class Node{
+    static class Node {
         Node children[] = new Node[26];
         boolean eow = false;
 
-        public Node(){
-            for(int i=0; i<children.length; i++){
+        public Node() {
+            for (int i = 0; i < children.length; i++) {
                 children[i] = null;
             }
         }
@@ -13,10 +13,10 @@ public class practice {
     static Node root = new Node();
     static String ans = "";
 
-    public static void insert(String word){
+    public static void insert(String word) {
         Node curr = root;
-        for(int i=0; i<word.length(); i++){
-            if(curr.children[i] == null)
+        for (int i = 0; i < word.length(); i++) {
+            if (curr.children[i] == null)
                 curr.children[i] = new Node();
 
             curr = curr.children[i];
@@ -24,21 +24,21 @@ public class practice {
         curr.eow = true;
     }
 
-    public static void longestWord(Node root, StringBuilder temp){
-        if(root == null)
+    public static void longestWord(Node root, StringBuilder temp) {
+        if (root == null)
             return;
 
-        for(int i=0; i<26; i++){
+        for (int i = 0; i < 26; i++) {
             char ch = (char) (i + 'a');
-            if(root.children[i] != null && root.children[i].eow == true){
+            if (root.children[i] != null && root.children[i].eow == true) {
                 temp.append(ch);
 
-            if(temp.length() > ans.length())
-                ans = temp.toString();
+                if (temp.length() > ans.length())
+                    ans = temp.toString();
 
-            longestWord(root.children[i], temp);
-            temp.deleteCharAt(temp.length() - 1);
+                longestWord(root.children[i], temp);
+                temp.deleteCharAt(temp.length() - 1);
+            }
         }
-    }
     }
 }
