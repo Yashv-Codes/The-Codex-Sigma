@@ -54,5 +54,7 @@ public class practice {
         return ans;
     }
 
-    public static 
+    public static void main(String[] args){
+        
+    }
 }
