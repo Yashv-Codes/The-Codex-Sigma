@@ -13,7 +13,8 @@ public class GroupAnagrams {
     }
 
     static Node root = new Node();
-
+    
+    // sorts the word, builds the path, drops original word in curr.data
     public static void insert(String word){
         char[] chars = word.toCharArray();
         Arrays.sort(chars);
