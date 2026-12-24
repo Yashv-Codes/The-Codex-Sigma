@@ -15,11 +15,11 @@ public class GroupAnagrams {
     static Node root = new Node();
 
     public static void insert(String word){
-        char[] ch = word.toCharArray();
-        Arrays.sort(ch);
+        char[] chars = word.toCharArray();
+        Arrays.sort(chars);
         Node curr = root;
 
-        for
+        for(char c : char)
     }
 
     public static List<List<String>> group(String[] strs){
