@@ -25,6 +25,7 @@ public class practice {
     }
 
     public static void longestWord(Node root, StringBuilder temp){
-        
+        if(root == null)
+            return;
     }
 }
