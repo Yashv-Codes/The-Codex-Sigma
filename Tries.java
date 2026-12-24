@@ -107,6 +107,6 @@ public class Tries {
         //     insert(suffix);
         // }
 
-        System.out.println(countNodes(root));
+       String[] words = {''}
     }
 }
