@@ -98,7 +98,7 @@ public class Tries {
         }
     }
 
-    public static 
+    public static String findlongestWord(String[] strs)
 
     public static void main(String[] args) {
         // String str = "ababa";
