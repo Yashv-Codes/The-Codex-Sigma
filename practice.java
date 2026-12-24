@@ -33,7 +33,7 @@ public class practice {
             if(root.children[i] != null && root.children[i].eow == true)
                 temp.append(ch);
 
-            if(temp)
+            if(temp.length() > ans.length())
         }
     }
 }
