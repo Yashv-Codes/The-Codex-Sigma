@@ -85,7 +85,9 @@ public class Tries {
             return ;
 
         for(int i=0; i<26; i++){
-            if(root.children[i] != null && root.eow == true)
+            if(root.children[i] != null && root.eow == true){
+                char ch = (char)
+            }
         }
     }
 
