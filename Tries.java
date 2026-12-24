@@ -111,5 +111,6 @@ public class Tries {
         for(int i=0; i<words.length; i++){
             insert(words[i]);
         }
+        System.out.println(longestWord())
     }
 }
