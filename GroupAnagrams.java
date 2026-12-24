@@ -26,6 +26,7 @@ public class GroupAnagrams {
 
             curr = curr.children[idx];
         }
+        
         curr.eow = true;
         curr.data.add(word);
     }
