@@ -16,6 +16,8 @@ public class GroupAnagrams {
 
     public static List<List<String>> group(String[] strs){
         Node root = new Node();
-        
+        for(String str : strs){
+            
+        }
     }
 }
