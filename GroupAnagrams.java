@@ -36,7 +36,7 @@ public class GroupAnagrams {
             return;
 
         if(curr.eow)
-            collector
+            ans.add(curr)
     }
 
     public static List<List<String>> group(String[] strs){
