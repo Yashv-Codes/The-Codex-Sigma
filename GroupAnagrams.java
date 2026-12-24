@@ -19,7 +19,9 @@ public class GroupAnagrams {
         Arrays.sort(chars);
         Node curr = root;
 
-        for(char c : char)
+        for(char c : chars){
+            int idx = 
+        }
     }
 
     public static List<List<String>> group(String[] strs){
