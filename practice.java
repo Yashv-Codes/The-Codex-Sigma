@@ -9,4 +9,7 @@ public class practice {
             }
         }
     }
+
+    static Node root = new Node();
+    static String ans = "";
 }
