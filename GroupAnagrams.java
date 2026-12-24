@@ -46,7 +46,7 @@ public class GroupAnagrams {
         }
     }
     
-    // inserts all words, collects all groups
+    // Reset trie, inserts all words, collects all groups
     public static List<List<String>> group(String[] strs){
         root = new Node();  
         for(String word : strs){
