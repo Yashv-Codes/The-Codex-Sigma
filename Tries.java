@@ -65,13 +65,13 @@ public class Tries {
     }
 
     // Unique Substr
-    public static int countNodes(Node root){
-        if(root == null)
+    public static int countNodes(Node root) {
+        if (root == null)
             return 0;
 
         int count = 0;
-        for(int i=0; i<26; i++){
-            if(root.children[i] != null)
+        for (int i = 0; i < 26; i++) {
+            if (root.children[i] != null)
                 count += countNodes(root.children[i]);
         }
         return count + 1; // root node included
@@ -80,16 +80,16 @@ public class Tries {
     // Longest Word with all prefixes
     static String ans = "";
 
-    public static void longestWord(Node root, StringBuilder temp){
-        if(root == null)
-            return ;
+    public static void longestWord(Node root, StringBuilder temp) {
+        if (root == null)
+            return;
 
-        for(int i=0; i<26; i++){
-            if(root.children[i] != null && root.eow == true){
+        for (int i = 0; i < 26; i++) {
+            if (root.children[i] != null && root.eow == true) {
                 char ch = (char) (i + 'a');
                 temp.append(ch);
 
-                if(temp.length() > ans.length())
+                if (temp.length() > ans.length())
                     ans = temp.toString();
 
                 longestWord(root.children[i], temp);
@@ -103,13 +103,13 @@ public class Tries {
 
         // suffix -> insert in trie
         // for (int i = 0; i < str.length(); i++) {
-        //     String suffix = str.substring(i);
-        //     insert(suffix);
+        // String suffix = str.substring(i);
+        // insert(suffix);
         // }
 
-       String[] words = {"a", "banana", "ap", "app", "appl", "apply", "apple"};
-       for(int i=0; i<26; i++){
-        
-       }
+        String[] words = { "a", "banana", "ap", "app", "appl", "apply", "apple" };
+        for (int i = 0; i < words.length; i++) {
+
+        }
     }
 }
