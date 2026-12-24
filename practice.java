@@ -24,5 +24,5 @@ public class practice {
         curr.eow = true;
     }
 
-    public static 
+    public static void longestWord()
 }
