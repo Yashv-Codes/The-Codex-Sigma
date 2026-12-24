@@ -17,7 +17,11 @@ public class GroupAnagrams {
     public static void insert(String word){
         char[] ch = word.toCharArray();
         Arrays.sort(ch);
-        String sortedWord = new String()
+        String sortedWord = new String(ch);
+
+        for(int i=0; i<sortedWord.length(); i++){
+            
+        }
     }
 
     public static List<List<String>> group(String[] strs){
