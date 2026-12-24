@@ -43,6 +43,11 @@ public class practice {
     }
 
     public static String findlongestWord(String[] words){
-        
+        root = new Node();
+        ans = "";
+
+        for(String str : words){
+            insert(str);
+        }
     }
 }
