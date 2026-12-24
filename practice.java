@@ -14,6 +14,8 @@ public class practice {
     static String ans = "";
 
     public static void insert(String word){
-        
+        for(int i=0; i<word.length(); i++){
+            if
+        }
     }
 }
