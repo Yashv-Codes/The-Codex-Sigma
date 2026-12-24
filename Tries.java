@@ -77,7 +77,8 @@ public class Tries {
         return count + 1; // root node included
     }
 
-    // 
+    // Longest Word with all prefixes
+    static 
 
     public static void main(String[] args) {
         String str = "ababa";
