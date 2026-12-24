@@ -107,6 +107,7 @@ public class Tries {
         //     insert(suffix);
         // }
 
-       String[] words = {''}
+       String[] words = {"a", "banana", "ap", "app", "appl", "apply", "apple"};
+       
     }
 }
