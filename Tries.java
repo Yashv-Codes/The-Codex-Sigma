@@ -89,7 +89,7 @@ public class Tries {
                 char ch = (char) (i + 'a');
                 temp.append(ch);
 
-                if (temp.length() > ans.length()) // to remember longest word and avoi
+                if (temp.length() > ans.length()) // to remember longest word and avoid get overwritten
                     ans = temp.toString();
 
                 longestWord(root.children[i], temp);
