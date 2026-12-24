@@ -31,6 +31,7 @@ public class practice {
         for(int i=0; i<26; i++){
             char ch = (char) (i + 'a');
             if(root.children[i] != null && root.children[i].eow == true)
+                temp.append(ch);
         }
     }
 }
