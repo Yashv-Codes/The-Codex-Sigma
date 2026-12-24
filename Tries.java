@@ -80,7 +80,9 @@ public class Tries {
     // Longest Word with all prefixes
     static String ans = "";
 
-    public static void longestWord()
+    public static void longestWord(Node root, StringBuilder temp){
+        
+    }
 
     public static void main(String[] args) {
         String str = "ababa";
