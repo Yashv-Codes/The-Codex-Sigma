@@ -32,7 +32,11 @@ public class GroupAnagrams {
     }
 
     public static void collector(Node curr, List<List<String>> ans){
-        
+        if(curr == null)
+            return;
+
+        if(curr.eow)
+            collector
     }
 
     public static List<List<String>> group(String[] strs){
