@@ -91,6 +91,9 @@ public class Tries {
 
                 if(temp.length() > ans.length())
                     ans = temp.toString();
+
+                longestWord(root.children[i], temp);
+                
             }
         }
     }
