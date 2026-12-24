@@ -56,5 +56,6 @@ public class practice {
 
     public static void main(String[] args){
         String[] words = {"w", "wo", "wor", "worl", "world"};
+        System.out.println(findlongestWord(words));
     }
 }
