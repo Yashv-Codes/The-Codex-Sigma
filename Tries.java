@@ -78,7 +78,7 @@ public class Tries {
     }
 
     // Longest Word with all prefixes
-    static 
+    static String ans = "";
 
     public static void main(String[] args) {
         String str = "ababa";
