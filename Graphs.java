@@ -32,12 +32,12 @@ public class Graphs {
             }
         }
     }
-
+    
+    
     public static void main(String[] args){
         int V = 5; // vertex
 
         // int[] arr = new arr[];
-        @SuppressWarnings("unchecked")
         ArrayList<Edge>[] graph = new ArrayList[V]; // arr is null
 
         for(int i=0; i<V; i++){
