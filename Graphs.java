@@ -33,7 +33,7 @@ public class Graphs {
         }
     }
 
-    public static void dfs()
+    public static void dfs(ArrayList)
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
