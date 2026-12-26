@@ -47,7 +47,7 @@ public class Graphs {
         for(int i=0; i<graph[curr].size(); i++){ // neighbours
             Edge e = graph[curr].get(i);
             if(!vis[e.dest])
-                dfs(graph, e.dest, vis);
+                dfsUtil(graph, e.dest, vis);
         }
     }
 
