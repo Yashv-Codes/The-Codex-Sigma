@@ -14,6 +14,8 @@ public class Graphs {
     public static void bfs(ArrayList<Edge>[] graph){
         Queue<Integer> q = new LinkedList<>();
         boolean[] vis = new boolean[graph.length];
+
+        q.add(0); // st from src v
     }
 
     public static void main(String[] args){
