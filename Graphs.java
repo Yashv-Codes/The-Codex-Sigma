@@ -22,6 +22,9 @@ public class Graphs {
 
             if(!vis[curr]){
                 System.out.print(curr+" ");
+                vis[curr] = true;
+
+                
             }
         }
     }
