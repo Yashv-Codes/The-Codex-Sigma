@@ -24,7 +24,7 @@ public class Graphs {
                 System.out.print(curr+" ");
                 vis[curr] = true;
 
-                
+                // Add all nrighbourse to queue
             }
         }
     }
