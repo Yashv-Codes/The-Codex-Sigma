@@ -15,7 +15,7 @@ public class Graphs {
 
         // int[] arr = new arr[];
         @SuppressWarnings("unchecked")
-        ArrayList<Edge>[] graph = new ArrayList[V]; // everything is null
+        ArrayList<Edge>[] graph = new ArrayList[V]; // arr is null
 
         for(int i=0; i<V; i++){
             graph[i] = new ArrayList<>();
