@@ -45,7 +45,7 @@ public class Graphs {
         }
     }
 
-    public static boolean hasPath(ArrayList<Edge>[] graph)
+    public static boolean hasPath(ArrayList<Edge>[] graph, int src, int dest, )
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
