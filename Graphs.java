@@ -33,7 +33,15 @@ public class Graphs {
         }
     }
 
-    public static void dfs(ArrayList<Edge>[] graph, int curr, )
+    public static void dfs(ArrayList<Edge>[] graph, int curr, boolean[] vis){
+        // visit
+        System.out.print(curr+" ");
+        vis[curr] = true;
+
+        for(int i=0; i<graph[curr].size(); i++){
+            
+        }
+    }
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
