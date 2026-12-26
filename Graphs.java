@@ -13,7 +13,10 @@ public class Graphs {
 
     public static void bfs(ArrayList<Integer>[] graph){
         boolean[] vis = new boolean[graph.length];
-        
+        for(int i=0; i<graph.length; i++){
+            if(!vis[i])
+                bfsUtil
+        }
     }
 
     public static void bfsUtil(ArrayList<Edge>[] graph, boolean[] vis){ // O(v + e)
