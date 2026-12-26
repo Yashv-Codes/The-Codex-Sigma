@@ -39,6 +39,8 @@ public class Graphs {
         }
     }
 
+    public static void dfs()
+
     public static void dfsUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis){ // O(v + e)
         // visit
         System.out.print(curr+" ");
