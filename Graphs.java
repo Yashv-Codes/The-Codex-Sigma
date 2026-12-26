@@ -32,6 +32,8 @@ public class Graphs {
             }
         }
     }
+
+    public static void dfs()
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
