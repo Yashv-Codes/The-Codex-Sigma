@@ -76,7 +76,7 @@ public class Graphs {
         // 4 vertex
         graph[4].add(new Edge(4, 2, 2));
 
-        dfs(graph);
+        dfs(graph, 0, new boolean[V]);
 
         // 2's neighbours
         // for(int i=0; i<graph[2].size(); i++){
