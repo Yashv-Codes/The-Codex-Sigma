@@ -52,7 +52,8 @@ public class Graphs {
         vis[src] = true;
 
         for(int i=0; i<graph[src].size(); i++){
-            Edge e = 
+            Edge e = graph[src].get(i);
+            
         }
     }
     
