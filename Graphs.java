@@ -33,12 +33,12 @@ public class Graphs {
         }
     }
 
-    public static void dfs(ArrayList<Edge>[] graph, int curr, boolean[] vis){
+    public static void dfs(ArrayList<Edge>[] graph, int curr, boolean[] vis){ // O(v + e)
         // visit
         System.out.print(curr+" ");
         vis[curr] = true;
 
-        for(int i=0; i<graph[curr].size(); i++){
+        for(int i=0; i<graph[curr].size(); i++){ // neighbours
             Edge e = graph[curr].get(i);
             if(!vis[e.dest])
                 dfs(graph, e.dest, vis);
