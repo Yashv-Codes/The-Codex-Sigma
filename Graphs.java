@@ -33,7 +33,7 @@ public class Graphs {
         }
     }
 
-    public static void dfs(ArrayList)
+    public static void dfs(ArrayList<Edge>[] graph, int curr, )
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
