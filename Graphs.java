@@ -41,7 +41,7 @@ public class Graphs {
         for(int i=0; i<graph[curr].size(); i++){
             Edge e = graph[curr].get(i);
             if(!vis[e.dest])
-                dfs(graph, 0)
+                dfs(graph, e.dest, vis);
         }
     }
     
