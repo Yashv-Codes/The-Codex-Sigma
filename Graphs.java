@@ -44,6 +44,8 @@ public class Graphs {
                 dfs(graph, e.dest, vis);
         }
     }
+
+    public static boolean hasPath(ArrayList<Edge>[] graph)
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
