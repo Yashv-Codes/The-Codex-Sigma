@@ -48,6 +48,8 @@ public class Graphs {
     public static boolean hasPath(ArrayList<Edge>[] graph, int src, int dest, boolean[] vis){
         if(src == dest)
             return true;
+
+        vis[]
     }
     
     @SuppressWarnings("unchecked")
