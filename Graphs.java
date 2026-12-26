@@ -91,7 +91,7 @@ public class Graphs {
         // 4 vertex
         graph[4].add(new Edge(4, 2, 2));
 
-        dfs(graph, 0, new boolean[V]);
+        System.out.println(hasPath(graph, 0, 5, ))
 
         // 2's neighbours
         // for(int i=0; i<graph[2].size(); i++){
