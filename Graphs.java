@@ -25,6 +25,9 @@ public class Graphs {
                 vis[curr] = true;
 
                 // Add all neighbours of curr to queue
+                for(int i=0; i<graph[curr].size(); i++){
+                    Edge e = graph[curr].get(i);
+                }
             }
         }
     }
