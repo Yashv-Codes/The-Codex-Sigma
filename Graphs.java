@@ -1,4 +1,5 @@
 import java.util.*;
+
 public class Graphs {
     static class Edge{
         int src, dest, wt;
@@ -11,6 +12,7 @@ public class Graphs {
     }
 
     public static void bfs(ArrayList<Edge>[] graph){
+        Queue<Integer> q = new LinkedList<>();
         
     }
 
