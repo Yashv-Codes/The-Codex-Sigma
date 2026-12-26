@@ -93,7 +93,7 @@ public class Graphs {
 
         System.out.println(hasPath(graph, 0, 5, new boolean[V]));
 
-        // 2's neighbours
+        // print Neighbours
         // for(int i=0; i<graph[2].size(); i++){
         //     Edge e = graph[2].get(i); // src, dest, wt
         //     System.out.print(e.dest+" ");
