@@ -10,6 +10,8 @@ public class Graphs {
         }
     }
 
+    public static void bfs(ArrayList<Edge> [])
+
     public static void main(String[] args){
         int V = 5; // vertex
 
