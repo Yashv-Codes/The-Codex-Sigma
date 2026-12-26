@@ -39,7 +39,7 @@ public class Graphs {
         }
     }
 
-    public static void dfs(ArrayList<Edge>[] graph, int curr, boolean[] vis){ // O(v + e)
+    public static void dfsUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis){ // O(v + e)
         // visit
         System.out.print(curr+" ");
         vis[curr] = true;
