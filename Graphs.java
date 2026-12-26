@@ -41,7 +41,9 @@ public class Graphs {
 
     public static void dfs(ArrayList<Edge>[] graph){
         boolean[] vis = new boolean[graph.length];
-        for(int i=)
+        for(int i=0; i<graph.length; i++){
+            
+        }
     }
 
     public static void dfsUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis){ // O(v + e)
