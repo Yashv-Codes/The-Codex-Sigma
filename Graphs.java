@@ -49,7 +49,9 @@ public class Graphs {
         if(src == dest)
             return true;
 
-        vis[]
+        vis[src] = true;
+
+        for(int i=0; i<graph[src].size(); i++)
     }
     
     @SuppressWarnings("unchecked")
