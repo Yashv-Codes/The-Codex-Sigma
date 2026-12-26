@@ -27,6 +27,7 @@ public class Graphs {
                 // Add all neighbours of curr to queue
                 for(int i=0; i<graph[curr].size(); i++){
                     Edge e = graph[curr].get(i);
+                    q.add(e.dest);
                 }
             }
         }
@@ -64,9 +65,9 @@ public class Graphs {
         graph[4].add(new Edge(4, 2, 2));
 
         // 2's neighbours
-        for(int i=0; i<graph[2].size(); i++){
-            Edge e = graph[2].get(i); // src, dest, wt
-            System.out.print(e.dest+" ");
-        }
+        // for(int i=0; i<graph[2].size(); i++){
+        //     Edge e = graph[2].get(i); // src, dest, wt
+        //     System.out.print(e.dest+" ");
+        // }
     }
 }
