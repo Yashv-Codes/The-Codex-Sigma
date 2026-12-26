@@ -39,7 +39,7 @@ public class Graphs {
         }
     }
 
-    public static void dfs()
+    public static void dfs(ArrayList<Edge>[] graph)
 
     public static void dfsUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis){ // O(v + e)
         // visit
