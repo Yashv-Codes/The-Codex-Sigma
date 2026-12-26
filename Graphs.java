@@ -11,7 +11,7 @@ public class Graphs {
         }
     }
 
-    public static void bfs(ArrayList<Edge>[] graph){
+    public static void bfs(ArrayList<Edge>[] graph){ // O(v + e)
         Queue<Integer> q = new LinkedList<>();
         boolean[] vis = new boolean[graph.length];
 
