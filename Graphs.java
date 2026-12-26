@@ -17,7 +17,9 @@ public class Graphs {
 
         q.add(0); // st from src vertex 0
 
-        while(!q.isEmpty()){}
+        while(!q.isEmpty()){
+            int curr = q.remove();
+        }
     }
 
     public static void main(String[] args){
