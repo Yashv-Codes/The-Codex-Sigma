@@ -57,6 +57,7 @@ public class Graphs {
             if(!vis[e.dest] && hasPath(graph, e.dest, dest, vis))
                 return true;
         }
+        return false;
     }
     
     @SuppressWarnings("unchecked")
