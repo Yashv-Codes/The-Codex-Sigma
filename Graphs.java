@@ -33,7 +33,7 @@ public class Graphs {
         }
     }
     
-    
+    @SuppressWarnings("unchecked")
     public static void main(String[] args){
         int V = 5; // vertex
 
