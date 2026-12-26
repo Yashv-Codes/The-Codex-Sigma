@@ -19,6 +19,8 @@ public class Graphs {
 
         while(!q.isEmpty()){
             int curr = q.remove();
+
+            if(!vis[curr])
         }
     }
 
