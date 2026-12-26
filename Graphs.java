@@ -16,6 +16,8 @@ public class Graphs {
         boolean[] vis = new boolean[graph.length];
 
         q.add(0); // st from src vertex 0
+
+        while(!q.isEmpty()){}
     }
 
     public static void main(String[] args){
