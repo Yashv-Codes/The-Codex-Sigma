@@ -18,7 +18,7 @@ public class Graphs {
         ArrayList<Edge>[] graph = new ArrayList[V]; // arr is null
 
         for(int i=0; i<V; i++){
-            graph[i] = new ArrayList<>();
+            graph[i] = new ArrayList<>(); // now 
         }
 
         // 0 vertex
