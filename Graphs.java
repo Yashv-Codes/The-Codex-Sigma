@@ -53,7 +53,9 @@ public class Graphs {
 
         for(int i=0; i<graph[src].size(); i++){
             Edge e = graph[src].get(i);
-            
+            // neighbr -> e.dest
+            if(!vis[e.dest] && hasPath(graph, e.dest, dest, vis))
+                return true;
         }
     }
     
