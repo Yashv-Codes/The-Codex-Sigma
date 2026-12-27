@@ -51,7 +51,7 @@ public class CycleDetectGraph {
         for (int i = 0; i < graph[curr].size(); i++) {
             Edge e = graph[curr].get(i);
 
-            // Case 1: neighbor not visited -> recurse
+            // Case 1: neighbor not visited -> call DFS
             if (!vis[e.dest]) {
                 if (detectCycleUtil(graph, vis, e.dest, curr)) {
                     return true;
