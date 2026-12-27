@@ -8,7 +8,7 @@ public class practice {
         for(int i=0; i<s.length(); i++){
             char c = s.charAt(i);
 
-            if(!map.containsKey())
+            if(!map.containsKey(c))
         }
     }
 }
