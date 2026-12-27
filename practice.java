@@ -4,6 +4,6 @@ public class practice {
         String s = "aabc";
         String t = "baca";
 
-        HashMap<Character, Queue<Integer>>
+        HashMap<Character, Queue<Integer>> hm = new HashMap<>();
     }
 }
