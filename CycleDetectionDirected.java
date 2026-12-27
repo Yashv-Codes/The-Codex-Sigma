@@ -45,7 +45,7 @@ public class CycleDetectionDirected {
         for (int i = 0; i < graph[curr].size(); i++) {
             Edge e = graph[curr].get(i);
 
-            // Neighbor is already in the current recursion path -> CYCLE!
+            // Neighbor is already in the curr call stack -> CYCLE!
             if (stack[e.dest]) {
                 return true;
             }
