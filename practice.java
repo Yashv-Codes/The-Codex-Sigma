@@ -7,6 +7,8 @@ public class practice {
         HashMap<Character, Queue<Integer>> hm = new HashMap<>();
         for(int i=0; i<s.length(); i++){
             char c = s.charAt(i);
+
+            if(!map.containsKey())
         }
     }
 }
