@@ -55,7 +55,7 @@ public class CycleDetectionDirected {
             }
         }
 
-        stack[curr] = false; // Backtrack: remove curr from active path
+        stack[curr] = false; // Backtrack
         return false;
     }
 
