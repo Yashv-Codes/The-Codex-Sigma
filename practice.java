@@ -5,6 +5,8 @@ public class practice {
         String t = "baca";
 
         HashMap<Character, Queue<Integer>> hm = new HashMap<>();
-        for(int i=0; i<)
+        for(int i=0; i<s.length(); i++){
+            char c = 
+        }
     }
 }
