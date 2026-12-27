@@ -53,9 +53,8 @@ public class CycleDetectGraph {
 
             // Case 1: neighbor not visited -> DFS call
             if (!vis[e.dest]) {
-                if (detectCycleUtil(graph, vis, e.dest, curr)) {
+                if (detectCycleUtil(graph, vis, e.dest, curr)) 
                     return true;
-                }
             }
 
             // Case 2: neighbor visited AND it's not my parent -> CYCLE!
