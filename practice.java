@@ -14,6 +14,8 @@ public class practice {
             map.get(c).add(i);
         }
 
-        for(int i=0; i<t.length(); i++)
+        for(int i=0; i<t.length(); i++){
+            char ch = t.charAt(i);
+        }
     }
 }
