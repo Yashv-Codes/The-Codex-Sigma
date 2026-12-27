@@ -74,6 +74,6 @@ public class CycleDetectGraph {
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
 
-        System.out.println(detectCycle(graph)); // Output: true
+        System.out.println(detectCycle(graph)); 
     }
 }
