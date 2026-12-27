@@ -40,7 +40,6 @@ public class CycleDetectGraph {
             if (!vis[i]) {
                 if (detectCycleUtil(graph, vis, i, -1)) 
                     return true;
-                
             }
         }
         return false;
