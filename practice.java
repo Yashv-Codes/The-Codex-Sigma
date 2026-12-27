@@ -1,4 +1,6 @@
 import java.util.*;
 public class practice {
-    public 
+    public static void main(String[] args){
+        
+    }
 }
