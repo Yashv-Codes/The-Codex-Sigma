@@ -57,10 +57,11 @@ public class CycleDetectGraph {
                     return true;
                 }
             }
+
             // Case 2: neighbor visited AND it's not my parent -> CYCLE!
-            else if (e.dest != par) {
+            else if (e.dest != par) 
                 return true;
-            }
+            
             // Case 3: neighbor visited AND it IS my parent -> ignore
         }
 
