@@ -62,7 +62,7 @@ public class BipartiteGraph {
                         else if (col[e.dest] == col[curr]) {
                             return false;
                         }
-                        // Case 3: neighbor has the opposite color -> continue
+                        // Case 3: neighbor has the opposite color -> ignore
                     }
                 }
             }
@@ -77,6 +77,6 @@ public class BipartiteGraph {
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
 
-        System.out.println(isBipartite(graph)); // Output: false
+        System.out.println(isBipartite(graph));
     }
 }
