@@ -13,11 +13,11 @@ public class practice {
 
             map.get(c).add(i);
         }
-
+        int mindiff = 0;
         for(int i=0; i<t.length(); i++){
             char ch = t.charAt(i);
             int idx = map.get(ch).remove();
-            
+
         }
     }
 }
