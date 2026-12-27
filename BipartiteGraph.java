@@ -46,7 +46,7 @@ public class BipartiteGraph {
                 q.add(i);
                 col[i] = 0; // Color 0 (e.g., yellow)
 
-                while (!q.isEmpty()) {
+                while (!q.isEmpty()) { // BFS approach
                     int curr = q.remove();
 
                     for (int j = 0; j < graph[curr].size(); j++) {
