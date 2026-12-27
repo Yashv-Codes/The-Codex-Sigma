@@ -16,6 +16,7 @@ public class practice {
 
         for(int i=0; i<t.length(); i++){
             char ch = t.charAt(i);
+            int idx = 
         }
     }
 }
