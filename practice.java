@@ -19,5 +19,6 @@ public class practice {
             int idx = map.get(ch).remove();
             mindiff += Math.abs(idx - i);
         }
+        
     }
 }
