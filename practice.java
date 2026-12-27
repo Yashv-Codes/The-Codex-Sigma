@@ -9,6 +9,9 @@ public class practice {
             char c = s.charAt(i);
 
             if(!map.containsKey(c))
+                map.put(c, new LinkedList<>());
+
+            map.get(c).add(i);
         }
     }
 }
