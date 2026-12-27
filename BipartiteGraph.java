@@ -16,7 +16,7 @@ public class BipartiteGraph {
             graph[i] = new ArrayList<>();
         }
 
-        // Example: 5-node graph forming a cycle of odd length -> NOT bipartite
+        // 5-node graph forming a cycle of odd length -> NOT bipartite
         // (0 - 1 - 3 - 4 - 2 - 0)
         graph[0].add(new Edge(0, 1));
         graph[0].add(new Edge(0, 2));
