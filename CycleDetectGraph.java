@@ -37,7 +37,6 @@ public class CycleDetectGraph {
         boolean[] vis = new boolean[graph.length];
 
         for (int i = 0; i < graph.length; i++) {
-            
             if (!vis[i]) {
                 if (detectCycleUtil(graph, vis, i, -1)) 
                     return true;
