@@ -37,5 +37,7 @@ public class TopologicalSorting {
         }
     }
 
-    public static void topSortUtil()
+    public static void topSortUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis, Stack<Integer> s){
+        
+    }
 }
