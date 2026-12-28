@@ -65,7 +65,7 @@ public class DijkstraAlgorithm {
             if (!vis[curr.n]) {
                 vis[curr.n] = true;
 
-                // Relax all neighbors
+                // Update neighbor distances if a shorter path is found
                 for (int i = 0; i < graph[curr.n].size(); i++) {
                     Edge e = graph[curr.n].get(i);
                     int u = e.src;
@@ -94,6 +94,6 @@ public class DijkstraAlgorithm {
         createGraph(graph);
 
         int src = 0;
-        dijkstra(graph, src); // Output: 0 2 3 8 6 9
+        dijkstra(graph, src); 
     }
 }
