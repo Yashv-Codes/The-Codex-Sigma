@@ -43,7 +43,7 @@ public class TopologicalSorting {
         for(int i=0; i<graph[curr].size(); i++){
             Edge e = graph[curr].get(i);
             if(!vis[e.dest])
-                topSortUtil(graph, e.dest, )
+                topSortUtil(graph, e.dest, vis, s);
         }
     }
 }
