@@ -29,7 +29,7 @@ public class TopologicalSorting {
 
         for(int i=0; i<graph.length; i++){
             if(!vis[i])
-                top
+                topSortUtil(graph, curr, vis, s);
         }
     }
 }
