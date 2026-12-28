@@ -1,6 +1,10 @@
 import java.util.*;
 public class TopologicalSorting {
     static class Edge{
-        int 
+        int src, dest;
+
+        public Edge(int s, int d){
+            
+        }
     }
 }
