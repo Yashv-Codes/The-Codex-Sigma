@@ -50,5 +50,8 @@ public class TopologicalSorting {
         s.push(curr);
     }
 
-    
+    @SuppressWarnings("unchecked");
+    public static void main(String[] args){
+        ArrayList<Edge>[] graph = new ArrayList<>();
+    }
 }
