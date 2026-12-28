@@ -9,5 +9,7 @@ public class TopologicalSorting {
         }
     }
 
-    public static void createGraph(ArrayList[])
+    public static void createGraph(ArrayList<Edge>[] graph){
+        for(int i=0; i<graph.length)
+    }
 }
