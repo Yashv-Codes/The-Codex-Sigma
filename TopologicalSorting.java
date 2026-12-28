@@ -23,7 +23,7 @@ public class TopologicalSorting {
         graph[5].add(new Edge(5, 2));
     }
     
-    // DFS
+    // DFS APPROACH
     public static void topSort(ArrayList<Edge>[] graph){
         boolean[] vis = new boolean[graph.length];
         Stack<Integer> s = new Stack<>();
