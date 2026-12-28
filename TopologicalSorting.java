@@ -52,6 +52,7 @@ public class TopologicalSorting {
 
     @SuppressWarnings("unchecked");
     public static void main(String[] args){
-        ArrayList<Edge>[] graph = new ArrayList<>();
+        int V = 6;
+        ArrayList<Edge>[] graph = new ArrayList<>[V];
     }
 }
