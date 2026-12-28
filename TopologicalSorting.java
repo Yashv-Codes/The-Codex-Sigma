@@ -1,5 +1,5 @@
 import java.util.*;
-public class TopologicalSortDfs {
+public class TopologicalSorting {
     static class Edge{
         int src, dest;
 
