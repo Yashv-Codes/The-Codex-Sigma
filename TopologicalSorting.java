@@ -31,5 +31,9 @@ public class TopologicalSorting {
             if(!vis[i])
                 topSortUtil(graph, i, vis, s);
         }
+
+        while(!s.isEmpty()){
+            System.out.print(s.)
+        }
     }
 }
