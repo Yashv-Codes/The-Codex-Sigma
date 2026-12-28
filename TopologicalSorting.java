@@ -45,5 +45,8 @@ public class TopologicalSorting {
             if(!vis[e.dest])
                 topSortUtil(graph, e.dest, vis, s);
         }
+
+        // Push AFTER visiting all neighbors (dependencies)
+        s.push(curr);
     }
 }
