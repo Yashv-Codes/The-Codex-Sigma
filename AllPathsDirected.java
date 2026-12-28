@@ -32,7 +32,7 @@ public class AllPathsDirected {
             return;
         }
 
-        for (int i = 0; i < graph[src].size(); i++) {
+        for (int i = 0; i < graph[src].size(); i++) { // Neighbours
             Edge e = graph[src].get(i);
             printAllPath(graph, e.dest, dest, path + src + " -> ");
         }
