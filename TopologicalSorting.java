@@ -33,7 +33,7 @@ public class TopologicalSorting {
         }
 
         while(!s.isEmpty()){
-            System.out.print(s.)
+            System.out.print(s.pop()+" ");
         }
     }
 }
