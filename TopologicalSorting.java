@@ -22,4 +22,6 @@ public class TopologicalSorting {
         graph[5].add(new Edge(5, 0));
         graph[5].add(new Edge(5, 2));
     }
+
+    public static void topSort(ArrayList<Edge)
 }
