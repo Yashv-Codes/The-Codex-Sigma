@@ -120,7 +120,10 @@ public class practice {
         return false;
     }
 
-    public static boolean isbipartite(ArrayList<Edge>[] graph)
+    public static boolean isbipartite(ArrayList<Edge>[] graph){
+        int[] col = new int[graph.length];
+        
+    }
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
