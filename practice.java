@@ -105,6 +105,8 @@ public class practice {
             if(!vis[e.dest] && isCycleUtil(graph, e.dest, vis, stack))
                 return true;
         }
+        stack[curr] = false;
+        return false;
     }
 
     public static boolean isbipartite(ArrayList<Edge>[] graph) {
