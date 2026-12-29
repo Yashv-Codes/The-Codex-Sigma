@@ -2,7 +2,7 @@ import java.util.*;
 
 public class practice {
     static class Edge {
-        int src, dest;
+        int src, dest, wt;
 
         public Edge(int s, int d, int w) {
             this.src = s;
