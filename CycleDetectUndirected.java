@@ -52,10 +52,9 @@ public class CycleDetectUndirected {
             Edge e = graph[curr].get(i);
 
             // Case 1: neighbor not visited -> DFS call
-            if (!vis[e.dest] && detectCycleUtil(graph, vis, e.dest, curr)) {
-                
-                    return true;
-            }
+            if (!vis[e.dest] && detectCycleUtil(graph, vis, e.dest, curr)) 
+                return true;
+            
 
             // Case 2: neighbor visited AND it's not my parent -> CYCLE!
             else if (e.dest != par) 
