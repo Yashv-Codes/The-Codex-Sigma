@@ -102,7 +102,7 @@ public class practice {
             if(stack[e.dest] == true)
                 return true;
 
-            if(!vis[e.dest] && isCycleUtil)
+            if(!vis[e.dest] && isCycleUtil(graph, e.dest, vis, stack))
         }
     }
 
