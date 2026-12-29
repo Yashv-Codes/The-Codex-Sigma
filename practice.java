@@ -164,7 +164,7 @@ public class practice {
             if(!vis[e.dest])
                 topSortUtil(graph, e.dest, vis, s);
         }
-        stack.push()
+        s.push(curr);
     }
 
     @SuppressWarnings("unchecked")
