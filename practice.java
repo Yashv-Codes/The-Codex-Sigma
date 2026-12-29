@@ -33,7 +33,7 @@ public class practice {
         }
     }
 
-    public static void topSort(ArrayList<)
+    public static void topSort(ArrayList<Edge>[] graph)
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
