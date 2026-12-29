@@ -46,7 +46,7 @@ public class practice {
 
     public static void bfsUtil(ArrayList<Edge>[] graph, boolean[] vis, int src){
         Queue<Integer> q = new LinkedList<>();
-        q.add(0);
+        q.add(src);
         while(!q.isEmpty()){
             int curr = q.remove();
             if(!vis[curr]){
