@@ -25,6 +25,9 @@ public class practice {
             if(!vis[curr]){
                 System.out.print(curr+" ");
                 vis[curr] = true;
+            }
+
+            for(int i=0; i<graph[curr].size(); i++){
                 
             }
         }
