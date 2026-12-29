@@ -126,7 +126,9 @@ public class practice {
 
         Queue<Integer> q = new LinkedList<>();
         for(int i=0; i<graph.length; i++){
-            if(col[i] == -1)
+            if(col[i] == -1){
+                q.add()
+            }
         }
     }
     
