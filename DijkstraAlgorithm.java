@@ -61,12 +61,12 @@ public class DijkstraAlgorithm {
         while (!pq.isEmpty()) {
             Pair curr = pq.remove();
 
-            if (!vis[curr.n]) {
-                vis[curr.n] = true;
+            if (!vis[curr.node]) {
+                vis[curr.node] = true;
 
                 // Update neighbor distances if a shorter path is found
-                for (int i = 0; i < graph[curr.n].size(); i++) {
-                    Edge e = graph[curr.n].get(i);
+                for (int i = 0; i < graph[curr.node].size(); i++) {
+                    Edge e = graph[curr.node].get(i);
                     int u = e.src;
                     int v = e.dest;
                     int wt = e.wt;
