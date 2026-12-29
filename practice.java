@@ -93,7 +93,8 @@ public class practice {
     }
 
     public static boolean isCycleUtil(ArrayList<Edge>[] graph, int curr, boolean[]vis, boolean[] stack){
-
+        vis[curr] = true;
+        stack[curr] = true;
     }
 
     public static boolean isbipartite(ArrayList<Edge>[] graph) {
