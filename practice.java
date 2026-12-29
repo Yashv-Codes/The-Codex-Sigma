@@ -151,7 +151,7 @@ public class practice {
                 topSortUtil(graph, i, vis, s);
         }
         while(!s.isEmpty()){
-            System.out.print(s.remove()+" ");
+            System.out.print(s.pop()+" ");
         }
     }
 
