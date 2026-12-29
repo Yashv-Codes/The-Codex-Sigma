@@ -33,7 +33,9 @@ public class practice {
         }
     }
 
-    public static void topSort(ArrayList<Edge>[] graph)
+    public static void topSort(ArrayList<Edge>[] graph){
+        int[] indeg = new int[graph.length];
+    }
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
