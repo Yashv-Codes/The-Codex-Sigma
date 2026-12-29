@@ -8,7 +8,7 @@ public class practice {
             this.dest = d;
         }
     }
-    @SuppressWarnings("unchecked")
+    
     public static void createGraph(ArrayList<Edge>[] graph){
         for(int i=0; i<graph.length; i++){
             graph[i] = new ArrayList<>();
@@ -60,7 +60,8 @@ public class practice {
             }
         }
     }
-
+    
+    @SuppressWarnings("unchecked")
     public static void main(String[] args){
         int V = 7;
         ArrayList<Edge>[] graph = new ArrayList[V];
