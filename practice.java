@@ -148,8 +148,9 @@ public class practice {
 
         for(int i=0; i<graph.length; i++){
             if(!vis[i])
-                topSortUtil()
+                topSortUtil(graph, i, vis, s);
         }
+        while(!s.isEmpty())
     }
 
     @SuppressWarnings("unchecked")
