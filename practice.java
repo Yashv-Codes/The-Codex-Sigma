@@ -57,6 +57,7 @@ public class practice {
             Edge e = graph[src].get(i);
             allPath(graph, e.dest, dest, path+src, vis);
         }
+        vis[src] = false;
     }
     
     
