@@ -136,7 +136,9 @@ public class practice {
                 for(int j=0; j<graph[curr].size(); j++){
                     Edge e = graph[curr].get(i);
 
-                    if()
+                    if(col[e.dest] == -1){
+                        
+                    }
                 }
             }
         }
