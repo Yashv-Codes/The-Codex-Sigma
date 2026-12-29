@@ -50,9 +50,8 @@ public class DijkstraAlgorithm {
     public static void dijkstra(ArrayList<Edge>[] graph, int src) {
         int[] dist = new int[graph.length];
         for (int i = 0; i < graph.length; i++) {
-            if (i != src) {
+            if (i != src) 
                 dist[i] = Integer.MAX_VALUE; // infinity
-            }
         }
 
         boolean[] vis = new boolean[graph.length];
