@@ -119,6 +119,8 @@ public class practice {
         }
         return false;
     }
+
+    public static boolean isbipartite
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
