@@ -112,6 +112,7 @@ public class practice {
             Edge e = graph[curr].get(i);
 
             if(!vis[e.dest] && isCycleUtil(graph, vis, e.dest, curr))
+                return true;
         }
     }
     
