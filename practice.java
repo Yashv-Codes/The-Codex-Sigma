@@ -150,7 +150,9 @@ public class practice {
             if(!vis[i])
                 topSortUtil(graph, i, vis, s);
         }
-        while(!s.isEmpty())
+        while(!s.isEmpty()){
+            System.out.print(s.remove()+" ");
+        }
     }
 
     @SuppressWarnings("unchecked")
