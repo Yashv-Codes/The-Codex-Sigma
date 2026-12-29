@@ -61,7 +61,7 @@ public class practice {
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
-        int V = 6;
+        int V = 7;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
         allPath(graph, 0, 5, "");
