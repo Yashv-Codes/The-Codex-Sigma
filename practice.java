@@ -4,9 +4,10 @@ public class practice {
     static class Edge {
         int src, dest;
 
-        public Edge(int s, int d) {
+        public Edge(int s, int d, int w) {
             this.src = s;
             this.dest = d;
+            this.wt = w;
         }
     }
 
