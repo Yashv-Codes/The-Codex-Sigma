@@ -103,6 +103,7 @@ public class practice {
                 return true;
 
             if(!vis[e.dest] && isCycleUtil(graph, e.dest, vis, stack))
+                return true;
         }
     }
 
