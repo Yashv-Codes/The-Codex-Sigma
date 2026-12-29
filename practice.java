@@ -99,11 +99,13 @@ public class practice {
     public static boolean isCycle(ArrayList<Edge>[] graph){
         boolean[] vis = new boolean[graph.length];
         for(int i=0; i<graph.length; i++){
-            if(!vis[i] && isCycleUtil(graph, vis, i, par))
+            if(!vis[i] && isCycleUtil(graph, vis, i, -1))
                 return true;
         }
         return false;
     }
+
+    public s
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
