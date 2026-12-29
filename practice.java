@@ -156,7 +156,9 @@ public class practice {
     }
 
     public static void topSortUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis, Stack<Integer> s){
-        
+        vis[curr] = true;
+
+        for(int i=0; )
     }
 
     @SuppressWarnings("unchecked")
