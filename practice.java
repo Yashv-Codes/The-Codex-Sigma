@@ -21,7 +21,7 @@ public class practice {
         Queue<Integer> q = new LinkedList<>();
         q.add(0);
         while(!q.isEmpty()){
-            
+            Edge curr = q.remove();
         }
         
     }
