@@ -36,6 +36,7 @@ public class practice {
     public static void topSort(ArrayList<Edge>[] graph){
         int[] indeg = new int[graph.length];
         calcIndeg(graph, indeg);
+        Queue<Integer> q = new LinkedList<>();
     }
     
     @SuppressWarnings("unchecked")
