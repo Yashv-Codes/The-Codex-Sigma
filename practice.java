@@ -76,7 +76,7 @@ public class practice {
 
         for(int i=0; i<graph[curr].size(); i++){
             Edge e = graph[curr].get(i);
-            dfsUtil(graph, )
+            dfsUtil(graph, e.dest, vis);
         }
     }
     
@@ -85,6 +85,6 @@ public class practice {
         int V = 7;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
-        bfs(graph);
+        dfs(graph);
     }
 }
