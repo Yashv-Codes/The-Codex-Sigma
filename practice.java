@@ -25,6 +25,7 @@ public class practice {
             if(!vis[curr]){
                 System.out.print(curr+" ");
                 vis[curr] = true;
+                
             }
         }
         
