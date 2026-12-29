@@ -136,7 +136,7 @@ public class practice {
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
-        int V = 7;
+        int V = 4;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
         System.out.println(isbipartite(graph));
