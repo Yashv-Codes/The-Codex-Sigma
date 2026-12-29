@@ -73,6 +73,8 @@ public class practice {
     public static void dfsUtil(ArrayList<Edge>[] graph, int src, boolean[] vis){
         System.out.print(src+" ");
         vis[src] = true;
+
+        for(int i=0; i<graph[curr].size(); i++)
     }
     
     @SuppressWarnings("unchecked")
