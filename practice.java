@@ -131,7 +131,7 @@ public class practice {
                 col[i] = 0;
             }
             while(!q.isEmpty()){
-                
+                int curr = q.remove();
             }
         }
     }
