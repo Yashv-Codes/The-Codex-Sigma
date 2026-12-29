@@ -23,7 +23,8 @@ public class practice {
         graph[5].add(new Edge(5, 0));
         graph[5].add(new Edge(5, 2));
     }
-
+    
+    public static 
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
