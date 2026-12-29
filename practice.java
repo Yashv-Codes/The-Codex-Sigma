@@ -122,7 +122,7 @@ public class practice {
 
     public static boolean isbipartite(ArrayList<Edge>[] graph){
         int[] col = new int[graph.length];
-        
+        Arrays.fill(col, -1);
     }
     
     @SuppressWarnings("unchecked")
