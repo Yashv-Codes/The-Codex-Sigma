@@ -68,11 +68,12 @@ public class Graphs {
             Edge e = graph[src].get(i);
             // neighbr -> e.dest
 
-            if (!vis[e.dest]) {
-                if (hasPath(graph, e.dest, dest, vis)) {
-                    return true;
-                }
-            }
+            // if (!vis[e.dest]) {
+            //     if (hasPath(graph, e.dest, dest, vis)) {
+            //         return true;
+            //     }
+            // }
+
             if (!vis[e.dest] && hasPath(graph, e.dest, dest, vis))
                 return true;
         }
