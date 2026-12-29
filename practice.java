@@ -100,6 +100,9 @@ public class practice {
             Edge e = graph[curr].get(i);
 
             if(stack[e.dest] == true)
+                return true;
+
+            if(!vis[e.dest])
         }
     }
 
