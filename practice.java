@@ -155,6 +155,6 @@ public class practice {
         int V = 7;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
-        isbipartite(graph));
+        System.out.println(isbipartite(graph));
     }
 }
