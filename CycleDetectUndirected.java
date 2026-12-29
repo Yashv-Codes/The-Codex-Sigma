@@ -55,7 +55,6 @@ public class CycleDetectUndirected {
             if (!vis[e.dest] && detectCycleUtil(graph, vis, e.dest, curr)) 
                 return true;
             
-
             // Case 2: neighbor visited AND it's not my parent -> CYCLE!
             else if (e.dest != par) 
                 return true;
