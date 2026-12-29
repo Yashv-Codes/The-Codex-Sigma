@@ -47,6 +47,7 @@ public class practice {
         graph[6].add(new Edge(6, 5, 1));
     }
     
+    public static void allPath()
     
     
     @SuppressWarnings("unchecked")
