@@ -37,6 +37,7 @@ public class practice {
         int[] indeg = new int[graph.length];
         calcIndeg(graph, indeg);
         Queue<Integer> q = new LinkedList<>();
+        for(int i=0; i<)
     }
     
     @SuppressWarnings("unchecked")
