@@ -9,7 +9,7 @@ public class practice {
         }
     }
     
-    public static void bfs(ArrayList<Edge>[] graph){
+    public static void bfs(ArrayList<Edge>[] graph, boolean[] vis){
         boolean[] vis = new boolean[graph.length];
         for(int i=0; i<graph.length; i++){
             if(!vis[i])
