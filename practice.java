@@ -110,6 +110,8 @@ public class practice {
 
         for(int i=0; i<graph[curr].size(); i++){
             Edge e = graph[curr].get(i);
+
+            if(!vis[e.dest] && isCycleUtil())
         }
     }
     
