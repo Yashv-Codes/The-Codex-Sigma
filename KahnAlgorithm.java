@@ -56,9 +56,8 @@ public class KahnAlgorithm {
                 Edge e = graph[curr].get(i);
                 indeg[e.dest]--;
 
-                if (indeg[e.dest] == 0) {
+                if (indeg[e.dest] == 0) 
                     q.add(e.dest);
-                }
             }
         }
         System.out.println();
