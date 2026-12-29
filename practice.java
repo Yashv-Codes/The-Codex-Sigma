@@ -124,7 +124,8 @@ public class practice {
         int[] col = new int[graph.length];
         Arrays.fill(col, -1);
 
-        Queue<Edge
+        Queue<Integer> q = new LinkedList<>();
+        
     }
     
     @SuppressWarnings("unchecked")
