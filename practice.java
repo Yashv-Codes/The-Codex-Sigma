@@ -24,8 +24,8 @@ public class practice {
         graph[5].add(new Edge(5, 2));
     }
     
-    public static void calcIndeg(ArrayList<Edge>[] graph){
-        
+    public static void calcIndeg(ArrayList<Edge>[] graph, int[] indeg){
+
     }
     
     @SuppressWarnings("unchecked")
