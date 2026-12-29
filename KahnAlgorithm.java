@@ -42,9 +42,8 @@ public class KahnAlgorithm {
 
         // Step 1: Add all nodes with in-degree 0
         for (int i = 0; i < indeg.length; i++) {
-            if (indeg[i] == 0) {
+            if (indeg[i] == 0) 
                 q.add(i);
-            }
         }
 
         // Step 2: BFS
