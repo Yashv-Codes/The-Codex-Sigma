@@ -145,6 +145,10 @@ public class practice {
     public static void topSort(ArrayList<Edge>[] graph){
         boolean[] vis = new boolean[graph.length];
         Stack<Integer> s = new Stack<>();
+
+        for(int i=0; i<graph.length; i++){
+            if(!vis[i] && )
+        }
     }
 
     @SuppressWarnings("unchecked")
