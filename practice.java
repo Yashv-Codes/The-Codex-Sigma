@@ -143,7 +143,8 @@ public class practice {
     }
 
     public static void topSort(ArrayList<Edge>[] graph){
-        boolean[] vis = new boolean[]
+        boolean[] vis = new boolean[graph.length];
+        Stack<Integer> s = new Stack<>();
     }
 
     @SuppressWarnings("unchecked")
