@@ -27,7 +27,9 @@ public class practice {
         graph[2].add(new Edge(2, 4));
 
         graph[3].add(new Edge(3, 1));
-        graph[3].add(new Edge(3))
+        graph[3].add(new Edge(3, 1));
+
+        graph[4].add(new Edge())
     }
 
     public static void bfs(ArrayList<Edge>[] graph){
