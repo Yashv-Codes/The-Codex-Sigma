@@ -22,7 +22,10 @@ public class practice {
         q.add(0);
         while(!q.isEmpty()){
             int curr = q.remove();
-            if()
+            if(!vis[curr]){
+                System.out.print(curr+" ");
+                vis[curr] = true;
+            }
         }
         
     }
