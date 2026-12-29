@@ -125,7 +125,9 @@ public class practice {
         Arrays.fill(col, -1);
 
         Queue<Integer> q = new LinkedList<>();
-        
+        for(int i=0; i<graph.length; i++){
+            if(col[i] == -1)
+        }
     }
     
     @SuppressWarnings("unchecked")
