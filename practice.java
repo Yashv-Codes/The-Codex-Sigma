@@ -86,14 +86,14 @@ public class practice {
         boolean[] stack = new boolean[vis.length];
 
         for(int i=0; i<graph.length; i++){
-            if(!vis[i] && isCycleUtil(graph, vis, stack))
+            if(!vis[i] && isCycleUtil(graph, i vis, stack))
                 return true;
         }
         return false;
     }
 
     public static boolean isCycleUtil(ArrayList<Edge>[] graph, boolean[]vis, boolean[] stack){
-        
+
     }
 
     public static boolean isbipartite(ArrayList<Edge>[] graph) {
