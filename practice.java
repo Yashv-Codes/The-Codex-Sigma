@@ -16,4 +16,6 @@ public class practice {
                 bfsUtil(graph);
         }
     }
+
+    public static void bfsUtil()
 }
