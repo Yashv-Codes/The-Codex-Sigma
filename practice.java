@@ -13,15 +13,14 @@ public class practice {
         boolean[] vis = new boolean[graph.length];
         for(int i=0; i<graph.length; i++){
             if(!vis[i])
-                bfsUtil(graph);
+                bfsUtil(graph, vis);
         }
     }
 
     public static void bfsUtil(ArrayList<Edge>[] graph, boolean[] vis){
-        
         Queue<Integer> q = new LinkedList<>();
         q.add(0);
 
-        for(int i=0)
+        
     }
 }
