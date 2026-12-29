@@ -19,12 +19,12 @@ public class DijkstraAlgorithm {
 
         public Pair(int n, int pathCost) {
             this.node = n;
-            this.pathCost = path;
+            this.pathCost = pathCost;
         }
 
         @Override
         public int compareTo(Pair p2) {
-            return this.path - p2.path; // Min-heap based on shortest path distance
+            return this.pathCost - p2.pathCost; // Min-heap based on shortest path distance
         }
     }
 
