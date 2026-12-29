@@ -142,6 +142,8 @@ public class practice {
         return true;
     }
 
+    public static void 
+
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
         int V = 4;
