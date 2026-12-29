@@ -169,7 +169,7 @@ public class practice {
 
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
-        int V = 4;
+        int V = 6;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
         topSort(graph);
