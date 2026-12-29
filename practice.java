@@ -82,6 +82,7 @@ public class practice {
     }
 
     public static boolean hasPath(ArrayList<Edge>[] graph, int src, int dest){
+        boolean[] vis = new boolean[graph.length];
 
     }
     
