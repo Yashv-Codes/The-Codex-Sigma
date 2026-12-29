@@ -92,7 +92,7 @@ public class practice {
         return false;
     }
 
-    public static boolean isCycleUtil(ArrayList<Edge>[] graph, boolean[]vis, boolean[] stack){
+    public static boolean isCycleUtil(ArrayList<Edge>[] graph, int curr, boolean[]vis, boolean[] stack){
 
     }
 
