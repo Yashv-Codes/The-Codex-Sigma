@@ -42,7 +42,8 @@ public class practice {
                 q.add(i);
         }
         while(!q.isEmpty()){
-            System.out.print(q.remove()+" ");
+            int curr = q.remove();
+            System.out.print(curr+" ");
 
             for(int i=0; i<graph)
         }
