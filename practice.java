@@ -32,6 +32,8 @@ public class practice {
             }
         }
     }
+
+    public static 
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
