@@ -97,7 +97,7 @@ public class practice {
         stack[curr] = true;
 
         for(int i=0; i<graph[curr].size(); i++){
-            
+            Edge e = 
         }
     }
 
