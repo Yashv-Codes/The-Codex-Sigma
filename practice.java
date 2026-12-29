@@ -172,6 +172,6 @@ public class practice {
         int V = 4;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
-        System.out.println(isCycle(graph));
+        topSort(graph);
     }
 }
