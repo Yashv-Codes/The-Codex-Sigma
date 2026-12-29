@@ -115,7 +115,9 @@ public class practice {
                 return true;
 
             else if(e.dest != par)
+                return true;
         }
+        return false;
     }
     
     @SuppressWarnings("unchecked")
