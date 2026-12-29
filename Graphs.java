@@ -1,37 +1,37 @@
 import java.util.*;
 
 public class Graphs {
-    static class Edge{
+    static class Edge {
         int src, dest, wt;
 
-        public Edge(int s, int d, int w){
+        public Edge(int s, int d, int w) {
             this.src = s;
             this.dest = d;
             this.wt = w;
         }
     }
 
-    public static void bfs(ArrayList<Edge>[] graph){
+    public static void bfs(ArrayList<Edge>[] graph) {
         boolean[] vis = new boolean[graph.length];
-        for(int i=0; i<graph.length; i++){
-            if(!vis[i])
+        for (int i = 0; i < graph.length; i++) {
+            if (!vis[i])
                 bfsUtil(graph, vis);
         }
     }
 
-    public static void bfsUtil(ArrayList<Edge>[] graph, boolean[] vis){ // O(v + e)
+    public static void bfsUtil(ArrayList<Edge>[] graph, boolean[] vis) { // O(v + e)
         Queue<Integer> q = new LinkedList<>();
         q.add(0); // st from src vertex 0
 
-        while(!q.isEmpty()){
+        while (!q.isEmpty()) {
             int curr = q.remove();
 
-            if(!vis[curr]){
-                System.out.print(curr+" ");
+            if (!vis[curr]) {
+                System.out.print(curr + " ");
                 vis[curr] = true;
 
                 // Add all neighbours of curr to queue
-                for(int i=0; i<graph[curr].size(); i++){
+                for (int i = 0; i < graph[curr].size(); i++) {
                     Edge e = graph[curr].get(i);
                     q.add(e.dest);
                 }
@@ -39,48 +39,54 @@ public class Graphs {
         }
     }
 
-    public static void dfs(ArrayList<Edge>[] graph){
+    public static void dfs(ArrayList<Edge>[] graph) {
         boolean[] vis = new boolean[graph.length];
-        for(int i=0; i<graph.length; i++){
+        for (int i = 0; i < graph.length; i++) {
             dfsUtil(graph, i, vis);
         }
     }
 
-    public static void dfsUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis){ // O(v + e)
+    public static void dfsUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis) { // O(v + e)
         // visit src
-        System.out.print(curr+" ");
+        System.out.print(curr + " ");
         vis[curr] = true;
 
-        for(int i=0; i<graph[curr].size(); i++){ // neighbours
+        for (int i = 0; i < graph[curr].size(); i++) { // neighbours
             Edge e = graph[curr].get(i);
-            if(!vis[e.dest])
+            if (!vis[e.dest])
                 dfsUtil(graph, e.dest, vis);
         }
     }
 
-    public static boolean hasPath(ArrayList<Edge>[] graph, int src, int dest, boolean[] vis){
-        if(src == dest)
+    public static boolean hasPath(ArrayList<Edge>[] graph, int src, int dest, boolean[] vis) {
+        if (src == dest)
             return true;
 
         vis[src] = true;
 
-        for(int i=0; i<graph[src].size(); i++){
+        for (int i = 0; i < graph[src].size(); i++) {
             Edge e = graph[src].get(i);
             // neighbr -> e.dest
-            if(!vis[e.dest] && hasPath(graph, e.dest, dest, vis))
+
+            if (!vis[e.dest]) {
+                if (hasPath(graph, e.dest, dest, vis)) {
+                    return true;
+                }
+            }
+            if (!vis[e.dest] && hasPath(graph, e.dest, dest, vis))
                 return true;
         }
         return false;
     }
-    
+
     @SuppressWarnings("unchecked")
-    public static void main(String[] args){
+    public static void main(String[] args) {
         int V = 5; // vertex
 
         // int[] arr = new arr[];
         ArrayList<Edge>[] graph = new ArrayList[V]; // arr is null
 
-        for(int i=0; i<V; i++){
+        for (int i = 0; i < V; i++) {
             graph[i] = new ArrayList<>(); // now empty arrlist
         }
 
@@ -108,8 +114,8 @@ public class Graphs {
 
         // print Neighbours
         // for(int i=0; i<graph[2].size(); i++){
-        //     Edge e = graph[2].get(i); // src, dest, wt
-        //     System.out.print(e.dest+" ");
+        // Edge e = graph[2].get(i); // src, dest, wt
+        // System.out.print(e.dest+" ");
         // }
     }
 }
