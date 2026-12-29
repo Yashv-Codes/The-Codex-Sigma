@@ -86,7 +86,7 @@ public class practice {
         boolean[] stack = new boolean[vis.length];
 
         for(int i=0; i<graph.length; i++){
-            if(!vis[i] && )
+            if(!vis[i] && isCycleUtil(graph, ))
         }
     }
 
