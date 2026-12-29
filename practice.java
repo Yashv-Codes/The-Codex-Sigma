@@ -17,5 +17,7 @@ public class practice {
         }
     }
 
-    public static void bfsUtil()
+    public static void bfsUtil(ArrayList<Edge>[] graph){
+        
+    }
 }
