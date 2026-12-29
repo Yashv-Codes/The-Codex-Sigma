@@ -21,5 +21,7 @@ public class practice {
         boolean[] vis = new boolean[graph.length];
         Queue<Integer> q = new LinkedList<>();
         q.add(0);
+
+        for(int i=0)
     }
 }
