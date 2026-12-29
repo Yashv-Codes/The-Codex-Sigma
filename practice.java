@@ -97,7 +97,7 @@ public class practice {
     }
 
     public static boolean isCycle(ArrayList<Edge>[] graph){
-        boolean[] vis = new boolean[]
+        boolean[] vis = new boolean[graph.length];
     }
     
     @SuppressWarnings("unchecked")
