@@ -43,6 +43,8 @@ public class practice {
         }
         while(!q.isEmpty()){
             System.out.print(q.remove()+" ");
+
+            for(int i=0; i<graph)
         }
     }
     
