@@ -33,6 +33,7 @@ public class practice {
         graph[4].add(new Edge(4, 5));
 
         graph[5].add(new Edge(5, 3));
+        graph[5].add(new Edge(5, 4));
         graph[5].add(new Edge(5, 6));
 
         graph[6].add(new Edge(6, 5));
