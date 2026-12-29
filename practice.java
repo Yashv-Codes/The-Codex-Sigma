@@ -55,7 +55,8 @@ public class practice {
         vis[src] = true;
         for(int i=0; i<graph[src].size(); i++){
             Edge e = graph[src].get(i);
-            allPath(graph, e.dest, dest, path+src, vis);
+            if(!vis[e.dest])
+                allPath(graph, e.dest, dest, path+src, vis);
         }
         vis[src] = false;
     }
