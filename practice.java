@@ -45,7 +45,9 @@ public class practice {
             int curr = q.remove();
             System.out.print(curr+" ");
 
-            for(int i=0; i<graph)
+            for(int i=0; i<graph[curr].size(); i++){
+                
+            }
         }
     }
     
