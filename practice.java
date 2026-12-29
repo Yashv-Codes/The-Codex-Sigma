@@ -1,7 +1,7 @@
 import java.util.*;
 public class practice {
     static class Edge{
-        int 
+        int src, dest;
     }
   
 }
