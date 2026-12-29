@@ -120,7 +120,7 @@ public class practice {
         return false;
     }
 
-    public static boolean isbipartite
+    public static boolean isbipartite(ArrayList<Edge>[] graph)
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
