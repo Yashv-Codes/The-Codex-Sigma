@@ -155,6 +155,10 @@ public class practice {
         }
     }
 
+    public static void topSortUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis, Stack<Integer> s){
+        
+    }
+
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
         int V = 4;
