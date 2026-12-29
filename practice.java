@@ -13,7 +13,7 @@ public class practice {
         boolean[] vis = new boolean[graph.length];
         for(int i=0; i<graph.length; i++){
             if(!vis[i])
-                bfsUtil(graph)
+                bfsUtil(graph);
         }
     }
 }
