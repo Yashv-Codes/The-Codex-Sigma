@@ -8,7 +8,7 @@ public class practice {
             this.dest = d;
         }
     }
-    @SuppressWarnings("unchecked");
+    @SuppressWarnings("unchecked")
     public static void createGraph(){
         int V = 5;
         ArrayList<Edge>[] graph = new ArrayList[V];
