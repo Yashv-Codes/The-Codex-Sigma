@@ -15,11 +15,11 @@ public class DijkstraAlgorithm {
 
     static class Pair implements Comparable<Pair> {
         int n;
-        int path;
+        int pathCost;
 
         public Pair(int n, int path) {
             this.n = n;
-            this.path = path;
+            this.pathCost = path;
         }
 
         @Override
