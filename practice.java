@@ -142,7 +142,8 @@ public class practice {
                         q.add(e.dest);
                     }
 
-                    else if(col[e.dest])
+                    else if(col[e.dest] == col[curr])
+                        return false;
                 }
             }
         }
