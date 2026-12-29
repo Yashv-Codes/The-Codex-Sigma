@@ -11,7 +11,7 @@ public class practice {
     
     public static void createGraph(){
         int V = 5;
-        ArrayList<Edge>[] graph = new ArrayList<
+        ArrayList<Edge>[] graph = new ArrayList[V];
     }
     public static void bfs(ArrayList<Edge>[] graph){
         boolean[] vis = new boolean[graph.length];
