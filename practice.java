@@ -27,7 +27,8 @@ public class practice {
     public static void calcIndeg(ArrayList<Edge>[] graph, int[] indeg){
         for(int i=0; i<graph.length; i++){
             for(int j=0; j<graph[i].size(); j++){
-                Edge e = graph[i].get()
+                Edge e = graph[i].get(j);
+                indeg[e.dest]++;
             }
         }
     }
