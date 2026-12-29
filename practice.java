@@ -49,7 +49,7 @@ public class practice {
     
     public static void allPath(ArrayList<Edge>[] graph, int src, int dest, String path, boolean[] vis){
         if(src == dest){
-            System.out.print(path+" ");
+            System.out.print(path+dest+" ");
             return;
         }
         vis[src] = true;
