@@ -142,7 +142,9 @@ public class practice {
         return true;
     }
 
-    public static void topo
+    public static void topSort(ArrayList<Edge>[] graph){
+        
+    }
 
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
