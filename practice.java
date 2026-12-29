@@ -69,6 +69,10 @@ public class practice {
                 dfsUtil(graph, i, vis);
         }
     }
+
+    public static void dfsUtil(ArrayList<Edge>[] graph, int src, boolean[] vis){
+        
+    }
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
