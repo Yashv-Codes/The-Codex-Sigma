@@ -134,7 +134,7 @@ public class practice {
                 int curr = q.remove();
 
                 for(int j=0; j<graph[curr].size(); j++){
-                    
+                    Edge e = graph[curr].get(i);
                 }
             }
         }
