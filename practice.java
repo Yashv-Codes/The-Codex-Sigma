@@ -108,7 +108,9 @@ public class practice {
     public static boolean isCycleUtil(ArrayList<Edge>[] graph, boolean[] vis, int curr, int par){
         vis[curr] = true;
 
-        for
+        for(int i=0; i<graph[curr].size(); i++){
+            
+        }
     }
     
     @SuppressWarnings("unchecked")
