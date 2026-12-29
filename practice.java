@@ -9,9 +9,8 @@ public class practice {
         }
     }
     @SuppressWarnings("unchecked")
-    public static void createGraph(){
-        int V = 5;
-        ArrayList<Edge>[] graph = new ArrayList[V];
+    public static void createGraph(ArrayList<Edge>[] graph){
+        
 
         for(int i=0; i<V; i++){
             graph[i] = new ArrayList<>();
