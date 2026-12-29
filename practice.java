@@ -105,7 +105,7 @@ public class practice {
         return false;
     }
 
-    public s
+    public static boolean isCycleUtil()
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
