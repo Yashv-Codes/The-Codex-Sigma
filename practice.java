@@ -17,7 +17,7 @@ public class practice {
             graph[i] = new ArrayList<>();
         }
 
-        graph[0].add(new Edge(0,0));
+        graph[0].add(new Edge(0,1));
     }
 
     public static void bfs(ArrayList<Edge>[] graph){
