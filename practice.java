@@ -48,6 +48,10 @@ public class practice {
     }
     
     public static void allPath(ArrayList<Edge>[] graph, int src, int dest, String path){
+        if(src == dest){
+            System.out.print(path+" ");
+            return;
+        }
         
     }
     
