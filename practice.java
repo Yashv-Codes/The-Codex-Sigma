@@ -162,7 +162,9 @@ public class practice {
             Edge e = graph[curr].get(i);
 
             if(!vis[e.dest])
+                topSortUtil(graph, e.dest, vis, s);
         }
+        stack.push()
     }
 
     @SuppressWarnings("unchecked")
