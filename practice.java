@@ -72,9 +72,11 @@ public class practice {
 
     public static void dfsUtil(ArrayList<Edge>[] graph, int curr, boolean[] vis){
         System.out.print(curr+" ");
-        vis[src] = true;
+        vis[curr] = true;
 
-        for(int i=0; i<graph[curr].size(); i++)
+        for(int i=0; i<graph[curr].size(); i++){
+            
+        }
     }
     
     @SuppressWarnings("unchecked")
