@@ -92,7 +92,9 @@ public class practice {
         return false;
     }
 
-    public static boolean isCycleUtil(ArrayList<Edge>[] graph, )
+    public static boolean isCycleUtil(ArrayList<Edge>[] graph, boolean[]vis, boolean[] stack){
+        
+    }
 
     public static boolean isbipartite(ArrayList<Edge>[] graph) {
         int[] col = new int[graph.length];
