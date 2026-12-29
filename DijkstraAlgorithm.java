@@ -92,7 +92,6 @@ public class DijkstraAlgorithm {
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
 
-        int src = 0;
-        dijkstra(graph, src); 
+         dijkstra(graph, 0); 
     }
 }
