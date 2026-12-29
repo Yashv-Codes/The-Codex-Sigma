@@ -142,7 +142,7 @@ public class practice {
         return true;
     }
 
-    public static void 
+    public static void topo
 
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
