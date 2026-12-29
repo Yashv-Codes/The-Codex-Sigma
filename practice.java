@@ -141,6 +141,8 @@ public class practice {
                         col[e.dest] = nxtcol;
                         q.add(e.dest);
                     }
+
+                    else if(col[e.dest])
                 }
             }
         }
