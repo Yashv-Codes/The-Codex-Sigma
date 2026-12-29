@@ -33,7 +33,7 @@ public class practice {
         }
     }
 
-    public static 
+    public static void topSort(ArrayList<)
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args) {
