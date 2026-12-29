@@ -52,9 +52,10 @@ public class practice {
             System.out.print(path+" ");
             return;
         }
+        vis[src] = true;
         for(int i=0; i<graph[src].size(); i++){
             Edge e = graph[src].get(i);
-            allPath(graph, e.dest, dest, path+src);
+            allPath(graph, e.dest, dest, path+src, vis);
         }
     }
     
