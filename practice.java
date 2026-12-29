@@ -101,8 +101,8 @@ public class practice {
         for(int i=0; i<graph.length; i++){
             if(!vis[i] && isCycleUtil(graph, vis, i, par))
                 return true;
-            
         }
+        return false;
     }
     
     @SuppressWarnings("unchecked")
