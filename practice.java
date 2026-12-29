@@ -9,4 +9,7 @@ public class practice {
         }
     }
     
+    public static void bfs(ArrayList<Edge>[] graph){
+        
+    }
 }
