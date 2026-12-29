@@ -42,7 +42,7 @@ public class practice {
                 q.add(i);
         }
         while(!q.isEmpty()){
-            int curr = q.remove();
+            System.out.print(q.remove()+" ");
         }
     }
     
