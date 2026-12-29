@@ -87,6 +87,10 @@ public class practice {
             return true;
 
         vis[src] = true;
+
+        for(int i=0; i<graph[src].size(); i++){
+            Edge e = graph[src].get(i);
+        }
     }
     
     @SuppressWarnings("unchecked")
