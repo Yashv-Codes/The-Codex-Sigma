@@ -137,7 +137,9 @@ public class practice {
                     Edge e = graph[curr].get(i);
 
                     if(col[e.dest] == -1){
-                        int nxtcol = 
+                        int nxtcol = (col[curr] == 0) ? 1 : 0;
+                        col[e.dest] = nxtcol;
+                        q.add(e.dest);
                     }
                 }
             }
