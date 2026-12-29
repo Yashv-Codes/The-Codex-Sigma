@@ -47,19 +47,7 @@ public class practice {
         graph[6].add(new Edge(6, 5, 1));
     }
     
-    public static void allPath(ArrayList<Edge>[] graph, int src, int dest, String path, boolean[] vis){
-        if(src == dest){
-            System.out.print(path+dest+" ");
-            return;
-        }
-        vis[src] = true;
-        for(int i=0; i<graph[src].size(); i++){
-            Edge e = graph[src].get(i);
-            if(!vis[e.dest])
-                allPath(graph, e.dest, dest, path+src, vis);
-        }
-        vis[src] = false;
-    }
+   
     
     
     @SuppressWarnings("unchecked")
@@ -67,8 +55,7 @@ public class practice {
         int V = 7;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
-        boolean[] vis = new boolean[graph.length];
-        allPath(graph, 0, 5, "", vis);
+        
     }
 }
 
