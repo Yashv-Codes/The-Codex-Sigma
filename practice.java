@@ -18,6 +18,7 @@ public class practice {
     }
 
     public static void bfsUtil(ArrayList<Edge>[] graph){
-        boolean[] vis = new 
+        boolean[] vis = new boolean[graph.length];
+        Queue<Integer> q = new LinkedList<>();
     }
 }
