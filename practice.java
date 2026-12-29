@@ -176,7 +176,3 @@ public class practice {
     }
 }
 
-/*  0 
-   / \
-  1 - 2
-*/
