@@ -66,7 +66,7 @@ public class practice {
         int V = 7;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
-        allPath(graph, 0, 5, "");
+        allPath(graph, 0, 5, "", vis);
     }
 }
 
