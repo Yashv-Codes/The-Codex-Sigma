@@ -62,6 +62,5 @@ public class practice {
                 q.add(e.dest);
             }
         }
-        
     }
 }
