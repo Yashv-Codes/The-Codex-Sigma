@@ -80,29 +80,10 @@ public class practice {
         return false;
     }
 
-    public static boolean isCycle(ArrayList<Edge>[] graph){
-        boolean[] vis = new boolean[graph.length];
-        for(int i=0; i<graph.length; i++){
-            if(!vis[i] && isCycleUtil(graph, vis, i, -1))
-                return true;
-        }
-        return false;
-    }
+   public static boolean isCycle(ArrayList<Edge>[] graph){
+    F
 
-    public static boolean isCycleUtil(ArrayList<Edge>[] graph, boolean[] vis, int curr, int par){
-        vis[curr] = true;
-
-        for(int i=0; i<graph[curr].size(); i++){
-            Edge e = graph[curr].get(i);
-
-            if(!vis[e.dest] && isCycleUtil(graph, vis, e.dest, curr))
-                return true;
-
-            else if(e.dest != par)
-                return true;
-        }
-        return false;
-    }
+   }
 
     public static boolean isbipartite(ArrayList<Edge>[] graph){
         int[] col = new int[graph.length];
