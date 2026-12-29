@@ -20,7 +20,9 @@ public class practice {
     public static void bfsUtil(ArrayList<Edge>[] graph, boolean[] vis){
         Queue<Integer> q = new LinkedList<>();
         q.add(0);
-
+        while(!q.isEmpty()){
+            
+        }
         
     }
 }
