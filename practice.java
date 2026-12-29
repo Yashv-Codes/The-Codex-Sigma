@@ -61,6 +61,10 @@ public class practice {
             }
         }
     }
+
+    public static void dfs(ArrayList<Edge>[] graph){
+        
+    }
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
