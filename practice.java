@@ -114,7 +114,7 @@ public class practice {
             if(!vis[e.dest] && isCycleUtil(graph, vis, e.dest, curr))
                 return true;
 
-            else if(e.dest != )
+            else if(e.dest != par)
         }
     }
     
