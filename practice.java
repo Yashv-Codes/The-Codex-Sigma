@@ -130,6 +130,10 @@ public class practice {
                 q.add(col[i]);
                 col[i] = 0;
             }
+
+            while(!q.isEmpty()){
+
+            }
         }
     }
     
