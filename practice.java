@@ -62,7 +62,8 @@ public class practice {
     }
 
     public static void main(String[] args){
-        int V = 5;
+        int V = 7;
+        
         createGraph(graph);
         bfs(graph);
     }
