@@ -41,6 +41,9 @@ public class practice {
             if(indeg[i] == 0)
                 q.add(i);
         }
+        while(!q.isEmpty()){
+            int curr = q.remove();
+        }
     }
     
     @SuppressWarnings("unchecked")
