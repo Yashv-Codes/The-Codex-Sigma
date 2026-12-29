@@ -47,7 +47,9 @@ public class practice {
         graph[6].add(new Edge(6, 5, 1));
     }
     
-    public static void allPath()
+    public static void allPath(ArrayList<Edge>[] graph, int src, int dest, String path){
+        
+    }
     
     
     @SuppressWarnings("unchecked")
