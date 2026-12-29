@@ -46,7 +46,8 @@ public class practice {
             System.out.print(curr+" ");
 
             for(int i=0; i<graph[curr].size(); i++){
-                
+                Edge e = graph[curr].get(i);
+                indeg[e.dest]--;
             }
         }
     }
