@@ -44,7 +44,7 @@ public class Assignment1Graph {
     public static boolean detectCycle(ArrayList<Edge>[] graph, int st, boolean[] vis){
         Queue<Pair> q = new LinkedList<>();
         vis[st] = true;
-        q.add(new Pair(curr, -1));
+        q.add(new Pair(st, -1));
 
         while(!q.isEmpty()){
             Pair curr = q.remove();
