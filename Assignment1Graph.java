@@ -48,6 +48,10 @@ public class Assignment1Graph {
 
         while(!q.isEmpty()){
             Pair curr = q.remove();
+
+            for(int i=0; i<graph[curr].size(); i++){
+                Edge e = 
+            }
         }
     }
 }
