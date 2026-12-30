@@ -105,7 +105,7 @@ public class Assignment1Graph {
             return 0;
 
         Queue<Pair1> q = new LinkedList<>();
-        q.add(new Pair1(root, 0));
+        q.add(new Pair1(root, 1));
 
         while(!q.isEmpty()){
             Pair1 curr = q.remove();
