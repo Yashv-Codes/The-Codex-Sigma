@@ -43,7 +43,8 @@ public class Assignment1Graph {
 
     public static boolean detectCycle(ArrayList<Edge>[] graph, int curr, boolean[] vis){
         Queue<Pair> q = new LinkedList<>();
-        vis[]
+        vis[curr] = true;
+        q.add
     }
 }
     
