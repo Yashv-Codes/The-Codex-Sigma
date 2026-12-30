@@ -9,4 +9,8 @@ public class Assignment1Graph {
             this.dest = d;
         }
     }
+
+    static class Pair{
+        
+    }
 }
