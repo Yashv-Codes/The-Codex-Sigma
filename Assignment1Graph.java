@@ -158,7 +158,7 @@ public class Assignment1Graph {
                     if(nr >=0 && nr < m && nc >=0 && nc < n && grid[nr][nc] == 1){
                         grid[nr][nc] = 2;
                         fresh--;
-                        
+                        q.add(new int[])
                     }
                 }
             }
