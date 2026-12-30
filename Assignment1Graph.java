@@ -40,6 +40,8 @@ public class Assignment1Graph {
         graph[2].add(new Edge(2, 4));
         graph[4].add(new Edge(4, 2));
     }
+
+    public static boolean 
 }
     
 
