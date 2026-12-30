@@ -132,7 +132,7 @@ public class Assignment1Graph {
         for(int i=0; i<m; i++){
             for(int j=0; j<n; j++){
                 if(grid[i][j] == 2)
-                    q.add(int[]{i, j})
+                    q.add(new int[]{i, j});
             }
         }
     }
