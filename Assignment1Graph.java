@@ -135,9 +135,9 @@ public class Assignment1Graph {
                     q.add(new int[]{i, j});
                 else if(grid[i][j] == 1)
                     fresh++;
-                }
             }
         }
+    }
     
 
     @SuppressWarnings("unchecked")
