@@ -42,6 +42,7 @@ public class Assignment1Graph {
     }
 
     public static boolean detectCycleBFS(ArrayList<Edge>[] graph){
+        boolean[] vis = new boolean[graph.length];
         
     }
 
