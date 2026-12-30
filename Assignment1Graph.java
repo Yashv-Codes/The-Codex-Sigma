@@ -155,7 +155,11 @@ public class Assignment1Graph {
                     int nr = r + dr[k];
                     int nc = c + dc[c];
 
-                    if(nr >=0 && nr < m && nc >=0 && nc < n && grid[nr][nc] == 1)
+                    if(nr >=0 && nr < m && nc >=0 && nc < n && grid[nr][nc] == 1){
+                        grid[nr][nc] = 2;
+                        fresh--;
+                        
+                    }
                 }
             }
         }
