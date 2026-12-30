@@ -48,7 +48,8 @@ public class Assignment1Graph {
 
         while(!q.isEmpty()){
             Pair curr = q.remove();
-            int 
+            int u = curr.node;
+            int v = curr.parent;
 
             for(int i=0; i<graph[curr].size(); i++){
                 Edge e = 
