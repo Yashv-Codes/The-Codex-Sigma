@@ -43,10 +43,12 @@ public class Assignment1Graph {
 
     public static boolean detectCycleBFS(ArrayList<Edge>[] graph){
         boolean[] vis = new boolean[graph.length];
+        
         for(int i=0; i<graph.length; i++){
             if(!vis[i] && detectCycle(graph, i, vis))
-                return truel
+                return true;
         }
+        return false;
     }
 
     public static boolean detectCycle(ArrayList<Edge>[] graph, int st, boolean[] vis){
