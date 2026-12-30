@@ -24,6 +24,20 @@ public class Assignment1Graph {
             graph[i] = new ArrayList<>();
         }
 
-        graph[]
+        // Cycle: 9 - 5 - 1 - 9
+        graph[9].add(new Edge(9, 5));
+        graph[5].add(new Edge(5, 9));
+
+        graph[9].add(new Edge(9, 1));
+        graph[1].add(new Edge(1, 9));
+
+        graph[5].add(new Edge(5, 1));
+        graph[1].add(new Edge(1, 5));
+
+        graph[5].add(new Edge(5, 2));
+        graph[2].add(new Edge(2, 5));
+
+        graph[2].add(new Edge(2, 4));
+        graph[4].add(new Edge(4, 2));
     }
 }
