@@ -133,7 +133,10 @@ public class Assignment1Graph {
         Node root = new Node(1);
         root.left = new Node(8);
         root.right = new Node(2);
-        
+        root.left.left = new Node(6);
+        root.left.right = new Node(5);
+        root.right.left = new Node(9);
+        System.out.println("")
     }
 }
     
