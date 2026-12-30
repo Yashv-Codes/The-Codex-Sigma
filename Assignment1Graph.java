@@ -129,7 +129,7 @@ public class Assignment1Graph {
         int V = 10;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
-        System.out.println(detectCycleBFS(graph));
+        
     }
 }
     
