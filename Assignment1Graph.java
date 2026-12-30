@@ -64,6 +64,7 @@ public class Assignment1Graph {
             }
         }
     }
+    return false;
 }
     
 
