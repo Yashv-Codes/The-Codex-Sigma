@@ -139,7 +139,9 @@ public class Assignment1Graph {
             }
         }
         
-        while()
+        while(!q.isEmpty() && fresh > 0){
+            
+        }
     }
     
     @SuppressWarnings("unchecked")
