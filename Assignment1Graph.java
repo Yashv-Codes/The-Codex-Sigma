@@ -136,7 +136,7 @@ public class Assignment1Graph {
         root.left.left = new Node(6);
         root.left.right = new Node(5);
         root.right.left = new Node(9);
-        System.out.println("")
+        System.out.println("Min depth of tree = "+minDepthOfTree(root));
     }
 }
     
