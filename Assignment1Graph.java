@@ -140,8 +140,8 @@ public class Assignment1Graph {
             }
         }
         
-        int[] dr = {-1, 1, 0, 0}; // Up, down
-        int[] dc = {0, 0, -1, 1};
+        int[] dr = {-1, 1, 0, 0}; // Up, down, left, right
+        int[] dc = {0, 0, -1, 1}; // Same
 
         while(!q.isEmpty() && fresh > 0){
             int size = q.size();
