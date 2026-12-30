@@ -91,7 +91,10 @@ public class Assignment1Graph {
     }
 
     static class Pair1{
-        Node node
+        Node node;
+        int depth;
+
+        public Pair1()
     }
 
     public static int minDepthOfTree(Node root){
