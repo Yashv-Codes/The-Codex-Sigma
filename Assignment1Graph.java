@@ -151,10 +151,6 @@ public class Assignment1Graph {
                 int r = curr[0];
                 int c = curr[1];
             }
-
-            for(int k=0; k<4; k++){
-                int nr = r + dr[k];
-            }
         }
     }
     
