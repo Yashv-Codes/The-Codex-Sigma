@@ -154,8 +154,6 @@ public class Assignment1Graph {
                 for(int k=0; k<4; k++){
                     int nr
                 }
-                
-            
             }
         }
     }
