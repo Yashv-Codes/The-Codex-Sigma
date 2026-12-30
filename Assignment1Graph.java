@@ -78,7 +78,8 @@ public class Assignment1Graph {
 
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
-        
+        int V = 10;
+        ArrayList<Edge>[] graph = new Array[V];
     }
 }
     
