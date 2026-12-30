@@ -121,6 +121,7 @@ public class Assignment1Graph {
             if(node.right != null)
                 q.add(new Pair1(node.right, depth + 1));
         }
+        return 0;
     }
 
     @SuppressWarnings("unchecked")
