@@ -142,6 +142,8 @@ public class Assignment1Graph {
         while(!q.isEmpty() && fresh > 0){
             int size = q.size();
             minutes++;
+
+            for(int i=0; i<size; i++)
         }
     }
     
