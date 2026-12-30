@@ -63,8 +63,8 @@ public class Assignment1Graph {
                     return true;
             }
         }
+        return false;
     }
-    return false;
 }
     
 
