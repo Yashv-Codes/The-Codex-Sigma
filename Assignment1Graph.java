@@ -52,7 +52,7 @@ public class Assignment1Graph {
             int par = curr.parent;
 
             for(int i=0; i<graph[u].size(); i++){
-                Edge e = 
+                Edge e = graph[u].get(i);
             }
         }
     }
