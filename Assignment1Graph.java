@@ -118,7 +118,8 @@ public class Assignment1Graph {
             if(node.left != null)
                 q.add(new Pair1(node.left, depth + 1));
 
-            if(node)
+            if(node.right != null)
+                q.add(new Pair1(node.right, depth + 1));
         }
     }
 
