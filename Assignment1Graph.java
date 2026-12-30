@@ -80,7 +80,8 @@ public class Assignment1Graph {
     public static void main(String[] args){
         int V = 10;
         ArrayList<Edge>[] graph = new ArrayList[V];
-        createGraph()
+        createGraph(graph);
+        System.out.println(detectCycleBFS(graph));
     }
 }
     
