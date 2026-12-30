@@ -138,10 +138,7 @@ public class Assignment1Graph {
                     fresh++;
             }
         }
-
-        if(fresh == 0)
-            return 0;
-
+        
         while()
     }
     
