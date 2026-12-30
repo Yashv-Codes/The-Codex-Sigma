@@ -109,6 +109,11 @@ public class Assignment1Graph {
 
         while(!q.isEmpty()){
             Pair1 curr = q.remove();
+
+            if(curr.node.left == null && curr.node.right == null)
+                return curr.depth;
+
+            if()
         }
     }
 
