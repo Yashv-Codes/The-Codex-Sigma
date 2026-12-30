@@ -130,6 +130,7 @@ public class Assignment1Graph {
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
         
+        Node root = new Node(1);
     }
 }
     
