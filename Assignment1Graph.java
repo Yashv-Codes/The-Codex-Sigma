@@ -145,7 +145,8 @@ public class Assignment1Graph {
 
             for(int i=0; i<size; i++){
                 int[] curr = q.remove();
-                int r = 
+                int r = curr[0];
+                int c = curr[1];
             }
         }
     }
