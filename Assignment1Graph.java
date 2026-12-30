@@ -158,7 +158,7 @@ public class Assignment1Graph {
                     
                     // Check bounds and if neighbor is a fresh orange
                     if(nr >=0 && nr < m && nc >=0 && nc < n && grid[nr][nc] == 1){
-                        grid[nr][nc] = 2;
+                        grid[nr][nc] = 2; // Mark as rotten 
                         fresh--;
                         q.add(new int[]{nr, nc});
                     }
