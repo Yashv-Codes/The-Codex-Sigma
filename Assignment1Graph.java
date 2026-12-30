@@ -70,9 +70,11 @@ public class Assignment1Graph {
                     q.add(new Pair(e.dest, u));
                 }
                 
-                
+                // Case 2: neighbor visited AND it's not our parent -> CYCLE!
                 else if(e.dest != par)
                     return true;
+
+                // Case 3: neighbor visited AND it IS our parent -> ignore
             }
         }
         return false;
