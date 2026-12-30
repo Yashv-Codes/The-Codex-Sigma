@@ -54,7 +54,10 @@ public class Assignment1Graph {
             for(int i=0; i<graph[u].size(); i++){
                 Edge e = graph[u].get(i);
 
-                if(!vis[e.dest])
+                if(!vis[e.dest]){
+                    vis[e.dest] = true;
+                    q.add(new Pair())
+                }
             }
         }
     }
