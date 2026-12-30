@@ -41,3 +41,5 @@ public class Assignment1Graph {
         graph[4].add(new Edge(4, 2));
     }
 }
+    
+
