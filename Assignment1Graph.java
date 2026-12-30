@@ -85,7 +85,9 @@ public class Assignment1Graph {
         int data;
         Node left, right;
 
-        public Node(int data)
+        public Node(int d){
+            this.data = d;
+        }
     }
 
     @SuppressWarnings("unchecked")
