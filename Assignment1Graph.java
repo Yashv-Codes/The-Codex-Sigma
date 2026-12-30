@@ -126,7 +126,7 @@ public class Assignment1Graph {
 
     // PROBLEM 3
     public static int rottenOranges(int[][] grid){
-        
+        int m = grid.length
     }
 
     @SuppressWarnings("unchecked")
