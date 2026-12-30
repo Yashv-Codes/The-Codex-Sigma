@@ -163,6 +163,7 @@ public class Assignment1Graph {
                 }
             }
         }
+        return fresh == 0 ? minutes : -1;
     }
     
     @SuppressWarnings("unchecked")
