@@ -82,7 +82,10 @@ public class Assignment1Graph {
 
     // PROBLEM 2
     static class Node{
-        Node left
+        int data;
+        Node left, right;
+
+        public Node(int data)
     }
 
     @SuppressWarnings("unchecked")
