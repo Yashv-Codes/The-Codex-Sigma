@@ -143,7 +143,10 @@ public class Assignment1Graph {
             int size = q.size();
             minutes++;
 
-            for(int i=0; i<size; i++)
+            for(int i=0; i<size; i++){
+                int[] curr = q.remove();
+                int r = 
+            }
         }
     }
     
