@@ -58,6 +58,8 @@ public class Assignment1Graph {
                     vis[e.dest] = true;
                     q.add(new Pair(e.dest, u));
                 }
+
+                else if(e.dest )
             }
         }
     }
