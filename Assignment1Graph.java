@@ -131,6 +131,9 @@ public class Assignment1Graph {
         createGraph(graph);
         
         Node root = new Node(1);
+        root.left = new Node(8);
+        root.right = new Node(2);
+        
     }
 }
     
