@@ -115,7 +115,8 @@ public class Assignment1Graph {
             if(node.left == null && node.right == null)
                 return depth;
 
-            if(curr.left != null)
+            if(node.left != null)
+                
         }
     }
 
