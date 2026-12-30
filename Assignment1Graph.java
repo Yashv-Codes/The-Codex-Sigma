@@ -90,7 +90,7 @@ public class Assignment1Graph {
         }
     }
 
-    public static int minDepthofTree
+    public static int mindepthOfTree
 
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
