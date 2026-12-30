@@ -125,7 +125,7 @@ public class Assignment1Graph {
     }
 
     // PROBLEM 3
-    public static int RottenOranges
+    public static int rottenOranges(int[])
 
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
