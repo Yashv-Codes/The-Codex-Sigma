@@ -90,7 +90,7 @@ public class Assignment1Graph {
         }
     }
 
-    static 
+    public static Node root;
 
     public static int minDepthOfTree(Node root)
 
