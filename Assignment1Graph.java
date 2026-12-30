@@ -116,7 +116,7 @@ public class Assignment1Graph {
                 return depth;
 
             if(node.left != null)
-                
+                q.add(new Pair1(node.left, ))
         }
     }
 
