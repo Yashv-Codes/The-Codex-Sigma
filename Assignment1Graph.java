@@ -154,6 +154,8 @@ public class Assignment1Graph {
                 for(int k=0; k<4; k++){
                     int nr = r + dr[k];
                     int nc = c + dc[c];
+
+                    if(nr >=0 && nr < m && nc >=0 && nc < n && grid[nr][nc] == 1)
                 }
             }
         }
