@@ -165,6 +165,8 @@ public class Assignment1Graph {
                 }
             }
         }
+        
+        // Return total minutes or -1 if unreachable fresh oranges remain
         return fresh == 0 ? minutes : -1;
     }
     
