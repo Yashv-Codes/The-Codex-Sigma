@@ -41,6 +41,10 @@ public class Assignment1Graph {
         graph[4].add(new Edge(4, 2));
     }
 
+    public static boolean detectCycleBFS(ArrayList<Edge>[] graph){
+        
+    }
+
     public static boolean detectCycle(ArrayList<Edge>[] graph, int st, boolean[] vis){
         Queue<Pair> q = new LinkedList<>();
         vis[st] = true;
