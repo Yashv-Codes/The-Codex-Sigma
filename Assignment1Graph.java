@@ -94,7 +94,7 @@ public class Assignment1Graph {
         if(root == null)
             return 0;
 
-        Queue<Pair> q = new LinkedList<>();
+        Queue<Pair1> q = new LinkedList<>();
     }
 
     @SuppressWarnings("unchecked")
