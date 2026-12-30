@@ -24,7 +24,7 @@ public class Assignment1Graph {
             graph[i] = new ArrayList<>();
         }
 
-        // Cycle: 9 - 5 - 1 - 9
+        // Cycle: 9 - 5 - 1 - 9 (Undirected)
         graph[9].add(new Edge(9, 5));
         graph[5].add(new Edge(5, 9));
 
