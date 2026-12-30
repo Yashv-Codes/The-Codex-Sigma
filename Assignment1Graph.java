@@ -128,7 +128,8 @@ public class Assignment1Graph {
     public static int rottenOranges(int[][] grid){
         int m = grid.length, n = grid[0].length, fresh = 0, minutes = 0;
         Queue<int[]> q = new LinkedList<>();
-
+        
+        // Add all initially rotten oranges and count fresh ones
         for(int i=0; i<m; i++){
             for(int j=0; j<n; j++){
                 if(grid[i][j] == 2)
@@ -139,7 +140,7 @@ public class Assignment1Graph {
             }
         }
         
-        int[] dr = {-1, 1, 0, 0};
+        int[] dr = {-1, 1, 0, 0}; // Up, down
         int[] dc = {0, 0, -1, 1};
 
         while(!q.isEmpty() && fresh > 0){
