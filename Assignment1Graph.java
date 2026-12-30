@@ -11,6 +11,11 @@ public class Assignment1Graph {
     }
 
     static class Pair{
-        
+        int node, parent;
+
+        public Pair(int n, int p){
+            this.node = n;
+            this.parent = p;
+        }
     }
 }
