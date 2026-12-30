@@ -128,6 +128,12 @@ public class Assignment1Graph {
     public static int rottenOranges(int[][] grid){
         int m = grid.length, n = grid[0].length, fresh = 0, minutes = 0;
         Queue<int[]> q = new LinkedList<>();
+
+        for(int i=0; i<m; i++){
+            for(int j=0; j<n; j++){
+                if(grid[i][j] == 2)
+            }
+        }
     }
 
     @SuppressWarnings("unchecked")
