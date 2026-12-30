@@ -90,6 +90,8 @@ public class Assignment1Graph {
         }
     }
 
+    static 
+
     public static int minDepthOfTree(Node root)
 
     @SuppressWarnings("unchecked")
