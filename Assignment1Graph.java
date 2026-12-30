@@ -59,7 +59,8 @@ public class Assignment1Graph {
                     q.add(new Pair(e.dest, u));
                 }
 
-                else if(e.dest )
+                else if(e.dest != par)
+                    return true;
             }
         }
     }
