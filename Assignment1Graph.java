@@ -127,6 +127,7 @@ public class Assignment1Graph {
     // PROBLEM 3
     public static int rottenOranges(int[][] grid){
         int m = grid.length, n = grid[0].length, fresh = 0, minutes = 0;
+        Queue<int[]> q = new LinkedList<>();
     }
 
     @SuppressWarnings("unchecked")
