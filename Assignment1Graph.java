@@ -63,12 +63,14 @@ public class Assignment1Graph {
 
             for(int i=0; i<graph[u].size(); i++){
                 Edge e = graph[u].get(i);
-
+                
+                // Case 1: neighbor not visited -> mark visited and push with u as parent
                 if(!vis[e.dest]){
                     vis[e.dest] = true;
                     q.add(new Pair(e.dest, u));
                 }
-
+                
+                
                 else if(e.dest != par)
                     return true;
             }
