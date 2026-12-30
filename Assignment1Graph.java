@@ -56,7 +56,7 @@ public class Assignment1Graph {
 
                 if(!vis[e.dest]){
                     vis[e.dest] = true;
-                    q.add(new Pair())
+                    q.add(new Pair(e.dest, u));
                 }
             }
         }
