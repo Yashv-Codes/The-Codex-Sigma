@@ -108,7 +108,7 @@ public class Assignment1Graph {
         q.add(new Pair1(root, 0));
 
         while(!q.isEmpty()){
-            
+            Pair1 curr = q.remove();
         }
     }
 
