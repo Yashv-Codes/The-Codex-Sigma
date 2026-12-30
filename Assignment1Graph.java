@@ -80,7 +80,10 @@ public class Assignment1Graph {
         return false;
     }
 
-    // P
+    // PROBLEM 2
+    static class Node{
+        Node left
+    }
 
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
