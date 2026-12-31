@@ -189,7 +189,7 @@ public class Assignment1Graph {
     }
 
     public static int dfs(int[][] matrix, boolean[][] vis, int r, int c, int m, int n){
-        Base case: out of bounds, is a 0, or already visited
+        // Base case: out of bounds, is a 0, or already visited
         if(r < 0 || r >= m || c < 0 || c >= n || matrix[r][c] == 0 || vis[r][c])
             return 0;
 
