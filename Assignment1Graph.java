@@ -189,7 +189,7 @@ public class Assignment1Graph {
     }
 
     public static int dfs(int[][] matrix, boolean[][] vis, int r, int c, int m, int n){
-        if(r >=)
+        if(r < 0 || c)
     }
     
     @SuppressWarnings("unchecked")
