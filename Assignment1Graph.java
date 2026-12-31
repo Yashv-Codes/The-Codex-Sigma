@@ -187,6 +187,8 @@ public class Assignment1Graph {
         }
         return maxArea;
     }
+
+    public static int 
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
