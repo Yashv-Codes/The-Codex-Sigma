@@ -192,7 +192,7 @@ public class Assignment1Graph {
         if(r < 0 || r >= m || c < 0 || c >= n || matrix[r][c] == 0 || vis[r][c])
             return 0;
 
-        vis[r][c] = true;
+        vis[r][c] = true; // // Mark as visited
         int count = 1;
         
         // Check all 8 neighbors
