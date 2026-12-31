@@ -197,10 +197,7 @@ public class Assignment1Graph {
         root.left.right = new Node(5);
         root.right.left = new Node(9);
         
-        int[][] grid = {{2, 1, 1},
-                        {1, 1, 0},
-                        {0, 1, 1}};
-        System.out.println(rottenOranges(grid));
+        
     }
 }
     
