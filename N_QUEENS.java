@@ -57,19 +57,22 @@ public class N_QUEENS {
     public static void main(String[] args){
         int n = 4;
         char board[][] = new char[n][n];
+        
         // Initialization
         for(int i=0; i<n; i++){
             for(int j=0; j<n; j++){
                 board[i][j] = '.';
             }
         }
+
         if(nQueens(board, 0)){
             System.out.println("Solution exists.");
             printBoard(board);
         }
-        
+
         else
             System.out.println("Solution doesn't exist");
+
         System.out.println("Total ways to place N-Queen's are: "+count);
     }
 }
