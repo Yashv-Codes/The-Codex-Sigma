@@ -144,11 +144,11 @@ public class Assignment1Graph {
         int[] dc = {0, 0, -1, 1}; // Same
 
         while(!q.isEmpty() && fresh > 0){
-            int size = q.size();
+            int size = q.size(); // Snapshot current minute's batch so newly rotten oranges wait for the next minute
             minutes++;
 
             for(int i=0; i<size; i++){
-                int[] curr = q.remove(); // Snapshot current minute's batch so newly rotten oranges wait for the next minute
+                int[] curr = q.remove(); 
                 int r = curr[0];
                 int c = curr[1];
 
