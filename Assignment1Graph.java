@@ -181,10 +181,11 @@ public class Assignment1Graph {
             for(int j=0; j<n; j++){
                 if(matrix[i][j] == 1 && !vis[i][j]){
                     int area = dfs(matrix, vis, i, j, m, n);
-                    maxArea = M
+                    maxArea = Math.max(area, maxArea);
                 }
             }
         }
+        return maxArea;
     }
     
     @SuppressWarnings("unchecked")
