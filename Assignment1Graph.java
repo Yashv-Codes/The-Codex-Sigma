@@ -220,7 +220,7 @@ public class Assignment1Graph {
                           {0, 0, 1, 1, 0},
                           {0, 0, 0, 0, 0},
                           {0, 0, 0, 0, 1}};
-        System.out.println()
+        System.out.println(largestRegion(matrix));
     }
 }
     
