@@ -148,7 +148,7 @@ public class Assignment1Graph {
             minutes++;
 
             for(int i=0; i<size; i++){
-                int[] curr = q.remove();
+                int[] curr = q.remove(); // Snapshot current minute's batch so newly rotten oranges wait for the next minute
                 int r = curr[0];
                 int c = curr[1];
 
