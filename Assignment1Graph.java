@@ -179,7 +179,7 @@ public class Assignment1Graph {
 
         for(int i=0; i<m; i++){
             for(int j=0; j<n; j++){
-                if(matrix[i][j] == 1 && !vis[i][j]){
+                if(matrix[i][j] == 1 && !vis[i][j]){ // Start DFS only if it's a 1 and NOT visited yet
                     int area = dfs(matrix, vis, i, j, m, n);
                     maxArea = Math.max(area, maxArea);
                 }
