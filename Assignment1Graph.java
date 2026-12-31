@@ -174,7 +174,7 @@ public class Assignment1Graph {
     static int[] dc = {-1, 0, 1, -1, 1, -1, 0, 1};
 
     public static int largestRegion(int[][] matrix){
-        
+        int m = matrix.length;
     }
     
     @SuppressWarnings("unchecked")
