@@ -198,6 +198,7 @@ public class Assignment1Graph {
         for(int k=0; k<8; k++){
             int nr = r + dr[k];
             int nc = c + dc[k];
+            count += dfs(matrix, vis)
         }
     }
     
