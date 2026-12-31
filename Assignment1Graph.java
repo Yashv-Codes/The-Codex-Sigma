@@ -193,7 +193,7 @@ public class Assignment1Graph {
             return 0;
 
         vis[r][c] = true; // Mark curr cell as visited
-        int count = 1;
+        int count = 1; // count the curr cell
         
         // Check all 8 neighbors
         for(int k=0; k<8; k++){
