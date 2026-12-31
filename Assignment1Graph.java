@@ -196,7 +196,8 @@ public class Assignment1Graph {
         int count = 1;
 
         for(int k=0; k<8; k++){
-            int nr = r + 
+            int nr = r + dr[k];
+            int nc = c + dc[k];
         }
     }
     
