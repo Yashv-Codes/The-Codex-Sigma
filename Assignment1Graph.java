@@ -194,7 +194,8 @@ public class Assignment1Graph {
 
         vis[r][c] = true;
         int count = 1;
-
+        
+        // Check all 8 neighbors
         for(int k=0; k<8; k++){
             int nr = r + dr[k];
             int nc = c + dc[k];
