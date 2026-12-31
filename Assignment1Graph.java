@@ -171,7 +171,7 @@ public class Assignment1Graph {
 
     // PROBLEM 4
     static int[] dr = {-1, -1, -1, 0, 0, 1, 1, 1};
-    static int[] dc = {-1, 0, 1, }
+    static int[] dc = {-1, 0, 1, -1, 1, -1, 0, 1};
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
