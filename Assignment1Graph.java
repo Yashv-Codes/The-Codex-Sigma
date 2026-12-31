@@ -200,6 +200,7 @@ public class Assignment1Graph {
             int nc = c + dc[k];
             count += dfs(matrix, vis, nr, nc, m, n);
         }
+        return count;
     }
     
     @SuppressWarnings("unchecked")
@@ -215,7 +216,7 @@ public class Assignment1Graph {
         root.left.right = new Node(5);
         root.right.left = new Node(9);
         
-        
+        int[][] matrix = 
     }
 }
     
