@@ -215,7 +215,7 @@ public class Assignment1Graph {
             return 0;
 
         q.add(beginword);
-        int steps = 1;
+        int steps = 1; // beginWord counts
 
         while(!q.isEmpty()){
             int size = q.size();
