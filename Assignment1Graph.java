@@ -269,6 +269,7 @@ public class Assignment1Graph {
                 { 0, 0, 0, 0, 0 },
                 { 0, 0, 0, 0, 1 } };
         
-        List<String> wordList = Arrays.asList("hot", "dot", "dog", "lot", "log", "cog");
+        List<String> words = Arrays.asList("hot", "dot", "dog", "lot", "log", "cog");
+        Sys
     }
 }
