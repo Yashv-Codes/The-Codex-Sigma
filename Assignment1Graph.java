@@ -223,7 +223,9 @@ public class Assignment1Graph {
                 String word = q.remove();
                 char[] arr = word.toCharArray();
 
-                for(int j=0; j<)
+                for(int j=0; j<arr.length; j++){
+                    
+                }
             }
         }
     }
