@@ -236,7 +236,8 @@ public class Assignment1Graph {
                             return steps + 1;
 
                         if(set.contains(nextword)){
-                            q.add()
+                            q.add(nextword);
+                            set.remove(nextword);
                         }
                     }
                 }
