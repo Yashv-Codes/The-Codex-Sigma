@@ -232,7 +232,7 @@ public class Assignment1Graph {
                         arr[j] = ch;
                         String nextword = new String(arr);
 
-                        if(nextword)
+                        if(nextword.equals())
                     }
                 }
             }
