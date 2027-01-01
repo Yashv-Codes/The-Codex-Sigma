@@ -207,36 +207,36 @@ public class Assignment1Graph {
     }
 
     // PROBLEM 5
-    public static int Wordladder(String beginword, String endword, ArrayList<String> words){
+    public static int Wordladder(String beginword, String endword, ArrayList<String> words) {
         // Put all dictionary words in a HashSet for instant O(1) lookup
         HashSet<String> set = new HashSet<>(words);
         Queue<String> q = new LinkedList<>();
-       
-        if(!set.contains(endword)) // target not exists in dictionary
+
+        if (!set.contains(endword)) // target not exists in dictionary
             return 0;
 
         q.add(beginword);
         int steps = 1; // beginWord counts as word#1
-        while(!q.isEmpty()){
+        while (!q.isEmpty()) {
             int size = q.size();
 
-            for(int i=0; i<size; i++){
+            for (int i = 0; i < size; i++) {
                 String word = q.remove();
                 char[] arr = word.toCharArray();
 
-                for(int j=0; j<arr.length; j++){
+                for (int j = 0; j < arr.length; j++) {
                     char original = arr[j];
 
-                    for(char ch='a'; ch<='z'; ch++){
-                        if(ch == original)
+                    for (char ch = 'a'; ch <= 'z'; ch++) {
+                        if (ch == original)
                             continue;
                         arr[j] = ch;
                         String nextword = new String(arr);
 
-                        if(nextword.equals(endword))
+                        if (nextword.equals(endword))
                             return steps + 1;
 
-                        if(set.contains(nextword)){
+                        if (set.contains(nextword)) {
                             q.add(nextword);
                             set.remove(nextword);
                         }
@@ -245,27 +245,28 @@ public class Assignment1Graph {
                 }
             }
             steps++;
-        }return 0;
+        }
+        return 0;
 
     }
 
     @SuppressWarnings("unchecked")
-    public static void main(String[] args){
+    public static void main(String[] args) {
         int V = 10;
         ArrayList<Edge>[] graph = new ArrayList[V];
         createGraph(graph);
-        
+
         Node root = new Node(1);
         root.left = new Node(8);
         root.right = new Node(2);
         root.left.left = new Node(6);
         root.left.right = new Node(5);
         root.right.left = new Node(9);
-        
-        int[][] matrix = {{0, 0, 1, 1, 0},
-                          {0, 0, 1, 1, 0},
-                          {0, 0, 0, 0, 0},
-                          {0, 0, 0, 0, 1}};
+
+        int[][] matrix = { { 0, 0, 1, 1, 0 },
+                { 0, 0, 1, 1, 0 },
+                { 0, 0, 0, 0, 0 },
+                { 0, 0, 0, 0, 1 } };
         System.out.println(largestRegion(matrix));
     }
 }
