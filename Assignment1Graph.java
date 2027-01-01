@@ -207,6 +207,7 @@ public class Assignment1Graph {
 
     // PROBLEM 5
     public static int Wordladder(String beginword, String endword, ArrayList<String> words){
+        // Put all dictionary words in a HashSet for instant O(1) lookup
         HashSet<String> set = new HashSet<>(words);
         Queue<String> q = new LinkedList<>();
 
