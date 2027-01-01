@@ -225,7 +225,7 @@ public class Assignment1Graph {
                 String word = q.remove();
                 char[] arr = word.toCharArray();
 
-                for (int j = 0; j < arr.length; j++) { 
+                for (int j = 0; j < arr.length; j++) { // Try replacing it with 'a' to 'z'
                     char original = arr[j];
 
                     for (char ch = 'a'; ch <= 'z'; ch++) {
@@ -234,7 +234,7 @@ public class Assignment1Graph {
                         arr[j] = ch;
                         String nextword = new String(arr);
 
-                        if (nextword.equals(endword))
+                        if (nextword.equals(endword)) // Reached the target!
                             return steps + 1;
 
                         if (set.contains(nextword)) {
