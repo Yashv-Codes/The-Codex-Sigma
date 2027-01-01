@@ -243,6 +243,7 @@ public class Assignment1Graph {
                     arr[j] = original;
                 }
             }
+            steps++;
         }
     }
     
