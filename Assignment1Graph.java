@@ -248,7 +248,7 @@ public class Assignment1Graph {
             }
             steps++; // 1 full wave finished = 1 step taken
         }
-        return 0; 
+        return 0; // No transformation sequence exists
     }
 
     @SuppressWarnings("unchecked")
