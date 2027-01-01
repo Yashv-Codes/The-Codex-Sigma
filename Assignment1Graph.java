@@ -211,7 +211,7 @@ public class Assignment1Graph {
         HashSet<String> set = new HashSet<>(words);
         Queue<String> q = new LinkedList<>();
        
-        if(!set.contains(endword))
+        if(!set.contains(endword)) // target not exists in 
             return 0;
 
         q.add(beginword);
