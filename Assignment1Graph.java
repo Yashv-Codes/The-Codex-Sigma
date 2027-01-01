@@ -217,7 +217,11 @@ public class Assignment1Graph {
         int count = 1;
 
         while(!q.isEmpty()){
-            
+            int size = q.size();
+
+            for(int i=0; i<size; i++){
+                
+            }
         }
     }
     
