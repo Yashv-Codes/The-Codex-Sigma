@@ -237,7 +237,7 @@ public class Assignment1Graph {
                         if (nextword.equals(endword)) // Reached the target!
                             return steps + 1;
                         
-                        // If it's exists in dictionary 
+                        // If it's exists in dictionary, add to queue and remove from 
                         if (set.contains(nextword)) { 
                             q.add(nextword);
                             set.remove(nextword);
