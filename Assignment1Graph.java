@@ -234,6 +234,10 @@ public class Assignment1Graph {
 
                         if(nextword.equals(endword))
                             return steps + 1;
+
+                        if(set.contains(nextword)){
+                            q
+                        }
                     }
                 }
             }
