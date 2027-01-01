@@ -264,7 +264,7 @@ public class Assignment1Graph {
         root.left.right = new Node(5);
         root.right.left = new Node(9);
 
-        int[][] matrix = { { 0, 0, 1, 1, 0 },
+        //int[][] matrix = { { 0, 0, 1, 1, 0 },
                 { 0, 0, 1, 1, 0 },
                 { 0, 0, 0, 0, 0 },
                 { 0, 0, 0, 0, 1 } };
