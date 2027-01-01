@@ -230,7 +230,7 @@ public class Assignment1Graph {
                         if(ch == original)
                             continue;
                         arr[j] = ch;
-                        String 
+                        String nextword = new String(arr);
                     }
                 }
             }
