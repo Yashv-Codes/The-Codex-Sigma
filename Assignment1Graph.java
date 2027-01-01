@@ -237,7 +237,7 @@ public class Assignment1Graph {
                         if (nextword.equals(endword)) // Reached the target!
                             return steps + 1;
                         
-                        // If it's a valid
+                        // If it's exists in dictionary 
                         if (set.contains(nextword)) { 
                             q.add(nextword);
                             set.remove(nextword);
