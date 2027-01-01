@@ -208,7 +208,10 @@ public class Assignment1Graph {
     // PROBLEM 5
     public static int Wordladder(String beginword, String endword, ArrayList<String> words){
         HashSet<String> set = new HashSet<>(words);
-        Queue<String> 
+        Queue<String> q = new LinkedList<>();
+
+        q.add(beginword);
+        int count = 1;
     }
     
     @SuppressWarnings("unchecked")
