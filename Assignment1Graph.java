@@ -246,9 +246,9 @@ public class Assignment1Graph {
                     arr[j] = original; // restore original letter before next position
                 }
             }
-            steps++;
+            steps++; // 1 full wave finished = 1 step taken
         }
-        return 0;
+        return 0; 
     }
 
     @SuppressWarnings("unchecked")
