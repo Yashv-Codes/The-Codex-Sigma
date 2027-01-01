@@ -221,14 +221,14 @@ public class Assignment1Graph {
         while (!q.isEmpty()) {
             int size = q.size(); // Snapshot: only process words at the current wave/level
 
-            for (int i = 0; i < size; i++) { // Try changing each letter position
+            for (int i = 0; i < size; i++) { 
                 String word = q.remove();
                 char[] arr = word.toCharArray();
 
-                for (int j = 0; j < arr.length; j++) { // Try replacing it with 'a' to 'z'
+                for (int j = 0; j < arr.length; j++) { 
                     char original = arr[j];
 
-                    for (char ch = 'a'; ch <= 'z'; ch++) {
+                    for (char ch = 'a'; ch <= 'z'; ch++) { // Try replacing it with 'a' to 'z'
                         if (ch == original)
                             continue;
                         arr[j] = ch;
