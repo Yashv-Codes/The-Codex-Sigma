@@ -219,7 +219,8 @@ public class Assignment1Graph {
         int steps = 1; // beginWord counts as word#1
 
         while (!q.isEmpty()) {
-            int size = q.size(); // Snapshot: only process words at the current wave/level
+            // Snapshot: only process words at the current wave/level
+            int size = q.size(); 
 
             for (int i = 0; i < size; i++) {
                 String word = q.remove();
