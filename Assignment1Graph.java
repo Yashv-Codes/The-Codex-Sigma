@@ -224,7 +224,7 @@ public class Assignment1Graph {
                 char[] arr = word.toCharArray();
 
                 for(int j=0; j<arr.length; j++){
-                    
+                    char original = arr[j];
                 }
             }
         }
