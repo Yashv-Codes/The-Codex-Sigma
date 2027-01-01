@@ -270,6 +270,6 @@ public class Assignment1Graph {
                 { 0, 0, 0, 0, 1 } };
         
         List<String> words = Arrays.asList("hot", "dot", "dog", "lot", "log", "cog");
-        System.out.println(Wordladder(""))
+        System.out.println(Wordladder("hit", "cog", words));
     }
 }
