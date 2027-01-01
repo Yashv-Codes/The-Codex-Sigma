@@ -206,7 +206,9 @@ public class Assignment1Graph {
     }
 
     // PROBLEM 5
-    public static int Wordladder(String beginword, String endword, ArrayList<String>)
+    public static int Wordladder(String beginword, String endword, ArrayList<String> words){
+        
+    }
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
