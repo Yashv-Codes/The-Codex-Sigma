@@ -226,7 +226,9 @@ public class Assignment1Graph {
                 for(int j=0; j<arr.length; j++){
                     char original = arr[j];
 
-                    for(char ch='a'; ch<=z; ch++)
+                    for(char ch='a'; ch<='z'; ch++){
+                        
+                    }
                 }
             }
         }
