@@ -245,6 +245,7 @@ public class Assignment1Graph {
             }
             steps++;
         }
+        return 0;
     }
     
     @SuppressWarnings("unchecked")
