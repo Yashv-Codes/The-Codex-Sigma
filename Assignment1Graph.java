@@ -210,6 +210,9 @@ public class Assignment1Graph {
         HashSet<String> set = new HashSet<>(words);
         Queue<String> q = new LinkedList<>();
 
+        if(!set.contains(endword))
+            return 
+
         q.add(beginword);
         int count = 1;
     }
