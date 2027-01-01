@@ -206,7 +206,7 @@ public class Assignment1Graph {
     }
 
     // PROBLEM 5
-    public static int word
+    public static int Wordladder()
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
