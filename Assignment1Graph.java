@@ -207,7 +207,7 @@ public class Assignment1Graph {
 
     // PROBLEM 5
     public static int Wordladder(String beginword, String endword, ArrayList<String> words){
-        Hashset<String>
+        Hashset<String> set = new Hashset(words);
     }
     
     @SuppressWarnings("unchecked")
