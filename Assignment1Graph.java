@@ -240,6 +240,7 @@ public class Assignment1Graph {
                             set.remove(nextword);
                         }
                     }
+                    arr[j] = original;
                 }
             }
         }
