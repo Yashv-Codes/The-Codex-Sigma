@@ -240,10 +240,10 @@ public class Assignment1Graph {
                         // If it's exists in dictionary, add to queue and remove from set
                         if (set.contains(nextword)) { 
                             q.add(nextword);
-                            set.remove(nextword); // mark as visited
+                            set.remove(nextword); // mark visited
                         }
                     }
-                    arr[j] = original;
+                    arr[j] = original; // restore original letter before next position
                 }
             }
             steps++;
