@@ -225,7 +225,7 @@ public class Assignment1Graph {
                 String word = q.remove();
                 char[] arr = word.toCharArray();
 
-                for (int j = 0; j < arr.length; j++) { 
+                for (int j = 0; j < arr.length; j++) { // Try changing each letter position
                     char original = arr[j];
 
                     for (char ch = 'a'; ch <= 'z'; ch++) { // Try replacing it with 'a' to 'z'
