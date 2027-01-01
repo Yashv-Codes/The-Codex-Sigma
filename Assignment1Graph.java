@@ -268,6 +268,7 @@ public class Assignment1Graph {
                 { 0, 0, 1, 1, 0 },
                 { 0, 0, 0, 0, 0 },
                 { 0, 0, 0, 0, 1 } };
-        System.out.println(largestRegion(matrix));
+        
+        List<String> wordList = Arrays.asList("hot", "dot", "dog", "lot", "log", "cog");
     }
 }
