@@ -211,7 +211,7 @@ public class Assignment1Graph {
         Queue<String> q = new LinkedList<>();
 
         if(!set.contains(endword))
-            return 
+            return 0;
 
         q.add(beginword);
         int count = 1;
