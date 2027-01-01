@@ -204,6 +204,9 @@ public class Assignment1Graph {
         }
         return count;
     }
+
+    // PROBLEM 5
+    public static int word
     
     @SuppressWarnings("unchecked")
     public static void main(String[] args){
