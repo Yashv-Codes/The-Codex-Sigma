@@ -227,7 +227,10 @@ public class Assignment1Graph {
                     char original = arr[j];
 
                     for(char ch='a'; ch<='z'; ch++){
-                        
+                        if(ch == original)
+                            continue;
+                        arr[j] = ch;
+                        String 
                     }
                 }
             }
