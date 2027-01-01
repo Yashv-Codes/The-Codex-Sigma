@@ -233,7 +233,7 @@ public class Assignment1Graph {
                         String nextword = new String(arr);
 
                         if(nextword.equals(endword))
-                            return 
+                            return steps + 1;
                     }
                 }
             }
