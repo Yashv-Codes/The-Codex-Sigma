@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class BellmanFord {
+public class BellmanFordAlgorithm {
     static class Edge {
         int src, dest, wt;
         Edge(int s, int d, int w) {
