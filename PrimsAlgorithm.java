@@ -42,9 +42,10 @@ public class PrimsAlgorithm {
                 // Push all edges going to unvisited neighbors
                 for (int i = 0; i < graph[curr.node].size(); i++) {
                     Edge e = graph[curr.node].get(i);
-                    if (!vis[e.dest]) {
+                    
+                    if (!vis[e.dest]) 
                         pq.add(new Pair(e.dest, e.wt));
-                    }
+                    
                 }
             }
         }
