@@ -45,7 +45,7 @@ public class BellmanFordAlgorithm {
 
         // Print shortest distances from src
         for (int i = 0; i < V; i++) {
-            System.out.println(src + " -> " + i + " = " + dist[i]);
+            System.out.println(dist[i]);
         }
     }
 
