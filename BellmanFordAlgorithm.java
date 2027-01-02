@@ -27,7 +27,6 @@ public class BellmanFordAlgorithm {
                 // Overflow check is mandatory
                 if (dist[u] != Integer.MAX_VALUE && dist[u] + wt < dist[v]) 
                     dist[v] = dist[u] + wt;
-                
             }
         }
 
