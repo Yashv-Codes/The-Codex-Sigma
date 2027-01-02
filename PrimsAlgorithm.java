@@ -3,6 +3,7 @@ import java.util.*;
 public class PrimsAlgorithm {
     static class Edge {
         int src, dest, wt;
+        
         Edge(int s, int d, int w) {
             this.src = s;
             this.dest = d;
@@ -12,6 +13,7 @@ public class PrimsAlgorithm {
 
     static class Pair implements Comparable<Pair> {
         int node, cost;
+
         Pair(int n, int c) {
             this.node = n;
             this.cost = c;
