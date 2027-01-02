@@ -44,7 +44,6 @@ public class PrimsAlgorithm {
                     Edge e = graph[curr.node].get(i);
                     if (!vis[e.dest]) 
                         pq.add(new Pair(e.dest, e.wt));
-                    
                 }
             }
         }
