@@ -234,7 +234,7 @@ public class Assignment1Graph {
                         arr[j] = ch;
                         String nextword = new String(arr);
 
-                        if (nextword.equals(endword)) // Reached the target!
+                        if (nextword.equals(endword)) // Reached the target
                             return steps + 1;
                         
                         // If it's exists in dictionary, add to queue and remove from set
