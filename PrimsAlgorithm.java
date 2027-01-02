@@ -19,7 +19,7 @@ public class PrimsAlgorithm {
 
         @Override
         public int compareTo(Pair p2) {
-            return this.cost - p2.cost; // min-heap by edge weight
+            return this.cost - p2.cost; // min-heap by 
         }
     }
 
