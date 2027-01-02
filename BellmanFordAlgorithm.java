@@ -15,7 +15,7 @@ public class BellmanFordAlgorithm {
         Arrays.fill(dist, Integer.MAX_VALUE);
         dist[src] = 0;
 
-        // 1. Relax ALL edges (V - 1) times
+        // Relax ALL edges (V - 1) times
         for (int i = 0; i < V - 1; i++) {
             for (int j = 0; j < edges.size(); j++) {
                 Edge e = edges.get(j);
@@ -30,7 +30,7 @@ public class BellmanFordAlgorithm {
             }
         }
 
-        // 2. Check for negative weight cycle (V-th pass)
+        // Check for negative weight cycle (V-th pass)
         for (int j = 0; j < edges.size(); j++) {
             Edge e = edges.get(j);
             int u = e.src;
