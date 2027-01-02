@@ -3,6 +3,7 @@ import java.util.*;
 public class BellmanFordAlgorithm {
     static class Edge {
         int src, dest, wt;
+
         Edge(int s, int d, int w) {
             this.src = s;
             this.dest = d;
@@ -24,9 +25,9 @@ public class BellmanFordAlgorithm {
                 int wt = e.wt;
 
                 // Overflow check is mandatory
-                if (dist[u] != Integer.MAX_VALUE && dist[u] + wt < dist[v]) {
+                if (dist[u] != Integer.MAX_VALUE && dist[u] + wt < dist[v]) 
                     dist[v] = dist[u] + wt;
-                }
+                
             }
         }
 
