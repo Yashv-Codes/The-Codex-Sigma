@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class PrimsAlgo {
+public class PrimsAlgorithm {
     static class Edge {
         int src, dest, wt;
         Edge(int s, int d, int w) {
