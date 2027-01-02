@@ -3,7 +3,7 @@ import java.util.*;
 public class PrimsAlgorithm {
     static class Edge {
         int src, dest, wt;
-        
+
         Edge(int s, int d, int w) {
             this.src = s;
             this.dest = d;
@@ -60,7 +60,7 @@ public class PrimsAlgorithm {
             graph[i] = new ArrayList<>();
         }
 
-        // Undirected graph: add edges both ways
+        // Undirected graph
         graph[0].add(new Edge(0, 1, 10));
         graph[1].add(new Edge(1, 0, 10));
 
